@@ -269,6 +269,8 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - Industrie: Eisenbahn, Frachtschiffe
 - Moderne: LKW, Frachtschiffe; Zukunft: große Frachtflugzeuge (schnell, auch übers Meer, können abgeschossen werden)
 - Waren werden immer echt transportiert und können überfallen werden
-- [ ] V2.39: Verbündete über die große Karte schicken (Hilfe/Angriff) mit Antwort und Ankunftsmeldung
+- [x] V2.39: Begleitschutz – freie Krieger laufen mit den Trägern (keiner/2/5/alle), ⚠️ gefährlicher Weg, KI schützt ihre Träger selbst
+- [ ] Später: Schiffe/Flugzeuge/Hubschrauber nehmen Begleitsoldaten mit an Bord; Kriegsschiffe/Kampfflugzeuge als Geleitschutz
+- [ ] V2.40: Verbündete über die große Karte schicken (Hilfe/Angriff) mit Antwort und Ankunftsmeldung
 - [ ] Alle Fenster im Steinzeit-Stil überarbeiten (Texturen, schöne Knöpfe)
 - [ ] Gold bleibt immer Gold (wie EE II); Darstellung je Epoche: Klumpen → Münzen → Barren → Konto; ab Neuzeit Geld sofort, Waren immer transportiert
