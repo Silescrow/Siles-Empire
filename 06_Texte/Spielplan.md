@@ -242,7 +242,9 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] Obere Leiste: „Bevölkerung“ statt „Leute“ (V2.32 – keine eigene Einzeldatei, steckt in V2.33)
 
 ## Schwierigkeit und Spielende (V2.33)
-- [x] Leicht: Sammeln ×1,6 und 50 % mehr tragen → Spiel läuft schneller; Mittel normal; Schwer: Sammeln ×0,85 (KI-Bonus wie bisher)
+- [x] Schwierigkeit regelt nur die KI (Tempo, Armee, erster Angriff) – V2.34
+- [x] Erntemenge wie in EE II, gilt für alle: Normal ×1, Viel ×1,5, Sehr viel ×2,5 (pro Schlag, Tragen und Vorrat der Bäume/Steine/Tiere) – V2.34
+- [ ] Kein Vorspulen/Tempo-Regler (bewusst weggelassen)
 - [x] Ein Volk ist erst besiegt, wenn Hauptgebäude und alle Nebengebäude (auch Außenposten) zerstört sind – Wege und Mauern zählen nicht; übrige Leute geben auf
 - [x] Hauptgebäude eines Gebiets zerstört → die Wege dort verfallen von selbst, Nebengebäude bleiben stehen
 - [x] Sieg erst, wenn nur noch du und deine Verbündeten übrig seid
