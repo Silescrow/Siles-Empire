@@ -259,7 +259,16 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] Angebote der KI bringen immer ein Geschenk mit; „Mehr verlangen“ (Rohstoff + Menge), bei zu viel beleidigt
 - [x] V2.36: Epochen-Auswahl („bis …“) ragte links aus dem Bild – behoben; Spielen-Fenster passt auf kleine Handys
 - [x] V2.37: Fenster-Check auf 667/844/932 px – Baumenü, Ältestenhütte, Angebot, Online, Einstellungen, Völkernamen behoben
-- [ ] V2.38: Handel/Schenken mit echten Bauern als Trägern (je 25), Ansage wie viele, „zu wenig Bauern“, Bestätigung bei Ankunft, kein Seehandel in der Steinzeit
+- [x] V2.38: Handel/Schenken/Bitten/Fordern/Bestechen nur von Markt zu Markt; Bauern tragen je 25, Ansage wie viele, „du brauchst X Bauern“, Dank bei Ankunft, Überfälle (Ware weg), kein Seehandel in der Steinzeit; KI baut Märkte
+- [x] Marktplatz als Notlösung: 100 kaufen = 80 Gold, 100 verkaufen = 35 Gold (Stein 112/49), Preis fällt/steigt je 100 um 6 %
+
+## Transport je Epoche (Plan)
+- Steinzeit: Bauern tragen (25 je Bauer), nur über Land
+- Antike: Esel/Karren + Handelsschiffe übers Meer; zusätzlich Handelskarren wie EE II (pendeln zum Markt eines Verbündeten, Gold an beiden Enden)
+- Mittelalter/Neuzeit: Pferdewagen, größere Schiffe; ab Neuzeit Gold per Bank sofort
+- Industrie: Eisenbahn, Frachtschiffe
+- Moderne: LKW, Frachtschiffe; Zukunft: große Frachtflugzeuge (schnell, auch übers Meer, können abgeschossen werden)
+- Waren werden immer echt transportiert und können überfallen werden
 - [ ] V2.39: Verbündete über die große Karte schicken (Hilfe/Angriff) mit Antwort und Ankunftsmeldung
 - [ ] Alle Fenster im Steinzeit-Stil überarbeiten (Texturen, schöne Knöpfe)
 - [ ] Gold bleibt immer Gold (wie EE II); Darstellung je Epoche: Klumpen → Münzen → Barren → Konto; ab Neuzeit Geld sofort, Waren immer transportiert
