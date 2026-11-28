@@ -239,3 +239,10 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 ## Tag und Nacht (V2.31)
 - [x] Tag- und Nachtwechsel: ein Spieltag = 12 Minuten (9 Min. hell 6–20 Uhr, 3 Min. Nacht), Sonne wandert, Abendrot, Mondlicht, Sterne, Lagerfeuer werfen nachts Lichtkreise, Uhrzeit oben rechts; in den Einstellungen abschaltbar
 - [x] Third-Person nur noch Mitlaufen mit der Kamera, Selbststeuern abgeschaltet
+- [x] Obere Leiste: „Bevölkerung“ statt „Leute“ (V2.32 – keine eigene Einzeldatei, steckt in V2.33)
+
+## Schwierigkeit und Spielende (V2.33)
+- [x] Leicht: Sammeln ×1,6 und 50 % mehr tragen → Spiel läuft schneller; Mittel normal; Schwer: Sammeln ×0,85 (KI-Bonus wie bisher)
+- [x] Ein Volk ist erst besiegt, wenn Hauptgebäude und alle Nebengebäude (auch Außenposten) zerstört sind – Wege und Mauern zählen nicht; übrige Leute geben auf
+- [x] Hauptgebäude eines Gebiets zerstört → die Wege dort verfallen von selbst, Nebengebäude bleiben stehen
+- [x] Sieg erst, wenn nur noch du und deine Verbündeten übrig seid
