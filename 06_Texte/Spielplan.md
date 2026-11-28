@@ -274,6 +274,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.40: Verbündete über die große Karte schicken: Ort antippen → Verbündeten wählen → 🛡️ Hier helfen / ⚔️ Hier angreifen; Antwort (Zusage/Absage je Stimmung und Stärke), Ankunftsmeldung, Markierung auf der Karte, Heimkehr nach dem Kampf
 - [x] V2.41: Weltkarte zoomen/verschieben (zwei Finger, ＋/−/⟲, Mausrad), Gebäude/Krieger beim Zoomen sichtbar; ⚔-Kriegssymbol auf feindlichem Gebäude (wie EE II) → Verbündete zerstören es und kämpfen weiter; eigene Soldaten greifen nach einem zerstörten Gebäude das nächste in der Nähe an
 - [x] V2.42: Diplomatie-Symbol oben in der Leiste; Verbündete prüfen erst ihre freien Krieger und fragen „X Krieger – reicht dir das?“ (oder: keine frei / selbst angegriffen / zu viele Feinde); 🆘-Notruf an alle Verbündeten (einzeln oder alle annehmen); Weltkarte = Kriegskarte (Tippen → Hinspringen/Helfen/Angreifen)
-- [ ] V2.43: Soldaten greifen im Feindgebiet selbst an; 📌 Hier bleiben; 🔁 Patrouillieren mit Strecke (Pfeile)
+- [x] V2.43: Hilferuf von Verbündeten kam endlos – jetzt einmal fragen, dann 2–4 Min. warten
+- [ ] V2.44: Soldaten greifen im Feindgebiet selbst an; 📌 Hier bleiben; 🔁 Patrouillieren mit Strecke (Pfeile)
 - [ ] Alle Fenster im Steinzeit-Stil überarbeiten (Texturen, schöne Knöpfe)
 - [ ] Gold bleibt immer Gold (wie EE II); Darstellung je Epoche: Klumpen → Münzen → Barren → Konto; ab Neuzeit Geld sofort, Waren immer transportiert
