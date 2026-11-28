@@ -272,5 +272,6 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.39: Begleitschutz – freie Krieger laufen mit den Trägern (keiner/2/5/alle), ⚠️ gefährlicher Weg, KI schützt ihre Träger selbst
 - [ ] Später: Schiffe/Flugzeuge/Hubschrauber nehmen Begleitsoldaten mit an Bord; Kriegsschiffe/Kampfflugzeuge als Geleitschutz
 - [x] V2.40: Verbündete über die große Karte schicken: Ort antippen → Verbündeten wählen → 🛡️ Hier helfen / ⚔️ Hier angreifen; Antwort (Zusage/Absage je Stimmung und Stärke), Ankunftsmeldung, Markierung auf der Karte, Heimkehr nach dem Kampf
+- [x] V2.41: Weltkarte zoomen/verschieben (zwei Finger, ＋/−/⟲, Mausrad), Gebäude/Krieger beim Zoomen sichtbar; ⚔-Kriegssymbol auf feindlichem Gebäude (wie EE II) → Verbündete zerstören es und kämpfen weiter; eigene Soldaten greifen nach einem zerstörten Gebäude das nächste in der Nähe an
 - [ ] Alle Fenster im Steinzeit-Stil überarbeiten (Texturen, schöne Knöpfe)
 - [ ] Gold bleibt immer Gold (wie EE II); Darstellung je Epoche: Klumpen → Münzen → Barren → Konto; ab Neuzeit Geld sofort, Waren immer transportiert
