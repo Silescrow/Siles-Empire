@@ -248,3 +248,16 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] Ein Volk ist erst besiegt, wenn Hauptgebäude und alle Nebengebäude (auch Außenposten) zerstört sind – Wege und Mauern zählen nicht; übrige Leute geben auf
 - [x] Hauptgebäude eines Gebiets zerstört → die Wege dort verfallen von selbst, Nebengebäude bleiben stehen
 - [x] Sieg erst, wenn nur noch du und deine Verbündeten übrig seid
+
+## Diplomatie und Spielstart (V2.35)
+- [x] Meldungen im Spiel wieder sichtbar (hingen im ausgeblendeten Hauptmenü)
+- [x] Diplomatiefenster: Rückmeldung grün/rot im Fenster, Mengen 25–500 + „Alles“, Unbezahlbares ausgegraut, Reiter „Schenken“
+- [x] Spielen-Fenster: ⚔ Völker antippen → ⚔ Leicht / ⚔⚔ Mittel / ⚔⚔⚔ Schwer / 🤝 Verbündet, ↺ zurücksetzen, Rest zufällig; Schwierigkeit „Gemischt“
+- [x] Maximum: Handy 15 Völker, PC 30
+- [x] Stärke ●○○ je Volk im Diplomatiefenster; starke Völker verlangen mehr
+- [x] Bündnis kaufen: jedes Volk will andere Rohstoffe (was ihm fehlt + Lieblingsware)
+- [x] Angebote der KI bringen immer ein Geschenk mit; „Mehr verlangen“ (Rohstoff + Menge), bei zu viel beleidigt
+- [ ] V2.36: Handel/Schenken mit echten Bauern als Trägern (je 25), Ansage wie viele, „zu wenig Bauern“, Bestätigung bei Ankunft, kein Seehandel in der Steinzeit
+- [ ] V2.37: Verbündete über die große Karte schicken (Hilfe/Angriff) mit Antwort und Ankunftsmeldung
+- [ ] Alle Fenster im Steinzeit-Stil überarbeiten (Texturen, schöne Knöpfe)
+- [ ] Gold bleibt immer Gold (wie EE II); Darstellung je Epoche: Klumpen → Münzen → Barren → Konto; ab Neuzeit Geld sofort, Waren immer transportiert
