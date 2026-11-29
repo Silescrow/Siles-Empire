@@ -11,7 +11,6 @@ Jedes Modell liegt als **Spiel-Fassung** im Ordner und als **Meshy-Original** in
 ## Licht
 | Spiel-Fassung | Beschreibung | Meshy-Original |
 |---|---|---|
-| – (kommt mit der Epoche) | Straßenlampe grau, ohne Textur („Lone Streetlight“) | Licht/Original/strassenlampe_grau_original.glb – 1 MB |
 | – (kommt mit der Epoche) | Straßenlampe grün („Street Lamp Stand“) | Licht/Original/strassenlampe_gruen_original.glb – 21 MB |
 | – (kommt mit der Epoche) | Mobiler Flutlichtmast („Portable Light Tower“) | Licht/Original/flutlichtmast_mobil_original.glb – 37 MB |
 | – (kommt mit der Epoche) | Studio-Scheinwerfer auf Stativ („fresnel studio light“) | Licht/Original/studioscheinwerfer_original.glb – 49 MB |

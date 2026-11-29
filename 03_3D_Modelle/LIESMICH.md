@@ -10,7 +10,7 @@
 | `06_Erster_Weltkrieg/` | Erster Weltkrieg – Ausguckturm |
 | `07_Zweiter_Weltkrieg/` | Zweiter Weltkrieg – Kommandobunker, Suchscheinwerfer |
 | `08_Kalter_Krieg/` | Kalter Krieg – Atom-Raffinerie |
-| `09_Moderne/` | Moderne – Beton-Wachturm, Straßenlampen, Flutlicht, Generatoren, Raffinerie, Industriewerk |
+| `09_Moderne/` | Moderne – Beton-Wachturm, Straßenlampe, Flutlicht, Generatoren, Raffinerie, Industriewerk |
 | `10_Zukunft/` | Zukunft – Zukunftsbunker, Schalen-Lampe |
 | `99_Reserve/` | passt zu keiner Epoche |
 
