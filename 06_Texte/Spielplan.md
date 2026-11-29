@@ -282,6 +282,8 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.48: Spezialisten-Wirtschaft: Bauern bauen + Nahrung (Büsche/Felder) + kämpfen zur Not; Holzfällerhütte→Holzfäller, Steinmetz→Steinhauer, Goldsucherhütte→Goldsucher, Jägerhütte→Jäger, Fischerhütte→Fischer, Försterhaus→Förster (pflanzen); KI genauso; Startrohstoffe Wenig/Normal/Viel (Normal: 200 Nahrung, 250 Holz, 100 Stein, 50 Gold)
 - [x] V2.49: Forschung schaltet Gebäude frei (Tabelle UNLOCK, später z. B. Verbrennungsmotor → Panzerfabrik); 📜-Symbol oben öffnet die Ältestenhütte
 - [x] V2.50: neue Symbole (Bogen mit 25 Symbolen); Krieger kosten Gold (Axt 10, Speer 15, Bogen 20) wie in EE II
+- [x] V2.51: Jäger schießen mit Pfeil und Bogen (aus ca. 9 m); kleines Wild hat Leben, flieht bei Treffern, greift nie an
+- [ ] V2.52: Einbaum für die Fischerhütte (Steinzeit, nur zum Fischen)
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
 - [ ] Jäger schießen mit Pfeil und Bogen (später Waffen der Epoche)
 - [ ] Fischerhütte: Einbaum/Floß (Steinzeit), später Boote – Fischer fahren aufs Wasser
@@ -296,3 +298,9 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [ ] Flughafen: Flugzeuge für Transport (Waren, Soldaten) und Krieg (Bomber, Jäger) – später Atombombe (über Forschung freigeschaltet)
 - [ ] Moderne: Drohnen (Aufklärung und Angriff)
 - [ ] Alles über Forschung freischalten (Tabelle UNLOCK), z. B. Luftfahrt → Flughafen, Rotor → Hangar, Kernspaltung → Atombombe
+
+## Wirtschaft: nur Gold (entschieden)
+- Es gibt nur **Gold** als Währung – keine Taler, kein zweites Geld; nur das Icon wechselt je Epoche (Steinzeit Nuggets, Antike/Mittelalter Münzen, später Barren/Scheine)
+- [ ] Ab der Antike Steuern: arbeitende Bauern zahlen automatisch Gold (z. B. 1 Gold/Minute bei mittlerem Satz), Untätige zahlen nichts
+- [ ] Steuerregler niedrig/mittel/hoch: mehr Gold, aber sinkende Zufriedenheit → unzufriedene Bauern arbeiten langsamer
+- [ ] PC-Version später: Wirtschaftsübersicht (Einnahmen/Ausgaben pro Minute)
