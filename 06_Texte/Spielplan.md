@@ -279,7 +279,10 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.45: bis zu 50 Hütten pro Gebiet (vorher 6), damit Städte möglich sind
 - [x] V2.46: Hütten pro Gebiet je Epoche: Steinzeit 15, Antike 25, Mittelalter 35, Neuzeit 45, ab Industriezeit 50 (beim Epochenaufstieg später Meldung „jetzt bis zu X Hütten“)
 - [x] V2.47: Sondergebäude zeigen ihre Funktion (Baumenü-Kurztext, Gebäudefenster mit Bilanz); Fischerhütte +25 % Fisch
-- [ ] Jedes Gebäude bildet seine Spezialisten aus (Gebäude antippen → Funktionen): Jägerhütte → Jäger (unbegrenzt), Steinmetz → Steinmetze (Stein), Försterhaus → Förster (pflanzen Bäume, unbegrenzt), Fischerhütte → Floß (später Boote) zum Fischen, Kriegerhütte/Kaserne → Fußsoldaten, Stall → Reiter
+- [x] V2.48: Spezialisten-Wirtschaft: Bauern bauen + Nahrung (Büsche/Felder) + kämpfen zur Not; Holzfällerhütte→Holzfäller, Steinmetz→Steinhauer, Goldsucherhütte→Goldsucher, Jägerhütte→Jäger, Fischerhütte→Fischer, Försterhaus→Förster (pflanzen); KI genauso; Startrohstoffe Wenig/Normal/Viel (Normal: 200 Nahrung, 250 Holz, 100 Stein, 50 Gold)
+- [ ] Fischerhütte: Floß (Steinzeit), später Boote – Fischer fahren aufs Wasser
+- [ ] Modelle für Holzfällerhütte und Goldsucherhütte (bisher Platzhalter aus vorhandenen Teilen)
+- [ ] (alt) Jedes Gebäude bildet seine Spezialisten aus (Gebäude antippen → Funktionen): Jägerhütte → Jäger (unbegrenzt), Steinmetz → Steinmetze (Stein), Försterhaus → Förster (pflanzen Bäume, unbegrenzt), Fischerhütte → Floß (später Boote) zum Fischen, Kriegerhütte/Kaserne → Fußsoldaten, Stall → Reiter
 - [ ] Soldaten greifen im Feindgebiet selbst an; 📌 Hier bleiben; 🔁 Patrouillieren mit Strecke (Pfeile)
 - [ ] Alle Fenster im Steinzeit-Stil überarbeiten (Texturen, schöne Knöpfe)
 - [ ] Gold bleibt immer Gold (wie EE II); Darstellung je Epoche: Klumpen → Münzen → Barren → Konto; ab Neuzeit Geld sofort, Waren immer transportiert
