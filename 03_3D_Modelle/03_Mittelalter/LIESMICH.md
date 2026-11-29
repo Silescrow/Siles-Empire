@@ -32,3 +32,9 @@ Die Spiel-Fassungen sind ein erster Entwurf; wenn das Mittelalter gebaut wird, w
 | `Gebaeude/steinmetz.glb` | Steinmetz-Werkstatt („settlers stonemason“) | Gebaeude/Original/steinmetz_original.glb.teil1von2 + teil2von2 (115 MB) |
 | `Gebaeude/fischerhuette.glb` | Fischerhütte am Steg („Weathered Pier Shack“) | Gebaeude/Original/fischerhuette_original.glb (44 MB) |
 | `Abbau/mine_mittelalter.glb` | Stein-/Goldmine mit Steintor und Laterne (Meshy „Lantern Gate to the Stone Mine“) – für später | Original 42 MB |
+
+## Licht (nur Originale, Spiel-Fassung folgt mit dem Mittelalter)
+| Spiel-Fassung | Beschreibung | Meshy-Original |
+|---|---|---|
+| – | Eiserner Fackelständer mit Feuerkorb („Crownfire Torch“) | Licht/Original/fackelstaender_eisen_original.glb – 32 MB |
+| – | Holzpfahl mit hängender Laterne („Rustic Lantern Post“) – Laternen an Wegen | Licht/Original/laternenpfahl_holz_original.glb – 22 MB |

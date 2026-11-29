@@ -4,14 +4,14 @@
 |---|---|
 | `01_Steinzeit/` | Steinzeit (aktuell) – Gebäude (mit Wachturm), Zäune, Figuren, Waffen, Tiere, Natur, Deko, Wasser |
 | `02_Antike/` | Antike – Reitstall, Sattelpferd, Zäune, Flöße, Eisenwaffen |
-| `03_Mittelalter/` | Mittelalter – Schwerter |
+| `03_Mittelalter/` | Mittelalter – Schwerter, Kathedrale, Moschee, Werkstätten, Fackelständer, Laternenpfahl |
 | `04_Neuzeit/` | Neuzeit – Galeone, Osmanen-Figuren (`Osmanen/`) |
-| `05_Industriezeit/` | Industriezeit – noch leer |
+| `05_Industriezeit/` | Industriezeit – Hochöfen, Ziegelei, Fabriken, Kraftwerk, Ölpumpe, Gaslaterne |
 | `06_Erster_Weltkrieg/` | Erster Weltkrieg – Ausguckturm |
-| `07_Zweiter_Weltkrieg/` | Zweiter Weltkrieg – Kommandobunker |
-| `08_Kalter_Krieg/` | Kalter Krieg – noch leer |
-| `09_Moderne/` | Moderne – Beton-Wachturm |
-| `10_Zukunft/` | Zukunft – Zukunftsbunker |
+| `07_Zweiter_Weltkrieg/` | Zweiter Weltkrieg – Kommandobunker, Suchscheinwerfer |
+| `08_Kalter_Krieg/` | Kalter Krieg – Atom-Raffinerie |
+| `09_Moderne/` | Moderne – Beton-Wachturm, Straßenlampen, Flutlicht, Generatoren, Raffinerie, Industriewerk |
+| `10_Zukunft/` | Zukunft – Zukunftsbunker, Schalen-Lampe |
 | `99_Reserve/` | passt zu keiner Epoche |
 
 In jedem Epochen-Ordner steht eine `LIESMICH.md` mit allen Modellen.

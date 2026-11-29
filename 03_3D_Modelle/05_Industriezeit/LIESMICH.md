@@ -2,8 +2,6 @@
 
 Jedes Modell liegt als **Spiel-Fassung** im Ordner und als **Meshy-Original** in `Original/` (Spiel-Fassungen werden erst gemacht, wenn die Epoche dran ist).
 
-Noch keine Modelle – kommt, wenn wir bei dieser Epoche sind.
-
 ## Industrie-Gebäude (nur Originale, Spiel-Fassung folgt mit der Industriezeit)
 | Datei | Beschreibung |
 |---|---|
@@ -14,3 +12,16 @@ Noch keine Modelle – kommt, wenn wir bei dieser Epoche sind.
 | `Gebaeude/Original/bohrturm_original.glb` | Öl- und Gas-Bohrturm (87 MB) |
 | `Deko/Original/oelfass_original.glb` | Ölfass (47 MB) – Deko / Lager |
 | `Abbau/bergwerk_industrie.glb` | Bergwerk mit Holzschuppen und Warnschild (Meshy „Forbidden Mine Entrance“) – für später | Original 93 MB |
+
+## Licht (nur Originale)
+| Spiel-Fassung | Beschreibung | Meshy-Original |
+|---|---|---|
+| – | Gusseiserne Gaslaterne („Gothic Street Lantern“) – Gaslaternen an Wegen | Licht/Original/gaslaterne_original.glb – 8 MB |
+
+## Weitere Industrie-Gebäude (nur Originale)
+| Spiel-Fassung | Beschreibung | Meshy-Original |
+|---|---|---|
+| – | Backsteinfabrik mit zwei Schornsteinen (Meshy-Name nur „2“, 20260114) | Gebaeude/Original/fabrik_zwei_schornsteine_original.glb – 13 MB |
+| – | Dampfwerk aus Backstein („Steamworks Terminal“) | Gebaeude/Original/dampfwerk_original.glb – 55 MB |
+| – | Große Backstein-Fabrikhalle („Un grand bâtiment d’usine industriel“) | Gebaeude/Original/fabrikhalle_backstein_original.glb – 65 MB |
+| – | Kohlekraftwerk mit zwei Schornsteinen („industrial powerplant“) | Gebaeude/Original/kohlekraftwerk_original.glb.teil1von2 + teil2von2 – 158 MB |
