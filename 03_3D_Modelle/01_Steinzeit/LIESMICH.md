@@ -107,7 +107,7 @@ Jedes Modell liegt zweimal vor: die **Spiel-Fassung** (fürs Handy verkleinert) 
 | `feuerstelle.glb` | Feuerstelle aus Lehm (für später) | Original/feuerstelle_original.glb (in 2 Teilen) – 137 MB |
 | – | Trockengestell für Fasern (nur Original, noch nicht verkleinert) | Original/trockengestell_original.glb (in 3 Teilen) – 224 MB |
 | `fischgestell.glb` | Sechs Fische auf Bambusgestell – Deko am Stadtzentrum, im Spiel seit V1.83 | Original/fischgestell_original.glb – 28 MB |
-| `kronenstab.glb` | Holzstab mit Krallen-Krone („Crowned Staff“) – Häuptlingsstab oder Stock für die Standfackel, noch nicht im Spiel (3.000 Dreiecke, Textur 512) | Original/kronenstab_original.glb – 30 MB |
+| `kronenstab.glb` | Holzstab mit Krallen-Krone („Crowned Staff“) – Stock der Steinzeit-Fackel (mit Flamme in der Krone), im Spiel seit V2.58 (3.000 Dreiecke, Textur 512) | Original/kronenstab_original.glb – 30 MB |
 
 ## Wasser
 
