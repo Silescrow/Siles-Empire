@@ -284,6 +284,8 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.50: neue Symbole (Bogen mit 25 Symbolen); Krieger kosten Gold (Axt 10, Speer 15, Bogen 20) wie in EE II
 - [x] V2.51: Jäger schießen mit Pfeil und Bogen (aus ca. 9 m); kleines Wild hat Leben, flieht bei Treffern, greift nie an
 - [x] V2.52: Einbaum an der Fischerhütte (40 Holz, fährt zu Fischschwärmen bis 70 m, bringt je 40 Fisch +25 %); Symbole Arbeit suchen, Formation, Abreißen
+- [x] V2.53: echte Spielfigur (Höhlenmann/-frau) kniet im Einbaum und paddelt
+- [ ] Meshy: leerer Einbaum als Modell (Prompt gegeben), Figur bleibt die Spielfigur
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
 - [ ] Jäger schießen mit Pfeil und Bogen (später Waffen der Epoche)
 - [ ] Fischerhütte: Einbaum/Floß (Steinzeit), später Boote – Fischer fahren aufs Wasser
