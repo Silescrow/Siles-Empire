@@ -283,7 +283,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.49: Forschung schaltet Gebäude frei (Tabelle UNLOCK, später z. B. Verbrennungsmotor → Panzerfabrik); 📜-Symbol oben öffnet die Ältestenhütte
 - [x] V2.50: neue Symbole (Bogen mit 25 Symbolen); Krieger kosten Gold (Axt 10, Speer 15, Bogen 20) wie in EE II
 - [x] V2.51: Jäger schießen mit Pfeil und Bogen (aus ca. 9 m); kleines Wild hat Leben, flieht bei Treffern, greift nie an
-- [ ] V2.52: Einbaum für die Fischerhütte (Steinzeit, nur zum Fischen)
+- [x] V2.52: Einbaum an der Fischerhütte (40 Holz, fährt zu Fischschwärmen bis 70 m, bringt je 40 Fisch +25 %); Symbole Arbeit suchen, Formation, Abreißen
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
 - [ ] Jäger schießen mit Pfeil und Bogen (später Waffen der Epoche)
 - [ ] Fischerhütte: Einbaum/Floß (Steinzeit), später Boote – Fischer fahren aufs Wasser
@@ -304,3 +304,11 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [ ] Ab der Antike Steuern: arbeitende Bauern zahlen automatisch Gold (z. B. 1 Gold/Minute bei mittlerem Satz), Untätige zahlen nichts
 - [ ] Steuerregler niedrig/mittel/hoch: mehr Gold, aber sinkende Zufriedenheit → unzufriedene Bauern arbeiten langsamer
 - [ ] PC-Version später: Wirtschaftsübersicht (Einnahmen/Ausgaben pro Minute)
+
+## Felder und Brot (Plan, entschieden)
+- [ ] Forschung **Ackerbau** (späte Steinzeit) schaltet das **Getreidefeld** frei
+- [ ] Felder aus quadratischen Kacheln (ca. 8 × 8 m), mit dem Finger erweiterbar wie Wege; passen sich an Hügel an (Kachel folgt dem Gelände)
+- [ ] Je Kachel ein Bauer: säen → wachsen (Acker → grüne Halme → reif) → ernten; Halme als 3D-Pflanzen im Spiel, Boden = Textur (07_Vorlagen_Bilder/Feld_Texturen)
+- [ ] Getreide je Land: Weizen/Gerste (Europa, Naher Osten), Mais (Amerika), Reis im Wasserfeld (Asien), Hirse (Afrika)
+- [ ] Bronzezeit: Mühle + Bäckerei (Brot = mehr Nahrung pro Feld); Pflug mit Ochsen; Industrie: Traktor; Moderne: Mähdrescher
+- Nahrung bleibt EIN Rohstoff (wie EE II)
