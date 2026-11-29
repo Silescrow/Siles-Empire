@@ -13,6 +13,8 @@ Jedes Modell liegt als **Spiel-Fassung** im Ordner und als **Meshy-Original** in
 |---|---|---|
 | – (kommt mit der Epoche) | Straßenlampe grün („Street Lamp Stand“) | Licht/Original/strassenlampe_gruen_original.glb – 21 MB |
 | – (kommt mit der Epoche) | Mobiler Flutlichtmast („Portable Light Tower“) | Licht/Original/flutlichtmast_mobil_original.glb – 37 MB |
+| – (kommt mit der Epoche) | Einzelne Straßenlaterne, schlicht („Lone Streetlight“, ohne Farbe) | Licht/Original/strassenlaterne_einzeln_original.glb – 1 MB |
+| – (kommt mit der Epoche) | Straßenlaterne für Bergstraßen („Mountain Road Streetlight“, ohne Farbe) | Licht/Original/strassenlaterne_bergstrasse_original.glb – 15 MB |
 | – (kommt mit der Epoche) | Studio-Scheinwerfer auf Stativ („fresnel studio light“) | Licht/Original/studioscheinwerfer_original.glb – 49 MB |
 
 ## Deko

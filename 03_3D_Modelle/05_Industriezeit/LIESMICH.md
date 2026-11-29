@@ -11,7 +11,7 @@ Jedes Modell liegt als **Spiel-Fassung** im Ordner und als **Meshy-Original** in
 | `Gebaeude/Original/oelpumpe_original.glb` | Ölpumpe („Pumpjack“, 41 MB) – Öl fördern |
 | `Gebaeude/Original/bohrturm_original.glb` | Öl- und Gas-Bohrturm (87 MB) |
 | `Deko/Original/oelfass_original.glb` | Ölfass (47 MB) – Deko / Lager |
-| `Abbau/bergwerk_industrie.glb` | Bergwerk mit Holzschuppen und Warnschild (Meshy „Forbidden Mine Entrance“) – für später | Original 93 MB |
+| `Abbau/bergwerk_industrie.glb` | Bergwerk mit Holzschuppen und Warnschild (Meshy „Forbidden Mine Entrance“) – für später | Abbau/Original/bergwerk_industrie_original.glb – 93 MB |
 
 ## Licht (nur Originale)
 | Spiel-Fassung | Beschreibung | Meshy-Original |

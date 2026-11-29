@@ -31,10 +31,16 @@ Die Spiel-Fassungen sind ein erster Entwurf; wenn das Mittelalter gebaut wird, w
 | `Gebaeude/foerster.glb` | Försterhaus („Thatchwood Workshop“) | Gebaeude/Original/foerster_original.glb.teil1von4 … teil4von4 (345 MB) |
 | `Gebaeude/steinmetz.glb` | Steinmetz-Werkstatt („settlers stonemason“) | Gebaeude/Original/steinmetz_original.glb.teil1von2 + teil2von2 (115 MB) |
 | `Gebaeude/fischerhuette.glb` | Fischerhütte am Steg („Weathered Pier Shack“) | Gebaeude/Original/fischerhuette_original.glb (44 MB) |
-| `Abbau/mine_mittelalter.glb` | Stein-/Goldmine mit Steintor und Laterne (Meshy „Lantern Gate to the Stone Mine“) – für später | Original 42 MB |
+| `Abbau/mine_mittelalter.glb` | Stein-/Goldmine mit Steintor und Laterne (Meshy „Lantern Gate to the Stone Mine“) – für später | Abbau/Original/mine_mittelalter_original.glb – 42 MB |
 
 ## Licht (nur Originale, Spiel-Fassung folgt mit dem Mittelalter)
 | Spiel-Fassung | Beschreibung | Meshy-Original |
 |---|---|---|
 | – | Eiserner Fackelständer mit Feuerkorb („Crownfire Torch“) | Licht/Original/fackelstaender_eisen_original.glb – 32 MB |
+| – | Gotischer Fackelständer aus Eisen auf drei Füßen („Gothic Iron Torch Stand“) | Licht/Original/fackelstaender_gotisch_original.glb – 32 MB |
 | – | Holzpfahl mit hängender Laterne („Rustic Lantern Post“) – Laternen an Wegen | Licht/Original/laternenpfahl_holz_original.glb – 22 MB |
+
+## Schiffe (nur Originale, Spiel-Fassung folgt mit dem Mittelalter)
+| Spiel-Fassung | Beschreibung | Meshy-Original |
+|---|---|---|
+| – | Fischerboot mit Netzen und Mast („The Fishing Boat With Nets“) – Fischerboot an der Fischerhütte | Schiffe/Original/fischerboot_netze_original.glb.teil1von2 + teil2von2 – 117 MB |

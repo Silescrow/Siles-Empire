@@ -30,6 +30,7 @@ Jedes Modell liegt zweimal vor: die **Spiel-Fassung** (fürs Handy verkleinert) 
 |---|---|---|
 | `floss_baumstamm.glb` | Floß aus Baumstämmen | Original/floss_baumstamm_original.glb – 3 MB |
 | `floss_holz.glb` | Floß aus Holz | Original/floss_holz_original.glb – 5 MB |
+| – (kommt mit der Antike) | Verwittertes Ruderboot aus Holz („Weathered Wooden Rowboat“) – Boot der Bronzezeit/Antike | Schiffe/Original/ruderboot_original.glb – 24 MB |
 
 ## Waffen
 
@@ -45,4 +46,4 @@ Jedes Modell liegt zweimal vor: die **Spiel-Fassung** (fürs Handy verkleinert) 
 |---|---|---|
 | `Gebaeude/stall.glb` | Pferdestall aus Feldstein („Cobblestone Stables“) – Reiter | Gebaeude/Original/stall_original.glb (83 MB) |
 | `Gebaeude/scheune.glb` | Ziegel-Scheune („Rustic Brick Barn“) – Getreide, Felder | Gebaeude/Original/scheune_original.glb (10 MB) |
-| `Abbau/steinbruch_antike.glb` | Großer Steinbruch mit behauenen Terrassen (Meshy „Emberhorn Mine“) – für später | Original 92 MB |
+| `Abbau/steinbruch_antike.glb` | Großer Steinbruch mit behauenen Terrassen (Meshy „Emberhorn Mine“) – für später | Abbau/Original/steinbruch_antike_original.glb – 92 MB |

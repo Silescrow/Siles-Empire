@@ -3,8 +3,8 @@
 | Ordner | Epoche |
 |---|---|
 | `01_Steinzeit/` | Steinzeit (aktuell) – Gebäude (mit Wachturm), Zäune, Figuren, Waffen, Tiere, Natur, Deko, Wasser |
-| `02_Antike/` | Antike – Reitstall, Sattelpferd, Zäune, Flöße, Eisenwaffen |
-| `03_Mittelalter/` | Mittelalter – Schwerter, Kathedrale, Moschee, Werkstätten, Fackelständer, Laternenpfahl |
+| `02_Antike/` | Antike – Reitstall, Sattelpferd, Zäune, Flöße, Ruderboot, Steinbruch, Eisenwaffen |
+| `03_Mittelalter/` | Mittelalter – Schwerter, Kathedrale, Moschee, Werkstätten, Fackelständer (2), Laternenpfahl, Fischerboot mit Netzen, Mine |
 | `04_Neuzeit/` | Neuzeit – Galeone, Osmanen-Figuren (`Osmanen/`) |
 | `05_Industriezeit/` | Industriezeit – Hochöfen, Ziegelei, Fabriken, Kraftwerk, Ölpumpe, Gaslaterne |
 | `06_Erster_Weltkrieg/` | Erster Weltkrieg – Ausguckturm |

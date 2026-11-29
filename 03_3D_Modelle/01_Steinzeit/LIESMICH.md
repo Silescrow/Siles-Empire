@@ -148,5 +148,5 @@ Jedes Modell liegt zweimal vor: die **Spiel-Fassung** (fürs Handy verkleinert) 
 **Verschoben ins Mittelalter (V2.31):** Försterhaus („Thatchwood Workshop“), Steinmetz („settlers stonemason“) und Fischerhütte („Weathered Pier Shack“) haben gesägte Bretter – passt nicht zur Steinzeit. Im Spiel bleiben sie Platzhalter, bis Steinzeit-Fassungen (ohne Bretter/Nägel) kommen.
 
 | `Wasser/floss.glb` | Baumstamm-Floß – Fischerboot der Steinzeit an der Fischerhütte, im Spiel seit V2.54 (vorher 02_Antike/Schiffe/floss_baumstamm.glb) | Original/floss_original.glb |
-| `Abbau/steinbruch.glb` | Steinbruch (Meshy „Stone Pile“) – auf leerer Steinader, unendlich Stein, höchstens 20 Steinhauer; im Spiel seit V2.56 | Original 210 MB (zu groß für GitHub, nicht gesichert) |
-| `Abbau/goldmine.glb` | Goldmine (Meshy „Rocky Mine Entrance“) – auf leerer Goldader, unendlich Gold; im Spiel seit V2.56 | Original 35 MB |
+| `Abbau/steinbruch.glb` | Steinbruch (Meshy „Stone Pile“) – auf leerer Steinader, unendlich Stein, höchstens 20 Steinhauer; im Spiel seit V2.56 | Abbau/Original/steinbruch_original.glb.teil1von3 + teil2von3 + teil3von3 – 210 MB |
+| `Abbau/goldmine.glb` | Goldmine (Meshy „Rocky Mine Entrance“) – auf leerer Goldader, unendlich Gold; im Spiel seit V2.56 | Abbau/Original/goldmine_original.glb – 35 MB |
