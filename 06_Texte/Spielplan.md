@@ -280,7 +280,9 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.46: Hütten pro Gebiet je Epoche: Steinzeit 15, Antike 25, Mittelalter 35, Neuzeit 45, ab Industriezeit 50 (beim Epochenaufstieg später Meldung „jetzt bis zu X Hütten“)
 - [x] V2.47: Sondergebäude zeigen ihre Funktion (Baumenü-Kurztext, Gebäudefenster mit Bilanz); Fischerhütte +25 % Fisch
 - [x] V2.48: Spezialisten-Wirtschaft: Bauern bauen + Nahrung (Büsche/Felder) + kämpfen zur Not; Holzfällerhütte→Holzfäller, Steinmetz→Steinhauer, Goldsucherhütte→Goldsucher, Jägerhütte→Jäger, Fischerhütte→Fischer, Försterhaus→Förster (pflanzen); KI genauso; Startrohstoffe Wenig/Normal/Viel (Normal: 200 Nahrung, 250 Holz, 100 Stein, 50 Gold)
-- [ ] Fischerhütte: Floß (Steinzeit), später Boote – Fischer fahren aufs Wasser
+- [x] V2.49: Forschung schaltet Gebäude frei (Tabelle UNLOCK, später z. B. Verbrennungsmotor → Panzerfabrik); 📜-Symbol oben öffnet die Ältestenhütte
+- [ ] Jäger schießen mit Pfeil und Bogen (später Waffen der Epoche)
+- [ ] Fischerhütte: Einbaum/Floß (Steinzeit), später Boote – Fischer fahren aufs Wasser
 - [ ] Modelle für Holzfällerhütte und Goldsucherhütte (bisher Platzhalter aus vorhandenen Teilen)
 - [ ] (alt) Jedes Gebäude bildet seine Spezialisten aus (Gebäude antippen → Funktionen): Jägerhütte → Jäger (unbegrenzt), Steinmetz → Steinmetze (Stein), Försterhaus → Förster (pflanzen Bäume, unbegrenzt), Fischerhütte → Floß (später Boote) zum Fischen, Kriegerhütte/Kaserne → Fußsoldaten, Stall → Reiter
 - [ ] Soldaten greifen im Feindgebiet selbst an; 📌 Hier bleiben; 🔁 Patrouillieren mit Strecke (Pfeile)
