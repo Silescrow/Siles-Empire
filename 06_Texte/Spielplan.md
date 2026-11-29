@@ -285,7 +285,8 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.51: Jäger schießen mit Pfeil und Bogen (aus ca. 9 m); kleines Wild hat Leben, flieht bei Treffern, greift nie an
 - [x] V2.52: Einbaum an der Fischerhütte (40 Holz, fährt zu Fischschwärmen bis 70 m, bringt je 40 Fisch +25 %); Symbole Arbeit suchen, Formation, Abreißen
 - [x] V2.53: echte Spielfigur (Höhlenmann/-frau) kniet im Einbaum und paddelt
-- [ ] Meshy: leerer Einbaum als Modell (Prompt gegeben), Figur bleibt die Spielfigur
+- [x] V2.54: Steinzeit-Boot ist das **Floß** (floss.glb aus der Sicherung), Spielfigur kniet darauf und paddelt
+- [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
 - [ ] Jäger schießen mit Pfeil und Bogen (später Waffen der Epoche)
 - [ ] Fischerhütte: Einbaum/Floß (Steinzeit), später Boote – Fischer fahren aufs Wasser
