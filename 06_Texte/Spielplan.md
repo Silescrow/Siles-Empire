@@ -286,6 +286,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.52: Einbaum an der Fischerhütte (40 Holz, fährt zu Fischschwärmen bis 70 m, bringt je 40 Fisch +25 %); Symbole Arbeit suchen, Formation, Abreißen
 - [x] V2.53: echte Spielfigur (Höhlenmann/-frau) kniet im Einbaum und paddelt
 - [x] V2.54: Steinzeit-Boot ist das **Floß** (floss.glb aus der Sicherung), Spielfigur kniet darauf und paddelt
+- [x] V2.55: Ausbildung = Umschulung vorhandener Bauern (+1/+5/+10 je Spezialisten-Hütte, kostet nur Werkzeug, Bevölkerung bleibt gleich, „zurück zum Bauern“); Floß-Transport max. 30 von Markt zu Markt übers Wasser, Wachtürme an der Küste schießen auf Flöße; Zahnrad-Einstellungsknopf
 - [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
 - [ ] Jäger schießen mit Pfeil und Bogen (später Waffen der Epoche)
@@ -315,3 +316,14 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [ ] Getreide je Land: Weizen/Gerste (Europa, Naher Osten), Mais (Amerika), Reis im Wasserfeld (Asien), Hirse (Afrika)
 - [ ] Bronzezeit: Mühle + Bäckerei (Brot = mehr Nahrung pro Feld); Pflug mit Ochsen; Industrie: Traktor; Moderne: Mähdrescher
 - Nahrung bleibt EIN Rohstoff (wie EE II)
+
+## Meilenstein Steinzeit zuerst (entschieden 29.11.)
+Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur planen, nicht bauen.
+- [ ] Felder (Ackerbau, Kacheln, Hügel, Getreide je Land)
+- [ ] Steg, Jägerin, Höhlenkrieger einbauen (Einzeldatei vorher in 2 Teile teilen – GitHub-Grenze 100 MB)
+- [ ] Soldaten: im Feindgebiet selbst angreifen, Hier bleiben, Patrouillieren
+- [ ] Steinzeit-Modelle ohne Bretter: Fischerhütte, Steinmetz, Försterhaus
+- [ ] Schönheits-Durchgang aller Fenster im Steinzeit-Stil (z. B. Pause-Menü ist noch blau)
+- [ ] Gesamttest einer ganzen Partie
+## Später: Transport je Epoche
+- Hafen ↔ Hafen, Hangar ↔ Hangar, Flughafen ↔ Flughafen; z. B. Hubschrauber bringt Ware zum Verbündeten, die annehmende Stelle schickt sie automatisch mit Leuten ins Lager/Hauptgebäude
