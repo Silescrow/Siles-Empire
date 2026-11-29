@@ -288,3 +288,9 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [ ] Soldaten greifen im Feindgebiet selbst an; 📌 Hier bleiben; 🔁 Patrouillieren mit Strecke (Pfeile)
 - [ ] Alle Fenster im Steinzeit-Stil überarbeiten (Texturen, schöne Knöpfe)
 - [ ] Gold bleibt immer Gold (wie EE II); Darstellung je Epoche: Klumpen → Münzen → Barren → Konto; ab Neuzeit Geld sofort, Waren immer transportiert
+
+## Spätere Epochen: Luft (Plan)
+- [ ] Hangar: Hubschrauber (Transport mit Soldaten an Bord, Kampfhubschrauber)
+- [ ] Flughafen: Flugzeuge für Transport (Waren, Soldaten) und Krieg (Bomber, Jäger) – später Atombombe (über Forschung freigeschaltet)
+- [ ] Moderne: Drohnen (Aufklärung und Angriff)
+- [ ] Alles über Forschung freischalten (Tabelle UNLOCK), z. B. Luftfahrt → Flughafen, Rotor → Hangar, Kernspaltung → Atombombe
