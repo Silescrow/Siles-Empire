@@ -291,6 +291,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.57: Tutorial – von Anfang an frei: Holzfällerhütte, Steinmetz, Hütte, Lager, Weg; gesperrt bis Holzfäller + Steinmetz stehen: alle teureren Gebäude
 - [x] V2.58: Fackeln in der Steinzeit – Kronenstab mit Flamme (10 Holz, von Anfang an baubar), brennt immer, nachts warmer Lichtkreis (z. B. an Wegen, Toren, Palisaden); Mittelalter-Fackelständer (Eisen, gotisch) liegen im Backup
 - [x] V2.59: Fackel nur aus dem echten Meshy-Kronenstab mit Flamme (kein selbst gebauter Platzhalter); Einzeldateien ab V2.58 in 2 Teilen (über 100 MB)
+- [x] V2.60: Stammesrat kostet 150 Nahrung + 80 Holz statt 50 Gold – Marktplatz (Gold durch Verkaufen) auch ohne Gold erreichbar
 - [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
 - [ ] Jäger schießen mit Pfeil und Bogen (später Waffen der Epoche)
