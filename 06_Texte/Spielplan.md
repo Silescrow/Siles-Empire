@@ -287,6 +287,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.53: echte Spielfigur (Höhlenmann/-frau) kniet im Einbaum und paddelt
 - [x] V2.54: Steinzeit-Boot ist das **Floß** (floss.glb aus der Sicherung), Spielfigur kniet darauf und paddelt
 - [x] V2.55: Ausbildung = Umschulung vorhandener Bauern (+1/+5/+10 je Spezialisten-Hütte, kostet nur Werkzeug, Bevölkerung bleibt gleich, „zurück zum Bauern“); Floß-Transport max. 30 von Markt zu Markt übers Wasser, Wachtürme an der Küste schießen auf Flöße; Zahnrad-Einstellungsknopf
+- [x] V2.56: Floß in echten Maßen; Tutorial (Holzfällerhütte → 3 Holzfäller → Steinmetz → 3 Steinhauer, vorher alles andere gesperrt); Steinbruch/Goldmine auf leeren Adern (unendlich, höchstens 20 Arbeiter); Floß-Ware als Stapel am Markt, Leute tragen sie ins Lager (später genauso Hafen/Hangar/Flughafen); Diplomatie: Anfragen selten und nach Lage (mind. 2 Gegner bleiben, bei 2 Völkern nie), Verrat macht Versöhnung sehr teuer und manchmal unmöglich, Hilferuf: Enttäuschung, 2. Ruf mit Belohnung, selbst Gold für Hilfe bieten; kompakte Ausbildungs-Kachel; alle Fenster geprüft
 - [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
 - [ ] Jäger schießen mit Pfeil und Bogen (später Waffen der Epoche)
@@ -320,6 +321,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 ## Meilenstein Steinzeit zuerst (entschieden 29.11.)
 Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur planen, nicht bauen.
 - [ ] Felder (Ackerbau, Kacheln, Hügel, Getreide je Land)
+- [ ] Pause-/Menüfenster im Steinzeit-Stil (noch blau)
 - [ ] Steg, Jägerin, Höhlenkrieger einbauen (Einzeldatei vorher in 2 Teile teilen – GitHub-Grenze 100 MB)
 - [ ] Soldaten: im Feindgebiet selbst angreifen, Hier bleiben, Patrouillieren
 - [ ] Steinzeit-Modelle ohne Bretter: Fischerhütte, Steinmetz, Försterhaus

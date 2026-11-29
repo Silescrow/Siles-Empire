@@ -13,3 +13,4 @@ Noch keine Modelle – kommt, wenn wir bei dieser Epoche sind.
 | `Gebaeude/Original/oelpumpe_original.glb` | Ölpumpe („Pumpjack“, 41 MB) – Öl fördern |
 | `Gebaeude/Original/bohrturm_original.glb` | Öl- und Gas-Bohrturm (87 MB) |
 | `Deko/Original/oelfass_original.glb` | Ölfass (47 MB) – Deko / Lager |
+| `Abbau/bergwerk_industrie.glb` | Bergwerk mit Holzschuppen und Warnschild (Meshy „Forbidden Mine Entrance“) – für später | Original 93 MB |

@@ -45,3 +45,4 @@ Jedes Modell liegt zweimal vor: die **Spiel-Fassung** (fürs Handy verkleinert) 
 |---|---|---|
 | `Gebaeude/stall.glb` | Pferdestall aus Feldstein („Cobblestone Stables“) – Reiter | Gebaeude/Original/stall_original.glb (83 MB) |
 | `Gebaeude/scheune.glb` | Ziegel-Scheune („Rustic Brick Barn“) – Getreide, Felder | Gebaeude/Original/scheune_original.glb (10 MB) |
+| `Abbau/steinbruch_antike.glb` | Großer Steinbruch mit behauenen Terrassen (Meshy „Emberhorn Mine“) – für später | Original 92 MB |

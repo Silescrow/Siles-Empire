@@ -31,3 +31,4 @@ Die Spiel-Fassungen sind ein erster Entwurf; wenn das Mittelalter gebaut wird, w
 | `Gebaeude/foerster.glb` | Försterhaus („Thatchwood Workshop“) | Gebaeude/Original/foerster_original.glb.teil1von4 … teil4von4 (345 MB) |
 | `Gebaeude/steinmetz.glb` | Steinmetz-Werkstatt („settlers stonemason“) | Gebaeude/Original/steinmetz_original.glb.teil1von2 + teil2von2 (115 MB) |
 | `Gebaeude/fischerhuette.glb` | Fischerhütte am Steg („Weathered Pier Shack“) | Gebaeude/Original/fischerhuette_original.glb (44 MB) |
+| `Abbau/mine_mittelalter.glb` | Stein-/Goldmine mit Steintor und Laterne (Meshy „Lantern Gate to the Stone Mine“) – für später | Original 42 MB |
