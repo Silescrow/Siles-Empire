@@ -23,10 +23,10 @@ for(const [W,H,nm] of SIZES){
  await p.screenshot({path:`ov_${nm}.png`});
  // zweiter Durchgang: Hüttenfenster offen
  await p.evaluate(()=>{const G=EEGame.dbg(); G.tut=99; const tc=G.builds.find(b=>b.owner===0&&b.kind==='tc'); const h=EEGame.addB('lumber',0,tc.x+9,tc.z+2); window.__e=EEGame.addB('elder',0,tc.x-9,tc.z+2); G.sel=[]; G.selB=h; EEGame.panel(); const t=document.getElementById('tut'); if(t) t.remove();});
- await p.waitForTimeout(1500);
+ await p.waitForTimeout(1500); await p.evaluate(()=>EE.toast('Ein Junge ist geboren!')); await p.waitForTimeout(200);
  const res2=await p.evaluate(()=>{
-  const sel=['#wx','.age > div','#r-food','#r-wood','#r-stone','#r-gold','#r-pop','.age','#bTech','#bDip','#bPause','#kinds .kb','#mini','#panel','#panel .pclose','#panel .trn','#panel .ab','#panel .info','#panel .store'];
-  const els=[]; for(const s of sel) document.querySelectorAll(s).forEach((e,i)=>{ const r=e.getBoundingClientRect(), cs=getComputedStyle(e); if(r.width>2&&r.height>2&&cs.display!=='none'&&!e.closest('.hidden')) els.push({n:s+(i?'#'+i:''),r,e}); });
+  const sel=['#wx','.age > div','#r-food','#r-wood','#r-stone','#r-gold','#r-pop','.age','#bTech','#bDip','#bPause','#kinds .kb','#mini','#bHome','#bNorth','#toast','#panel','#panel .pclose','#panel .trn','#panel .ab','#panel .info','#panel .store'];
+  const els=[]; for(const s of sel) document.querySelectorAll(s).forEach((e,i)=>{ const r=e.getBoundingClientRect(), cs=getComputedStyle(e); if(r.width>2&&r.height>2&&cs.display!=='none'&&cs.visibility!=='hidden'&&!e.closest('.hidden')) els.push({n:s+(i?'#'+i:''),r,e}); });
   const out=[]; for(let i=0;i<els.length;i++) for(let j=i+1;j<els.length;j++){ const a=els[i],b=els[j]; if(a.e.contains(b.e)||b.e.contains(a.e)) continue;
     const ox=Math.min(a.r.right,b.r.right)-Math.max(a.r.left,b.r.left), oy=Math.min(a.r.bottom,b.r.bottom)-Math.max(a.r.top,b.r.top); if(ox>1&&oy>1) out.push(a.n+' ⟷ '+b.n+' ('+Math.round(ox)+'×'+Math.round(oy)+')'); }
   return out;});
@@ -42,6 +42,15 @@ for(const [W,H,nm] of SIZES){
   return out;});
  await p.screenshot({path:`ov_${nm}_forschung.png`});
  console.log('   mit Forschungsfenster:', res3.length?res3.join('; '):'keine Überlappung');
+ // vierter Durchgang: Goldmine (langer Text) + Meldung
+ await p.evaluate(()=>{const G=EEGame.dbg(); const tc=G.builds.find(b=>b.owner===0&&b.kind==='tc'); const m=EEGame.addB('goldmine',0,tc.x+2,tc.z-12); EEGame.dev.fin(m); G.selB=m; EEGame.panel(); EE.toast('Ein Junge ist geboren!');}); await p.waitForTimeout(400);
+ const res4=await p.evaluate(()=>{ const sel=['#wx','#r-pop','#bTech','#bDip','#bPause','#kinds .kb','#mini','#bHome','#bNorth','#toast','#panel'];
+  const els=[]; for(const s of sel) document.querySelectorAll(s).forEach((e,i)=>{ const r=e.getBoundingClientRect(), cs=getComputedStyle(e); if(r.width>2&&r.height>2&&cs.display!=='none'&&cs.visibility!=='hidden'&&!e.closest('.hidden')) els.push({n:s+(i?'#'+i:''),r,e}); });
+  const out=[]; for(let i=0;i<els.length;i++) for(let j=i+1;j<els.length;j++){ const a=els[i],b=els[j]; if(a.e.contains(b.e)||b.e.contains(a.e)) continue;
+    const ox=Math.min(a.r.right,b.r.right)-Math.max(a.r.left,b.r.left), oy=Math.min(a.r.bottom,b.r.bottom)-Math.max(a.r.top,b.r.top); if(ox>1&&oy>1) out.push(a.n+' ⟷ '+b.n+' ('+Math.round(ox)+'×'+Math.round(oy)+')'); }
+  return out;});
+ await p.screenshot({path:`ov_${nm}_mine.png`});
+ console.log('   mit Goldmine + Meldung:', res4.length?res4.join('; '):'keine Überlappung');
  console.log(nm, W+'x'+H, 'Elemente:',res.n, '| Überlappungen:', res.out.length?res.out.join('; '):'keine', '| Wetter:',res.wx.replace(/\s+/g,' '), '| Leiste:',res.kinds, errs.length?'| FEHLER '+errs[0]:'');
  await p.close(); }
 await b.close();})();
