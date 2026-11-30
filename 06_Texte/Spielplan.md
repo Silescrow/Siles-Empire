@@ -292,6 +292,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.58: Fackeln in der Steinzeit – Kronenstab mit Flamme (10 Holz, von Anfang an baubar), brennt immer, nachts warmer Lichtkreis (z. B. an Wegen, Toren, Palisaden); Mittelalter-Fackelständer (Eisen, gotisch) liegen im Backup
 - [x] V2.59: Fackel nur aus dem echten Meshy-Kronenstab mit Flamme (kein selbst gebauter Platzhalter); Einzeldateien ab V2.58 in 2 Teilen (über 100 MB)
 - [x] V2.60: Stammesrat kostet 150 Nahrung + 80 Holz statt 50 Gold – Marktplatz (Gold durch Verkaufen) auch ohne Gold erreichbar
+- [x] V2.62: Gold-Symbol oben und bei Kosten als Goldbarren (Wunsch, statt Klumpen) – gilt vorerst für alle Epochen
 - [x] V2.61 Weg-Beleuchtung: fertigen Weg antippen → „Beleuchtung“ – alle ~12 m automatisch eine Lampe am Rand, für alle zusammenhängenden Wegstücke; Licht je Epoche (Steinzeit Holz-Standfackel, später Laterne, Gaslaterne, Straßenlampe …), beim Epochenwechsel automatisch getauscht. Nur Standfackeln, keine Fackeln in der Hand
 - [x] V2.61 Mauern statt „Palisade“ (Name), Mauern wie Wege mit dem Finger in Kurven ziehen, Zurück-Pfeil ↶ beim Ziehen (Wege und Mauern)
 - [x] V2.61 Sorten-Leiste: Spezialisten mit eigenem Knopf (Bauern-Knopf nur einfache Bauern)
