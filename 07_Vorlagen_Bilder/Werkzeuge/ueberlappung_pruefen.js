@@ -22,7 +22,7 @@ for(const [W,H,nm] of SIZES){
   return {n:els.length, out, wx:document.querySelector('#wx').innerText, kinds:[...document.querySelectorAll('#kinds .kb')].map(e=>e.innerText.trim()).join(' | ')};});
  await p.screenshot({path:`ov_${nm}.png`});
  // zweiter Durchgang: Hüttenfenster offen
- await p.evaluate(()=>{const G=EEGame.dbg(); G.tut=99; const tc=G.builds.find(b=>b.owner===0&&b.kind==='tc'); const h=EEGame.addB('lumber',0,tc.x+9,tc.z+2); G.sel=[]; G.selB=h; EEGame.panel(); const t=document.getElementById('tut'); if(t) t.remove();});
+ await p.evaluate(()=>{const G=EEGame.dbg(); G.tut=99; const tc=G.builds.find(b=>b.owner===0&&b.kind==='tc'); const h=EEGame.addB('lumber',0,tc.x+9,tc.z+2); window.__e=EEGame.addB('elder',0,tc.x-9,tc.z+2); G.sel=[]; G.selB=h; EEGame.panel(); const t=document.getElementById('tut'); if(t) t.remove();});
  await p.waitForTimeout(1500);
  const res2=await p.evaluate(()=>{
   const sel=['#wx','.age > div','#r-food','#r-wood','#r-stone','#r-gold','#r-pop','.age','#bTech','#bDip','#bPause','#kinds .kb','#mini','#panel','#panel .pclose','#panel .trn','#panel .ab','#panel .info','#panel .store'];
@@ -32,6 +32,16 @@ for(const [W,H,nm] of SIZES){
   return out;});
  await p.screenshot({path:`ov_${nm}_fenster.png`});
  console.log('   mit Hüttenfenster:', res2.length?res2.join('; '):'keine Überlappung');
+ await p.evaluate(()=>{const G=EEGame.dbg(); G.players[0].tech={axe:1,pick:1}; G.selB=window.__e; G.resTab='eco'; EEGame.panel();}); await p.waitForTimeout(1200);
+ const res3=await p.evaluate(()=>{ const sel=['#wx','.age > div','#r-food','#r-wood','#r-stone','#r-gold','#r-pop','.age','#bTech','#bDip','#bPause','#kinds .kb','#mini','#bHome','#bNorth','#panel .pclose','#panel .rcard','#panel .rtab','#panel .relder','#panel .rsum','#panel > .ab','#panel .rcard b','#panel .rcard .rft','#panel .rcard .rimg','#panel .rcard .ac','#panel .rcard .rtime','#panel .rtab img','#panel .rtab i','#panel .rtab span'];
+  const els=[]; for(const s of sel) document.querySelectorAll(s).forEach((e,i)=>{ const r=e.getBoundingClientRect(); if(r.width>2&&r.height>2&&getComputedStyle(e).display!=='none'&&!e.closest('.hidden')) els.push({n:s+(i?'#'+i:''),r,e}); });
+  const pr=document.querySelector('#panel').getBoundingClientRect(); for(const s of ['#r-pop','#bPause','#mini','#bNorth']){ const e=document.querySelector(s); if(e){ const r=e.getBoundingClientRect(); const ox=Math.min(r.right,pr.right)-Math.max(r.left,pr.left), oy=Math.min(r.bottom,pr.bottom)-Math.max(r.top,pr.top); if(ox>1&&oy>1) els.push({n:'PANEL×'+s,r:pr,e:document.body}); } }
+  const out=[]; for(let i=0;i<els.length;i++) for(let j=i+1;j<els.length;j++){ const a=els[i],b=els[j]; if(a.e.contains(b.e)||b.e.contains(a.e)) continue; const ox=Math.min(a.r.right,b.r.right)-Math.max(a.r.left,b.r.left), oy=Math.min(a.r.bottom,b.r.bottom)-Math.max(a.r.top,b.r.top); if(ox>1&&oy>1) out.push(a.n+' ⟷ '+b.n); }
+  // ragt etwas aus seiner Karte/seinem Knopf heraus?
+  for(const c of document.querySelectorAll('#panel .rcard,#panel .rtab,#panel .relder,#panel > .ab')){ const cr=c.getBoundingClientRect(); for(const k of c.querySelectorAll('*')){ const r=k.getBoundingClientRect(); if(r.width<1||getComputedStyle(k).display==='none') continue; if(r.left<cr.left-1||r.right>cr.right+1||r.top<cr.top-1||r.bottom>cr.bottom+1) out.push('RAUS: '+(k.className||k.tagName)+' in '+c.className); } }
+  return out;});
+ await p.screenshot({path:`ov_${nm}_forschung.png`});
+ console.log('   mit Forschungsfenster:', res3.length?res3.join('; '):'keine Überlappung');
  console.log(nm, W+'x'+H, 'Elemente:',res.n, '| Überlappungen:', res.out.length?res.out.join('; '):'keine', '| Wetter:',res.wx.replace(/\s+/g,' '), '| Leiste:',res.kinds, errs.length?'| FEHLER '+errs[0]:'');
  await p.close(); }
 await b.close();})();
