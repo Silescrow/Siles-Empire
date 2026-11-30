@@ -21,4 +21,7 @@ Epochen-Nummern: 01 Steinzeit · 02 Antike · 03 Mittelalter · 04 Neuzeit · 05
 | `Einheiten_Kulturkreise/` | Antike, Mittelalter, Neuzeit je Kulturkreis (Amerika, Ost-/Südasien, West-/Nordeuropa, Mittelmeer, Naher Osten) | Bogen_KK_* |
 | `Einheiten_Laender/` | Türkei und Italien: Antike bis Erster Weltkrieg + 10 Spezialeinheiten | Bogen_Land_* |
 
-Noch offen: Bild 5 (Forschung Antike–Neuzeit, Kronen, Steuern), Kulturkreis Afrika/Ozeanien, 2 Bilder Spezialeinheiten (2 je Land).
+| `Forschung_Antike_bis_Neuzeit/` | Forschung Antike–Neuzeit, Kronen, Wunder, Fest, Kriegsplaner, Steuern, Zufriedenheit, Rathaus (Bild 5) | Bogen_05 |
+| `Spezialeinheiten/` | 2 Spezialeinheiten je Land (`land_einheit.png`), Türkei/Italien in `Einheiten_Laender/`; `extra_*` = zusätzliche Varianten | Bogen_Spezialeinheiten_1/2 |
+
+**Vollständig (30.11.2026):** Alle geplanten Icons sind da. Steinzeit, Industriezeit und alles danach sind für alle Völker gleich; Antike, Mittelalter, Neuzeit je Kulturkreis; Spezialeinheiten je Land.
