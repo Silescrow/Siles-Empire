@@ -10,3 +10,6 @@ Ein Bogen mit 25 Symbolen (`symbolbogen_original.jpg`), ausgeschnitten und freig
 | 5 | gesperrt · frei · patrouille · hierbleiben · angriff |
 
 Noch nicht im Spiel benutzt: bauer, einbaum, frei, patrouille, hierbleiben, angriff (für kommende Funktionen).
+
+
+**Ordnung:** Die Original-Bögen (ganze Bilder) liegen in `00_Boegen_Original/`, die ausgeschnittenen Einzel-Icons in den Unterordnern bzw. direkt hier. Gleiche Namen ersetzen alte Bilder – nichts wird doppelt abgelegt.

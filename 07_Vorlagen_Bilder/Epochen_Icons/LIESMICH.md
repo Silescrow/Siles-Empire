@@ -5,6 +5,7 @@ Epochen-Nummern: 01 Steinzeit · 02 Antike · 03 Mittelalter · 04 Neuzeit · 05
 
 | Ordner | Inhalt | Bogen |
 |---|---|---|
+| `Zufriedenheit/` | Gesichter, Krone, Häuptling, Bittschrift, Streik, Aufstand, Bedürfnisse (Wohnen, Sicherheit, Met, Kleidung, Tempel, Kapelle, Fest, Fleisch); Münzen nur für später | Bogen_Zufriedenheit_Koenig.jpg |
 | `Kinder/` | Kind je Epoche | Bogen_Kinder_alle_Epochen.jpg |
 | `Mauern/` | Mauer je Epoche | Bogen_Mauern_alle_Epochen.jpg |
 | `Strassen/` | Weg/Straße je Epoche | Bogen_Strassen_alle_Epochen.jpg |
@@ -25,3 +26,6 @@ Epochen-Nummern: 01 Steinzeit · 02 Antike · 03 Mittelalter · 04 Neuzeit · 05
 | `Spezialeinheiten/` | 2 Spezialeinheiten je Land (`land_einheit.png`), Türkei/Italien in `Einheiten_Laender/`; `extra_*` = zusätzliche Varianten | Bogen_Spezialeinheiten_1/2 |
 
 **Vollständig (30.11.2026):** Alle geplanten Icons sind da. Steinzeit, Industriezeit und alles danach sind für alle Völker gleich; Antike, Mittelalter, Neuzeit je Kulturkreis; Spezialeinheiten je Land.
+
+
+**Ordnung:** Die Original-Bögen (ganze Bilder) liegen in `00_Boegen_Original/`, die ausgeschnittenen Einzel-Icons in den Unterordnern bzw. direkt hier. Gleiche Namen ersetzen alte Bilder – nichts wird doppelt abgelegt.

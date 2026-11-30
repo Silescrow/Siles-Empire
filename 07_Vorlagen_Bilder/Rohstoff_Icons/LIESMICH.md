@@ -7,3 +7,6 @@ Gemalte Icons (KI-Bild, 3 Blätter), ausgeschnitten und freigestellt als `res_*.
 - **Blatt 3** (`blatt_3_krieg_industrie.jpg`): Munition, Schießpulver, Salpeter, Zinn/Kupfer, Stahl, Treibstoff, Ersatzteile, Sanität, Gummi, Glas, Aluminium, Mikrochip
 
 Im Spiel benutzt (V2.20): Nahrung = `res_beeren.png`, Holz, Stein, Gold, Leute = `res_bevoelkerung.png`. Der Rest liegt bereit für spätere Epochen.
+
+
+**Ordnung:** Die Original-Bögen (ganze Bilder) liegen in `00_Boegen_Original/`, die ausgeschnittenen Einzel-Icons in den Unterordnern bzw. direkt hier. Gleiche Namen ersetzen alte Bilder – nichts wird doppelt abgelegt.
