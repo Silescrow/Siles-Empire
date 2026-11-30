@@ -292,6 +292,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.58: Fackeln in der Steinzeit – Kronenstab mit Flamme (10 Holz, von Anfang an baubar), brennt immer, nachts warmer Lichtkreis (z. B. an Wegen, Toren, Palisaden); Mittelalter-Fackelständer (Eisen, gotisch) liegen im Backup
 - [x] V2.59: Fackel nur aus dem echten Meshy-Kronenstab mit Flamme (kein selbst gebauter Platzhalter); Einzeldateien ab V2.58 in 2 Teilen (über 100 MB)
 - [x] V2.60: Stammesrat kostet 150 Nahrung + 80 Holz statt 50 Gold – Marktplatz (Gold durch Verkaufen) auch ohne Gold erreichbar
+- [x] V2.72: kein Vorspulen beim Gedrückthalten von − / + (jeder Tipp genau 1)
 - [x] V2.71: Wunschzahl rot solange etwas fehlt + „Noch nötig“ (neue Bauern, Hütten, Rohstoffe); Stadtzentrum bildet fehlende Bauern automatisch aus; Warteschlange zeigt nötige Hütten
 - [x] V2.70: Warteschlangen ohne Grenze (Bauern, Ochsen, Krieger, Floß) + Abbrechen (Rohstoffe zurück) + Hinweis „baue mehr Hütten“; Spezialisten: genaue Wunschzahl mit − / + (gedrückt halten = schnell), fehlende werden automatisch nachgebildet
 - [x] V2.69: Stadtzentrum bei neuem Spiel genau mittig im Startgebiet (Mitte des Land-Teils, alte Spielstände unverändert); Völker: Schalter 🎲 Rest zufällig / 🎯 nur meine Auswahl; Spielen-Fenster ohne Überlappung
