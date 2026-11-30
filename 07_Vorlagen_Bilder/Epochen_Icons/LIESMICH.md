@@ -18,4 +18,7 @@ Epochen-Nummern: 01 Steinzeit · 02 Antike · 03 Mittelalter · 04 Neuzeit · 05
 | `Forschung_Moderne_Zukunft_Tore_Tuerme/` | Forschung Moderne/Zukunft, Tore, Mauertürme, Verteidigung je Epoche (Bild 7) | Bogen_07 |
 | `Lichter_Gold_Befehle/` | Lichter und Gold je Epoche, Befehle, Ränge, Medaillen (Bild 8) | Bogen_08 |
 
-Noch offen: Bild 5 (Forschung Antike–Neuzeit, Kronen, Steuern), Bild 9–20 (Einheiten je Kulturkreis).
+| `Einheiten_Kulturkreise/` | Antike, Mittelalter, Neuzeit je Kulturkreis (Amerika, Ost-/Südasien, West-/Nordeuropa, Mittelmeer, Naher Osten) | Bogen_KK_* |
+| `Einheiten_Laender/` | Türkei und Italien: Antike bis Erster Weltkrieg + 10 Spezialeinheiten | Bogen_Land_* |
+
+Noch offen: Bild 5 (Forschung Antike–Neuzeit, Kronen, Steuern), Kulturkreis Afrika/Ozeanien, 2 Bilder Spezialeinheiten (2 je Land).
