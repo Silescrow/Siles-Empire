@@ -104,7 +104,7 @@ Row 5, ranks and game: upgrade arrow with sparkles, hero star, rank stripes, bro
 
 ---
 
-# Einheiten je Kulturkreis (wie Empire Earth II)
+# Einheiten je Kulturkreis (wie Empire Earth II) – ALT, ersetzt durch den kurzen Plan unten
 
 Steinzeit ist für alle gleich (Bild 1, Reihe 1). Ab der Antike je Kulturkreis 2 Bilder: **A** = Antike bis Erster Weltkrieg, **B** = Zweiter Weltkrieg bis Zukunft plus eine Reihe mit Spezialeinheiten der Länder. Bild 1 und 2 oben bleiben als allgemeine Ersatz-Icons.
 
@@ -260,3 +260,64 @@ Row 3, Modern era.
 Row 4, Future (sleek armor, energy weapons, hover vehicles, keeping the regional style).
 Row 5, ten different units: Mali heavy cavalry, Mali archer, Zulu impi warrior, Zulu induna leader, Boer rider with rifle, Nubian archer, Ethiopian shotelai swordsman, Aboriginal hunter with boomerang, Australian light horseman, ANZAC infantryman.
 ```
+
+---
+
+# Kurzer Plan (entschieden 30.11.)
+
+Nur Antike, Mittelalter, Neuzeit je Kulturkreis unterschiedlich. Steinzeit, Industriezeit und alles danach für alle gleich (Bild 1 und 2). Spezialeinheiten: 2 je Land in 2 Bildern à 30.
+
+**1. Naher Osten**
+```
+A sprite sheet of 30 game icons for a historical strategy game, arranged in a precise grid of 3 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body, consistent lighting from the top left, no text, no letters, no numbers, no labels, no flags, no religious symbols, no frames, plain flat light gray background. All units belong to one culture: Middle East (Ottoman Turkish, Persian, Egyptian, Mesopotamian and Arab peoples). Strictly historically accurate clothing, armor, weapons and horses.
+Every row is one era. The 10 columns are always, left to right: 1 worker, 2 light melee infantry, 3 heavy infantry with spear or pike against cavalry, 4 ranged infantry, 5 light cavalry, 6 heavy cavalry, 7 mounted archer or mounted gunman, 8 siege weapon or cannon, 9 healer, 10 hero leader.
+Row 1, Antiquity: Hittite, Egyptian, Assyrian and Persian soldiers, bronze, linen, war chariots.
+Row 2, Middle Ages: Seljuk and early Ottoman warriors, turbans, curved swords, lamellar armor, Arabian horses.
+Row 3, Early Modern era: Ottoman janissaries with muskets, sipahi cavalry, large bronze cannons.
+```
+
+**2. Mittelmeer**
+```
+A sprite sheet of 30 game icons for a historical strategy game, arranged in a precise grid of 3 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body, consistent lighting from the top left, no text, no letters, no numbers, no labels, no flags, no religious symbols, no frames, plain flat light gray background. All units belong to one culture: Mediterranean (Roman, Greek, Spanish, Portuguese and Italian peoples). Strictly historically accurate clothing, armor, weapons and horses.
+Every row is one era. The 10 columns are always, left to right: 1 worker, 2 light melee infantry, 3 heavy infantry with spear or pike against cavalry, 4 ranged infantry, 5 light cavalry, 6 heavy cavalry, 7 mounted archer or mounted gunman, 8 siege weapon or cannon, 9 healer, 10 hero leader.
+Row 1, Antiquity: Roman legionaries, Greek hoplites, Cretan archers, Roman ballista.
+Row 2, Middle Ages: Byzantine and Italian soldiers, Venetian crossbowmen, Spanish knights.
+Row 3, Early Modern era: Spanish tercio pikemen and arquebusiers, conquistador cavalry, bronze cannons.
+```
+
+**3. West- und Nordeuropa**
+```
+A sprite sheet of 30 game icons for a historical strategy game, arranged in a precise grid of 3 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body, consistent lighting from the top left, no text, no letters, no numbers, no labels, no flags, no religious symbols, no frames, plain flat light gray background. All units belong to one culture: Western and Northern Europe (German, British, French, Norse, Irish, Dutch, Polish and Russian peoples). Strictly historically accurate clothing, armor, weapons and horses.
+Every row is one era. The 10 columns are always, left to right: 1 worker, 2 light melee infantry, 3 heavy infantry with spear or pike against cavalry, 4 ranged infantry, 5 light cavalry, 6 heavy cavalry, 7 mounted archer or mounted gunman, 8 siege weapon or cannon, 9 healer, 10 hero leader.
+Row 1, Antiquity: Germanic and Celtic warriors, Gauls with long swords, Celtic chariot.
+Row 2, Middle Ages: Norman knights, English longbowmen, Viking axemen, Frankish cavalry.
+Row 3, Early Modern era: musketeers, Landsknecht pikemen, winged hussars, cuirassiers.
+```
+
+**4. Ost- und Südasien**
+```
+A sprite sheet of 30 game icons for a historical strategy game, arranged in a precise grid of 3 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body, consistent lighting from the top left, no text, no letters, no numbers, no labels, no flags, no religious symbols, no frames, plain flat light gray background. All units belong to one culture: East and South Asia (Chinese, Japanese, Korean, Mongolian and Indian peoples). Strictly historically accurate clothing, armor, weapons and horses.
+Every row is one era. The 10 columns are always, left to right: 1 worker, 2 light melee infantry, 3 heavy infantry with spear or pike against cavalry, 4 ranged infantry, 5 light cavalry, 6 heavy cavalry, 7 mounted archer or mounted gunman, 8 siege weapon or cannon, 9 healer, 10 hero leader.
+Row 1, Antiquity: Chinese Qin and Han infantry, crossbowmen, Indian war elephants, chariots.
+Row 2, Middle Ages: samurai, Mongol horse archers, Chinese halberdiers, Korean archers.
+Row 3, Early Modern era: ashigaru with matchlocks, Ming musketeers, Mughal cavalry, rocket carts.
+```
+
+**5. Amerika**
+```
+A sprite sheet of 30 game icons for a historical strategy game, arranged in a precise grid of 3 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body, consistent lighting from the top left, no text, no letters, no numbers, no labels, no flags, no religious symbols, no frames, plain flat light gray background. All units belong to one culture: the Americas (Olmec, Maya, Aztec, Inca, North American native and colonial peoples). Strictly historically accurate clothing, armor, weapons and horses.
+Every row is one era. The 10 columns are always, left to right: 1 worker, 2 light melee infantry, 3 heavy infantry with spear or pike against cavalry, 4 ranged infantry, 5 light cavalry, 6 heavy cavalry, 7 mounted archer or mounted gunman, 8 siege weapon or cannon, 9 healer, 10 hero leader. In rows 1 and 2 there were no horses: leave cells 5, 6 and 7 empty.
+Row 1, Antiquity: Olmec and early Maya warriors with obsidian clubs and spears.
+Row 2, Middle Ages: Aztec jaguar and eagle warriors, Inca slingers, Maya archers.
+Row 3, Early Modern era: colonial militia, native warriors on horses, frontier riflemen, small cannon.
+```
+
+**6. Afrika und Ozeanien**
+```
+A sprite sheet of 30 game icons for a historical strategy game, arranged in a precise grid of 3 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body, consistent lighting from the top left, no text, no letters, no numbers, no labels, no flags, no religious symbols, no frames, plain flat light gray background. All units belong to one culture: Africa and Oceania (Nubian, Ethiopian, Mali, Zulu and Aboriginal Australian peoples). Strictly historically accurate clothing, armor, weapons and horses.
+Every row is one era. The 10 columns are always, left to right: 1 worker, 2 light melee infantry, 3 heavy infantry with spear or pike against cavalry, 4 ranged infantry, 5 light cavalry, 6 heavy cavalry, 7 mounted archer or mounted gunman, 8 siege weapon or cannon, 9 healer, 10 hero leader.
+Row 1, Antiquity: Nubian archers, Kushite spearmen, Ethiopian warriors, war camels.
+Row 2, Middle Ages: Mali empire cavalry with lances, Ethiopian infantry, archers with poisoned arrows.
+Row 3, Early Modern era: Zulu-style warriors with cowhide shields, Songhai cavalry, African musketeers.
+```
+
