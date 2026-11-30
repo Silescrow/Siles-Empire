@@ -309,6 +309,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V2.61 Sorten-Leiste: Spezialisten mit eigenem Knopf (Bauern-Knopf nur einfache Bauern)
 - [x] V2.74: Alles manuell (kein automatisches Nachbilden, Unzufriedenheit nur als Info mit Grund und Tipp), ein Mengen-System überall (Bauern, Ochsen, Krieger, Floß, Spezialisten: − / +, Bestätigen setzt alles Bezahlbare in die Warteschlange, rote Zahl + „Noch nötig“), schneller bei vielen Völkern (Abstandsprüfung nur zu Nachbarn)
 - [x] V2.75: Mengenzeile im Steinzeit-Stil: Zahlen und −/+ wie in Holz geritzt bzw. mit Rötel gemalt (rot = fehlt), Texte in Steinzeit-Schrift; spätere Epochen bekommen eigene Fenster, Symbole und Zahlen
+- [x] V2.76: Ausbilden: jede Sorte eine Karte (− Zahl +), ein Bestätigen; was noch nicht geht (Hütten, Rohstoffe, freie Bauern) wird vorgemerkt (⏳ auf der Karte + Grund) und startet automatisch, sobald es geht; − bei 0 streicht Vorgemerktes
 - [x] Icons: Kinder, Mauern, Straßen je Epoche (fertig ausgeschnitten), Allgemein-40 und Transport-40 (Bögen gesichert), weitere 8 Bögen à 50 Icons: 06_Texte/Icon_Prompts_alle_Epochen.md
 - [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
