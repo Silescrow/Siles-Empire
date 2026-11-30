@@ -11,7 +11,7 @@ Fertige Bilder: `07_Vorlagen_Bilder/Epochen_Icons/` (ausgeschnitten, nach Epoche
 
 ---
 
-## Bild 1 – Einheiten Steinzeit bis Neuzeit (eine Reihe = eine Epoche)
+## Bild 1 ✅ – Einheiten Steinzeit bis Neuzeit (eine Reihe = eine Epoche)
 
 ```
 A large sprite sheet of 50 game icons for a historical strategy game, arranged in a precise grid of 5 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body, consistent lighting from the top left, no text, no letters, no numbers, no labels, no frames, plain flat light gray background. Realistic clothing, weapons and materials for each era.
@@ -23,7 +23,7 @@ Row 4, Early Modern era: 1 farmer with pitchfork, 2 swordsman with rapier, 3 pik
 Row 5, Industrial era: 1 factory worker with cap and shovel, 2 infantryman with rifle and bayonet, 3 grenadier with tall hat, 4 rifleman lying with long rifle, 5 light cavalry lancer, 6 heavy dragoon with helmet, 7 mounted rifleman, 8 field artillery gun, 9 nurse with white apron and red cross, 10 general with medals and moustache.
 ```
 
-## Bild 2 – Einheiten Erster Weltkrieg bis Zukunft
+## Bild 2 ✅ – Einheiten Erster Weltkrieg bis Zukunft
 
 ```
 A large sprite sheet of 50 game icons for a historical strategy game, arranged in a precise grid of 5 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body, consistent lighting from the top left, no text, no letters, no numbers, no labels, no national symbols, no frames, plain flat light gray background. Realistic uniforms, weapons and vehicles for each era.
@@ -35,7 +35,7 @@ Row 4, Modern era: 1 engineer with hard hat and tablet, 2 soldier with modern ri
 Row 5, Future: 1 worker robot, 2 soldier in sleek power armor with energy rifle, 3 heavy exoskeleton soldier, 4 soldier with plasma gun, 5 hover scout bike, 6 hover tank, 7 railgun artillery, 8 laser anti-air turret, 9 medical drone, 10 hero in glowing white armor.
 ```
 
-## Bild 3 – Schiffe, Flugzeuge und Sonderfahrzeuge
+## Bild 3 ✅ – Schiffe, Flugzeuge und Sonderfahrzeuge
 
 ```
 A large sprite sheet of 50 game icons for a historical strategy game, arranged in a precise grid of 5 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, consistent lighting from the top left, no text, no letters, no numbers, no labels, no national symbols, no frames, no people, plain flat light gray background. Realistic design for each era.
@@ -46,7 +46,7 @@ Row 4, helicopters and drones left to right: Cold War transport helicopter, Cold
 Row 5, special vehicles left to right: horse-drawn supply wagon, steam tractor, armored train, anti-tank gun, rocket launcher on wheels, mobile bridge layer, engineering bulldozer, mine-clearing tank, nuclear missile on launcher, future walking battle mech.
 ```
 
-## Bild 4 – Spezialisten und Bürger je Epoche
+## Bild 4 – Spezialisten und Bürger je Epoche (erledigt mit dem strengeren Prompt aus dem Chat)
 
 ```
 A large sprite sheet of 50 game icons for a historical strategy game, arranged in a precise grid of 5 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, full body figures, consistent lighting from the top left, no text, no letters, no numbers, no labels, no frames, plain flat light gray background. Realistic clothing and tools for each era.
@@ -69,7 +69,7 @@ Row 4, more Early Modern era and empire: brass compass on a map, stack of trade 
 Row 5, empire tools: festival with drums and banners, war planning table with map and figures, clipboard with villager figures, flag planted on a piece of land, low tax small coin pile, medium tax coin pile, high tax large coin pile, happy face carved in wood, angry face carved in wood, town hall building.
 ```
 
-## Bild 6 – Forschung Industriezeit bis Kalter Krieg
+## Bild 6 ✅ – Forschung Industriezeit bis Kalter Krieg
 
 ```
 A large sprite sheet of 50 game icons for a historical strategy game, arranged in a precise grid of 5 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, consistent lighting from the top left, no text, no letters, no numbers, no labels, no national symbols, no frames, no people unless described, plain flat light gray background. Realistic design for each era.
@@ -80,7 +80,7 @@ Row 4, more World War II and Cold War: cipher machine with rotors, rocket on lau
 Row 5, more Cold War: room-size computer with tape reels, highway interchange, satellite in orbit, space rocket, old television set, spy camera, nuclear atom symbol, concrete bunker door, radar dish, early computer chip.
 ```
 
-## Bild 7 – Forschung Moderne, Zukunft + Tore und Mauertürme je Epoche
+## Bild 7 ✅ – Forschung Moderne, Zukunft + Tore und Mauertürme je Epoche
 
 ```
 A large sprite sheet of 50 game icons for a historical strategy game, arranged in a precise grid of 5 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, consistent lighting from the top left, no text, no letters, no numbers, no labels, no frames, no people, plain flat light gray background. Realistic materials for each era.
@@ -91,7 +91,7 @@ Row 4, wall towers by era left to right: wooden palisade tower, mud-brick tower,
 Row 5, defensive extras by era left to right: sharpened wooden stakes, ditch with spikes, castle moat with water, cannon battery, barbed wire roll, sandbag machine gun nest, anti-tank hedgehogs, minefield warning stakes, automatic gun turret, force field generator.
 ```
 
-## Bild 8 – Lichter, Gold und Befehle
+## Bild 8 ✅ – Lichter, Gold und Befehle
 
 ```
 A large sprite sheet of 50 game icons for a historical strategy game, arranged in a precise grid of 5 rows and 10 columns with generous equal empty space between them, each icon centered in its own square cell, all icons the same size. Hand-painted stylized game icon style, soft painterly shading, thin dark outline, slight 3/4 view, consistent lighting from the top left, no text, no letters, no numbers, no labels, no national symbols, no frames, no people unless described, plain flat light gray background. Realistic materials for each era.
