@@ -39,6 +39,7 @@ Die Spiel-Fassungen sind ein erster Entwurf; wenn das Mittelalter gebaut wird, w
 | – | Eiserner Fackelständer mit Feuerkorb („Crownfire Torch“) | Licht/Original/fackelstaender_eisen_original.glb – 32 MB |
 | – | Gotischer Fackelständer aus Eisen auf drei Füßen („Gothic Iron Torch Stand“) | Licht/Original/fackelstaender_gotisch_original.glb – 32 MB |
 | – | Holzpfahl mit hängender Laterne („Rustic Lantern Post“) – Laternen an Wegen | Licht/Original/laternenpfahl_holz_original.glb – 22 MB |
+| `Licht/laternenpfahl_holz2.glb` (0,3 MB, 2500 Dreiecke) | Holzpfahl mit hängender Laterne, zweite Fassung („Rustic Lantern Post“, 15.11.) – für Wegbeleuchtung ab Mittelalter; Laterne hängt links am Arm in 1,2 m Höhe | Licht/Original/laternenpfahl_holz2_original.glb – 34 MB |
 
 ## Schiffe (nur Originale, Spiel-Fassung folgt mit dem Mittelalter)
 | Spiel-Fassung | Beschreibung | Meshy-Original |
