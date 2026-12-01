@@ -335,6 +335,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.00: Fackeln ohne weiße Kugeln – echtes Licht sitzt über der Flamme (sonst glühte der Fackelkopf weiß), Schein der Flamme orange statt weiß
 - [x] V3.01: Fackeln brennen wieder (in V3.00 fehlten Flamme und Licht durch einen Fehler); echtes Licht aus – bei allen Grafikstufen ein einfacher kleiner Lichtkreis (5,5 m), gut sichtbar
 - [x] V3.02: Fackelspitzen leuchten nachts sichtbar warm-orange (kein weißer Ball)
+- [x] V3.03: Fackel-Lichtkreis mit normaler Mischung statt Addieren – wird auf keinem Handy mehr weiß, auch wenn sich viele Kreise überlappen
 - [x] Icons: Kinder, Mauern, Straßen je Epoche (fertig ausgeschnitten), Allgemein-40 und Transport-40 (Bögen gesichert), weitere 8 Bögen à 50 Icons: 06_Texte/Icon_Prompts_alle_Epochen.md
 - [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
