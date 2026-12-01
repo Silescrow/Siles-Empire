@@ -355,6 +355,8 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.20: Klarere Meldung „Kriegerhütten voll (34/25 Krieger) – noch eine Kriegerhütte bauen“
 - [x] V3.21: Völker je Karte begrenzt (klein bis 4, mittel 8, groß 12, riesig 15, PC riesig 30)
 - [x] V3.22: Nur EIN Limit für die Gesamtbevölkerung der ganzen Karte, alle Völker zusammen (klein 1000, mittel 2000, groß 3000, riesig 4000) – kein festes Limit je Volk: wer mehr Land und Hütten hat, ist stärker; ist die Welt voll, wächst nur, wer andere besiegt
+- [x] V3.23: Bogenschütze im Bild mit Bogen in der Hand (Kriegerhütte und Auswahl-Fenster)
+- [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
 - [ ] Später: Einsteigen in Schiffe, Flugzeuge, Hubschrauber
