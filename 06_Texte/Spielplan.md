@@ -347,6 +347,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.12: Schutz gegen weißen Bildschirm – kaputte Lichtwerte (NaN) im Boden-Shader werden abgefangen
 - [x] V3.13: Gold seltener und schwerer zu finden (nur in Bergen, am Start weiter weg), Stein überall häufiger – Karte ca. 300 Steine zu 56 Goldfelsen
 - [x] V3.14: Gebirge an den echten Orten deutlich höher (Schneegipfel, weicher Anstieg), überall Hügel; Berge bis zur Schneegrenze begehbar und bebaubar (später Burg auf dem Berg), nur Felswände und Gipfel gesperrt; Höhenvorteil: von oben bis +30 % Schaden, Bogenschützen bis +3 Reichweite; Kamera nie im Berg; Haus-Symbol (und Taste H) springt reihum durch alle eigenen Hauptgebäude
+- [x] V3.15: Knopf „Mehrere“ beim Platzieren – nach ✓ gleich das nächste Gebäude setzen (je Baustelle die 2 nächsten gewählten Bauern, dann freie), ✕ beendet; −/+ gedrückt halten = 10er-Schritte bei allen Mengen
 - [x] Icons: Kinder, Mauern, Straßen je Epoche (fertig ausgeschnitten), Allgemein-40 und Transport-40 (Bögen gesichert), weitere 8 Bögen à 50 Icons: 06_Texte/Icon_Prompts_alle_Epochen.md
 - [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
