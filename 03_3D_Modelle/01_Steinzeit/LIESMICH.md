@@ -97,6 +97,7 @@ Jedes Modell liegt zweimal vor: die **Spiel-Fassung** (fürs Handy verkleinert) 
 | Spiel-Fassung | Beschreibung | Meshy-Original |
 |---|---|---|
 | `banner.glb` | Stoffbanner am Stadtzentrum, im Spiel | Original/banner_original.glb – 6 MB |
+| `fackel_gebunden.glb` | Gebundene Fackel – Holzstab mit umwickeltem Kopf („Bound Torch“), Wegefackel im Spiel seit V2.91 | Original/fackel_gebunden_original.glb – 26 MB |
 | `bank.glb` | Holzbank, im Spiel | Original/bank_original.glb – 10 MB |
 | `thron.glb` | Häuptlingsthron, im Spiel | Original/thron_original.glb – 73 MB |
 | `werkzeuge.glb` | Werkzeug-Sammlung, im Spiel | Original/werkzeuge_original.glb – 36 MB |
