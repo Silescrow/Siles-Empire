@@ -351,6 +351,9 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.16: Krieger werden aus freien Bauern ausgebildet (Bauer geht zur Kriegerhütte, Kosten Nahrung/Holz/Gold bleiben), Krieger wohnen in der Kriegerhütte (10 je Hütte) und zählen nicht zur Hütten-Bevölkerung; −10/+10-Knöpfe bei allen Mengen; „Mehrere“ ist bei jedem Bauen wieder aus; Familien wachsen langsamer (Geburt je Hütte alle ~110 s statt 35 s, Kindheit länger, 70 Nahrung)
 - [x] V3.17: Verbündete fragen weiterhin um Hilfe, aber mit Abständen (je Verbündetem höchstens alle 7 min, alle zusammen höchstens alle 4 min; nach Hilfe 10 min, nach Absage 8 min Ruhe)
 - [x] V3.18: Krieger wohnen in normalen Hütten und zählen zur Bevölkerung (kein Limit in der Kriegerhütte mehr); ausgebildet weiter aus freien Bauern, die zur Kriegerhütte laufen; Update-Hinweis im Spiel oben, verschwindet nach 6 s
+- [x] V3.19: Krieger wohnen in Kriegerhütten (25 je Hütte, mehr Hütten = mehr Krieger) und werden aus der normalen Bevölkerung ausgebildet (weniger Bauern); bei z. B. 10 bestellten laufen 10 freie Bauern gleichzeitig zur Kriegerhütte, gehen hinein und kommen nacheinander als Krieger heraus; Knopf heißt „Mehrere Hütten bauen“ und ist nach dem Bauen immer wieder aus
+- [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
+- [ ] Später: Einsteigen in Schiffe, Flugzeuge, Hubschrauber
 - [ ] Später: Kaserne – eigene Unterkunft für Krieger mit viel Platz (100 oder mehr)
 - [x] Icons: Kinder, Mauern, Straßen je Epoche (fertig ausgeschnitten), Allgemein-40 und Transport-40 (Bögen gesichert), weitere 8 Bögen à 50 Icons: 06_Texte/Icon_Prompts_alle_Epochen.md
 - [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
