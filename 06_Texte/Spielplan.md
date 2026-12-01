@@ -353,6 +353,9 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.18: Krieger wohnen in normalen Hütten und zählen zur Bevölkerung (kein Limit in der Kriegerhütte mehr); ausgebildet weiter aus freien Bauern, die zur Kriegerhütte laufen; Update-Hinweis im Spiel oben, verschwindet nach 6 s
 - [x] V3.19: Krieger wohnen in Kriegerhütten (25 je Hütte, mehr Hütten = mehr Krieger) und werden aus der normalen Bevölkerung ausgebildet (weniger Bauern); bei z. B. 10 bestellten laufen 10 freie Bauern gleichzeitig zur Kriegerhütte, gehen hinein und kommen nacheinander als Krieger heraus; Knopf heißt „Mehrere Hütten bauen“ und ist nach dem Bauen immer wieder aus
 - [x] V3.20: Klarere Meldung „Kriegerhütten voll (34/25 Krieger) – noch eine Kriegerhütte bauen“
+- [x] V3.21: Völker je Karte begrenzt (klein bis 4, mittel 8, groß 12, riesig 15, PC riesig 30)
+- [x] V3.22: Nur EIN Limit für die Gesamtbevölkerung der ganzen Karte, alle Völker zusammen (klein 1000, mittel 2000, groß 3000, riesig 4000) – kein festes Limit je Volk: wer mehr Land und Hütten hat, ist stärker; ist die Welt voll, wächst nur, wer andere besiegt
+- [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
 - [ ] Später: Einsteigen in Schiffe, Flugzeuge, Hubschrauber
 - [ ] Später: Kaserne – eigene Unterkunft für Krieger mit viel Platz (100 oder mehr)
