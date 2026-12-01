@@ -338,6 +338,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.03: Fackel-Lichtkreis mit normaler Mischung statt Addieren – wird auf keinem Handy mehr weiß, auch wenn sich viele Kreise überlappen
 - [x] V3.04: Fackel-Lichtkreis durchsichtiger – der Weg bleibt nachts gut erkennbar, Licht trotzdem sichtbar
 - [x] V3.05: Fackellicht neu – direkt im Boden- und Weg-Shader (Licht × Bodenfarbe): Weg und Gras um die Fackel werden warm beleuchtet, die Wegstruktur bleibt sichtbar, keine Lichtfolie mehr, kann nicht weiß werden; Lagerfeuer am Stadtzentrum genauso; Flammen werden nicht mehr vom Weg verdeckt
+- [x] V3.06: Fackellicht ohne runden Rand – weicher Verlauf, der ins Dunkle ausläuft, etwas schwächer
 - [x] Icons: Kinder, Mauern, Straßen je Epoche (fertig ausgeschnitten), Allgemein-40 und Transport-40 (Bögen gesichert), weitere 8 Bögen à 50 Icons: 06_Texte/Icon_Prompts_alle_Epochen.md
 - [ ] Boote je Epoche: Steinzeit Floß · Bronzezeit Ruderboot (Meshy Weathered Wooden Rowboat) · Antike/Mittelalter Fischerboot mit Netzen (Meshy The Fishing Boat With Nets) · Industrie Fischkutter · Moderne Trawler
 - [ ] Gold heißt immer „Gold“, nur das Symbol wechselt je Epoche (Brocken → Münzen → Barren); ab Antike Steuern (Satz niedrig/mittel/hoch, Zufriedenheit) und Handelskarren als Gold-Einnahme; keine zweite Währung
