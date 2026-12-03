@@ -374,6 +374,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.40: Gegnerzahl frei wählbar, egal welche Kartengröße (bis 14 am Handy, 29 am PC); Weltkarte „Riesig“ wieder da (4160 m, halb so groß wie früher)
 - [x] V3.41: Auch auf der kleinen Karte beliebig viele Gegner: Startplätze werden notfalls weiter weg gesucht, jedes Volk bekommt sein eigenes Gebiet und Abstand (getestet: 15 Völker auf Klein, kleinster Abstand 36 m statt 24 m)
 - [x] V3.44: Gegnerzahl je Kartengröße: Klein bis 5, Mittel bis 8, Groß bis 10, Riesig bis 15. Enthält V3.41–V3.43
+- [x] V3.45: Freies Spiel kinderleicht: Assistent in 4 Schritten – 1 Dein Volk, 2 Gegner (antippen, Rest kommt zufällig), 3 Freunde (Gegner zum Verbündeten machen), 4 Welt & Start (Kartengröße mit „bis X Gegner“, Stärke Leicht/Mittel/Schwer); jeder Schritt mit 🎲 Zufall; Epochen, Start-Vorrat und Ernte unter „⚙ Mehr Optionen“; Fenster immer gleich groß, kein Scrollen
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
