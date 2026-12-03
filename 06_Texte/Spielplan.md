@@ -388,6 +388,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.57: Freies Spiel: beim Öffnen ist auch dein eigenes Volk nicht vorausgewählt – oben steht „Wähle dein Volk“ und „① Wähle zuerst deine Zivilisation“; 🎲 wählt dann ein zufälliges eigenes Volk; ohne eigenes Volk startet die Schlacht nicht
 - [x] V3.58: Freies Spiel: eigenes Volk (golden „DU“) nochmal antippen wählt es ab – dann wieder „① Wähle zuerst deine Zivilisation“ und ein anderes Volk antippen
 - [x] V3.59: Weltkarten: ein Viertel der Fläche vom Anfang (Klein 1920, Mittel 2880, Groß 4160, Riesig 6400 m), Gebiete überall 70 × 70 m – Platz für viele Gebäude, ein Land = ein bis wenige Gebiete; Bauen fast überall möglich: gesperrt sind nur echte Felswände (Steigungsgrenze passt sich der Kartengröße an) und hohe Gipfel – im Test nur noch 5–7 % des Landes zu steil
+- [x] V3.60: Gebiete größer (Klein 100, Mittel 120, Groß 140, Riesig 160 m) – Platz für eine ganze Stadt; jedes Volk bekommt sein eigenes Gebiet nahe der echten Heimat und startet genau in dessen Mitte (Test: meist 0–10 m daneben, kein Gebiet doppelt); berühmte Gipfel auf kleinen Karten flacher und breiter – Bergmassive statt Nadeln, an den Hängen kann man bauen
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
