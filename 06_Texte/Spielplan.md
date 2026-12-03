@@ -376,6 +376,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.44: Gegnerzahl je Kartengröße: Klein bis 5, Mittel bis 8, Groß bis 10, Riesig bis 15. Enthält V3.41–V3.43
 - [x] V3.45: Freies Spiel kinderleicht: Assistent in 4 Schritten – 1 Dein Volk, 2 Gegner (antippen, Rest kommt zufällig), 3 Freunde (Gegner zum Verbündeten machen), 4 Welt & Start (Kartengröße mit „bis X Gegner“, Stärke Leicht/Mittel/Schwer); jeder Schritt mit 🎲 Zufall; Epochen, Start-Vorrat und Ernte unter „⚙ Mehr Optionen“; Fenster immer gleich groß, kein Scrollen
 - [x] V3.46: Gegnerzahl je Kartengröße: Klein bis 10, Mittel bis 15, Groß bis 20, Riesig alle 29 Völker
+- [x] V3.47: Schritt 3 heißt jetzt „Verbündete“; es bleibt immer mindestens ein Gegner – wer alle zu Verbündeten machen will, bekommt den Hinweis „Mindestens ein Gegner muss bleiben“ (auch Würfel und Gegnerzahl achten darauf, beim Spielstart zusätzlich abgesichert)
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
