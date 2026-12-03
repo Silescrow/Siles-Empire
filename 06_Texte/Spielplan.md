@@ -379,6 +379,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.47: Schritt 3 heißt jetzt „Verbündete“; es bleibt immer mindestens ein Gegner – wer alle zu Verbündeten machen will, bekommt den Hinweis „Mindestens ein Gegner muss bleiben“ (auch Würfel und Gegnerzahl achten darauf, beim Spielstart zusätzlich abgesichert)
 - [x] V3.49: Startmenü: unter „Riesig“ steht jetzt „alle 30“ (du + 29 Gegner = alle 30 Völker). Enthält V3.48: Freies Spiel wieder auf einer Seite mit Reitern Ich · Gegner · Verbündete
 - [x] V3.50: Freies Spiel: das Fenster scrollt nie mehr – ist der Bildschirm niedriger (z. B. mit Browserleiste), wird das ganze Fenster passend verkleinert, alle Knöpfe bleiben sichtbar
+- [x] V3.51: Freies Spiel: keine Reiter mehr – Volk antippen öffnet die Auswahl Ich · Neutral · Verbündet · Feind · Nicht dabei; alle Völker starten neutral (wie in der Steinzeit kennt sich niemand), 🎲 füllt zufällig auf, Max-Knopf neben der Völkerzahl; im Spiel kann neutrale KI dir den Krieg erklären (öfter wenn schlecht gelaunt, hart oder stark, nie in den ersten 7 Minuten) oder ein Bündnis anbieten
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
