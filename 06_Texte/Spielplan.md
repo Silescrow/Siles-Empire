@@ -366,6 +366,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.31: FPS-Anzeige oben rechts unter den Knöpfen statt unten rechts (Fehler aus V3.30 behoben: Text wurde nicht angezeigt)
 - [x] V3.32: FPS-Anzeige nur mit der Zahl (oben rechts)
 - [x] V3.33: Bogen richtig herum in der Hand (Sehne zum Schützen, Bogen nach außen gewölbt)
+- [x] V3.34: Volk erobert, sobald Stadtzentrum und alle Kriegerhütten zerstört sind – übrige verstreute Krieger halten es nur noch 30 s am Leben (vorher musste jeder einzelne Krieger irgendwo auf der Karte gefunden werden); für dich gibt es dabei eine Warnung
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
