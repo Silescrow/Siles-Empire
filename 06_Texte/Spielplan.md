@@ -369,6 +369,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.34: Volk erobert, sobald Stadtzentrum und alle Kriegerhütten zerstört sind – übrige verstreute Krieger halten es nur noch 30 s am Leben (vorher musste jeder einzelne Krieger irgendwo auf der Karte gefunden werden); für dich gibt es dabei eine Warnung
 - [x] V3.35: Eroberung wie Empire Earth 2, ohne Suchen: sind ALLE Stadtzentren und Kriegerhütten eines Volkes (in allen Ländern, Baustellen zählen mit) zerstört, ist es sofort erobert – übrige Bauern, Krieger und Gebäude verschwinden; Warnung, wenn du nur noch eins davon hast
 - [x] V3.36: Eroberung genau wie Empire Earth 2 – besiegt erst, wenn alle Stadtzentren, Kriegerhütten UND alle Krieger weg sind; die letzten Krieger blinken rot auf der kleinen Karte, Meldung „… hat kein Stadtzentrum mehr – noch N Krieger übrig“ (ab 3 Kriegern jede weitere Zahl); Warnung für dich
+- [x] V3.37: Alle Weltkarten kleiner – Klein 2560 (vorher 3840), Mittel 3840 (5760), Groß 5760 (8320), Riesig 8320 (12800); Kartengröße wird jetzt richtig im Spielstand gespeichert (alte Spielstände behalten ihre Größe)
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
