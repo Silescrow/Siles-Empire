@@ -372,6 +372,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.37: Alle Weltkarten kleiner – Klein 2560 (vorher 3840), Mittel 3840 (5760), Groß 5760 (8320), Riesig 8320 (12800); Kartengröße wird jetzt richtig im Spielstand gespeichert (alte Spielstände behalten ihre Größe)
 - [x] V3.39: Zufriedenheit realistisch: das Volk ist von Haus aus froh (62) und bleibt es auch bei normalen Steuern; unzufrieden nur bei hohen Steuern (−30) oder Hungersnot (leere Vorräte −30, knapp −10); fehlende Hütten (−6) und Krieger (−4) nur kleine Abzüge; keine Steuern +12, niedrig +6. Enthält V3.38: Karten halb so groß, Riesig entfällt, kleinere Gebiete auf Klein
 - [x] V3.40: Gegnerzahl frei wählbar, egal welche Kartengröße (bis 14 am Handy, 29 am PC); Weltkarte „Riesig“ wieder da (4160 m, halb so groß wie früher)
+- [x] V3.41: Auch auf der kleinen Karte beliebig viele Gegner: Startplätze werden notfalls weiter weg gesucht, jedes Volk bekommt sein eigenes Gebiet und Abstand (getestet: 15 Völker auf Klein, kleinster Abstand 36 m statt 24 m)
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
