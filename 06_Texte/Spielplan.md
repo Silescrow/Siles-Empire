@@ -356,6 +356,8 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.21: Völker je Karte begrenzt (klein bis 4, mittel 8, groß 12, riesig 15, PC riesig 30)
 - [x] V3.22: Nur EIN Limit für die Gesamtbevölkerung der ganzen Karte, alle Völker zusammen (klein 1000, mittel 2000, groß 3000, riesig 4000) – kein festes Limit je Volk: wer mehr Land und Hütten hat, ist stärker; ist die Welt voll, wächst nur, wer andere besiegt
 - [x] V3.23: Bogenschütze im Bild mit Bogen in der Hand (Kriegerhütte und Auswahl-Fenster)
+- [x] V3.24: Schwarzes Bild, weil das Handy die Grafik wegnimmt – Spiel speichert sofort, lädt neu und spielt automatisch weiter
+- [x] V3.25: Einfrieren behoben (schwarzes Bild, 0 FPS nach „Ein Paar ist in die neue Hütte gezogen“) – Fehler stoppen das Spiel nicht mehr und werden als Meldung gezeigt; Umzug nur mit lebenden Bauern; Krieger wohnen nicht in Wohnhütten
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
