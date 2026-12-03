@@ -367,6 +367,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.32: FPS-Anzeige nur mit der Zahl (oben rechts)
 - [x] V3.33: Bogen richtig herum in der Hand (Sehne zum Schützen, Bogen nach außen gewölbt)
 - [x] V3.34: Volk erobert, sobald Stadtzentrum und alle Kriegerhütten zerstört sind – übrige verstreute Krieger halten es nur noch 30 s am Leben (vorher musste jeder einzelne Krieger irgendwo auf der Karte gefunden werden); für dich gibt es dabei eine Warnung
+- [x] V3.35: Eroberung wie Empire Earth 2, ohne Suchen: sind ALLE Stadtzentren und Kriegerhütten eines Volkes (in allen Ländern, Baustellen zählen mit) zerstört, ist es sofort erobert – übrige Bauern, Krieger und Gebäude verschwinden; Warnung, wenn du nur noch eins davon hast
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
