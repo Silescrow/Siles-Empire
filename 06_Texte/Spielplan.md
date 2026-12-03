@@ -386,6 +386,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.55: Freies Spiel: beim Öffnen ist kein Volk vorgemerkt – selbst antippen oder 🎲 Zufall (wählt 5, bzw. würfelt die gewählten neutralen neu); ohne Völker startet die Schlacht nicht (Hinweis); Zähler zeigt genau die gewählten Völker
 - [x] V3.56: Freies Spiel: ① zuerst dein eigenes Volk antippen, ② Völker antippen (kommen gleich neutral dazu) oder 🎲 Zufall, ③ ein gewähltes Volk antippen öffnet ein kleines Fenster: Neutral (vorgewählt) · Verbündet · Feind, darunter klein „entfernen“
 - [x] V3.57: Freies Spiel: beim Öffnen ist auch dein eigenes Volk nicht vorausgewählt – oben steht „Wähle dein Volk“ und „① Wähle zuerst deine Zivilisation“; 🎲 wählt dann ein zufälliges eigenes Volk; ohne eigenes Volk startet die Schlacht nicht
+- [x] V3.58: Freies Spiel: eigenes Volk (golden „DU“) nochmal antippen wählt es ab – dann wieder „① Wähle zuerst deine Zivilisation“ und ein anderes Volk antippen
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
