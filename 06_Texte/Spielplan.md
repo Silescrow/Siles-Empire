@@ -358,6 +358,8 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.23: Bogenschütze im Bild mit Bogen in der Hand (Kriegerhütte und Auswahl-Fenster)
 - [x] V3.24: Schwarzes Bild, weil das Handy die Grafik wegnimmt – Spiel speichert sofort, lädt neu und spielt automatisch weiter
 - [x] V3.25: Einfrieren behoben (schwarzes Bild, 0 FPS nach „Ein Paar ist in die neue Hütte gezogen“) – Fehler stoppen das Spiel nicht mehr und werden als Meldung gezeigt; Umzug nur mit lebenden Bauern; Krieger wohnen nicht in Wohnhütten
+- [x] V3.26: Absturz behoben (Hauptgebäude nicht anklickbar, Einfrieren) – beim Umbau V3.22 versehentlich gelöschte Krieger-Zählung wiederhergestellt
+- [x] V3.27: Gesamtprüfung A–Z (Code-Prüfung aller Dateien, alle Gebäude und Knöpfe, 8 min KI-Spiel, Krieg und Eroberung, volle Welt, Speichern/Laden, Grafikverlust): doppelte Funktionen getrennt (Lager-Haufen werden wieder gezeigt), Fehler beim Rauswerfen aus dem Online-Spiel, Kosten auf den Karten überlappten den Namen
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
