@@ -396,6 +396,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.65: V3.65: Neue 3D-Icons (Menü zeitlos, im Spiel Steinzeit), Startgebiet bevorzugt ganz an Land
 - [x] V3.66: V3.66: Neues Völker-Icon (Menschen verschiedener Völker), neue Schatztruhe
 - [x] V3.67: V3.67: Gebiete nach echten Ländern geschnitten (Türkei links/rechts auf Klein), Start in zufälligem Gebiet des Heimatlandes, Stadtzentrum mittig mit Bauplatz
+- [x] V3.68: V3.68: Doppeltipp auf eine Einheit wählt nur alle sichtbaren der gleichen Sorte
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
