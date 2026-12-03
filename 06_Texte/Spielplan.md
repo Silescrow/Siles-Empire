@@ -364,6 +364,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.29: Alle Gebäude eines Volkes zerstört (Straßen, Mauern, Fackeln zählen nicht) = Zivilisation ausgelöscht: übrige Leute und Bauten verschwinden, Land und alle Rohstoffe gehen an den Eroberer, Meldung „Du hast … komplett erobert – die Zivilisation wurde ausgelöscht“; bei Kapitulation genauso; besiegte Völker verschwinden aus der Diplomatie
 - [x] V3.30: Figuren (Bauer, Bäuerin, Krieger, Ochse) auf Grafik Niedrig mit etwa halb so vielen Dreiecken (bei 190 Figuren 1,4 Mio → 0,7 Mio); FPS-Anzeige zeigt bei unter 25 FPS, woran es liegt (Logik ms, Bild ms, Teile, Dreiecke, Figuren)
 - [x] V3.31: FPS-Anzeige oben rechts unter den Knöpfen statt unten rechts (Fehler aus V3.30 behoben: Text wurde nicht angezeigt)
+- [x] V3.32: FPS-Anzeige nur mit der Zahl (oben rechts)
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
