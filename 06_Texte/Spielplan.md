@@ -362,6 +362,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.27: Gesamtprüfung A–Z (Code-Prüfung aller Dateien, alle Gebäude und Knöpfe, 8 min KI-Spiel, Krieg und Eroberung, volle Welt, Speichern/Laden, Grafikverlust): doppelte Funktionen getrennt (Lager-Haufen werden wieder gezeigt), Fehler beim Rauswerfen aus dem Online-Spiel, Kosten auf den Karten überlappten den Namen
 - [x] V3.28: Beute wie Empire Earth 2 – wer ein Volk erobert, bekommt alle seine gesammelten Rohstoffe (Meldung „Beute: …“); Schwert erscheint über dem angegriffenen Gebäude/der Einheit; am PC wird der Mauszeiger mit gewählten Kriegern über Feinden zum Schwert
 - [x] V3.29: Alle Gebäude eines Volkes zerstört (Straßen, Mauern, Fackeln zählen nicht) = Zivilisation ausgelöscht: übrige Leute und Bauten verschwinden, Land und alle Rohstoffe gehen an den Eroberer, Meldung „Du hast … komplett erobert – die Zivilisation wurde ausgelöscht“; bei Kapitulation genauso; besiegte Völker verschwinden aus der Diplomatie
+- [x] V3.30: Figuren (Bauer, Bäuerin, Krieger, Ochse) auf Grafik Niedrig mit etwa halb so vielen Dreiecken (bei 190 Figuren 1,4 Mio → 0,7 Mio); FPS-Anzeige zeigt bei unter 25 FPS, woran es liegt (Logik ms, Bild ms, Teile, Dreiecke, Figuren)
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
