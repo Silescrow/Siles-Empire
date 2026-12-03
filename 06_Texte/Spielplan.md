@@ -393,6 +393,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.62: Alle Karten doppelt so groß (Klein 3840, Mittel 5760, Groß 8320, Riesig 12800 m) und Gebiete doppelt so groß (60 × 60 m) – Türkei auf Klein weiter 2–3 Gebiete, jedes Gebiet mit viel Platz; Stadtzentrum immer genau in der Gebietsmitte (Test: 0–10 m), jedes Volk eigenes Gebiet
 - [x] V3.63: Gebiete jetzt gleich groß und symmetrisch: regelmäßige Sechsecke (Bienenwaben), nur Küsten schneiden ab; Gebietsgröße je Karte so, dass z. B. die Türkei auf Klein 2, Mittel 3, Groß 4, Riesig 5 Gebiete hat; Stadtzentrum genau in der Mitte des Startgebiets (Test: meist 0–2 m); Knopf „Helfer rein“ im Stadtzentrum entfernt; alte Spielstände behalten ihre Gebiete
 - [x] V3.64: Start: das Stadtzentrum steht immer genau in der Mitte des Startgebiets – liegt die Mitte im Wasser oder an einer Felswand, bekommt das Volk das nächste passende Gebiet (Test: alle 27 Völker auf Klein und Riesig mittig)
+- [x] V3.65: V3.65: Neue 3D-Icons (Menü zeitlos, im Spiel Steinzeit), Startgebiet bevorzugt ganz an Land
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
