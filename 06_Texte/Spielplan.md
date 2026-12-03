@@ -384,6 +384,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.53: Startmenü: Auswahl nur noch Ich · Neutral · Verbündet – Krieg entsteht im Spiel: die KI erklärt ihn dir oder du selbst in der Diplomatie; früher als Feind gewählte Völker sind jetzt neutral
 - [x] V3.54: Freies Spiel: oben 👑 dein Volk (antippen zum Ändern); die mitspielenden Völker sind sofort sichtbar markiert, die übrigen ausgegraut; ein Klick auf ein Volk: dabei (⚪ neutral) → 🤝 verbündet → raus; − / + / Max nehmen zufällige Völker dazu oder weg, 🎲 würfelt die neutralen neu; unter „⚙ Mehr“ neuer Schalter Diplomatie: Alle neutral oder Alle im Krieg (wie EE2)
 - [x] V3.55: Freies Spiel: beim Öffnen ist kein Volk vorgemerkt – selbst antippen oder 🎲 Zufall (wählt 5, bzw. würfelt die gewählten neutralen neu); ohne Völker startet die Schlacht nicht (Hinweis); Zähler zeigt genau die gewählten Völker
+- [x] V3.56: Freies Spiel: ① zuerst dein eigenes Volk antippen, ② Völker antippen (kommen gleich neutral dazu) oder 🎲 Zufall, ③ ein gewähltes Volk antippen öffnet ein kleines Fenster: Neutral (vorgewählt) · Verbündet · Feind, darunter klein „entfernen“
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
