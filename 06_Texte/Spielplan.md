@@ -403,6 +403,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.72: V3.72: Weg-Kurven durch Antippen der Strecke und Ziehen zur Seite, Ende verschiebbar
 - [x] V3.73: V3.73: Wege wahlweise gerade (mit Ziehen zur Kurve) oder freihändig gemalt
 - [x] V3.74: V3.74: Start direkt ins Menü, Ton und Vollbild beim ersten Tipp irgendwo
+- [x] V3.75: V3.75: Kapitulieren nicht mehr im Menü, sondern unter Diplomatie → Krieg (mit Nachfrage)
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
