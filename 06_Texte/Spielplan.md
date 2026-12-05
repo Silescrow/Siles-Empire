@@ -425,6 +425,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.95: V3.95: Ein System überall (Stadtzentrum, Kriegerhütte, Jäger/Steinmetz & Co., Zu Bauern, Fordern, Schenken/Handel): Schrittweite oben, − links, + rechts, Haken-Stein-Balken mit Text und Kosten; X-Stein für Abbrechen/Zurück
 - [x] V3.96: V3.96: Vorgemerkte Ausbildung zeigt einen orangen Balken (Rohstoffe % / wartet auf Platz), Marktkarten zeigen den Vorrat
 - [x] V3.97: V3.97: Angegriffene eigene Gebiete blinken rot auf Mini- und Weltkarte (⚠️-Knopf springt hin), eigene Angriffe orange; feindliche Gebäude/Einheiten zeigen „Wird angegriffen – von N deiner Leute“
+- [x] V3.98: V3.98: Auswahl-Fenster für Soldaten/Einheiten in einer flachen Zeile, kleinere Knöpfe – mehr Platz zum Angreifen auf der Karte
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
