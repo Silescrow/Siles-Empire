@@ -416,6 +416,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.85: V3.85: Nach Anmeldung/Registrierung direkt ins Hauptmenü
 - [x] V3.86: V3.86: Ladebildschirm ohne Ränder, Schriftzug oben, Ladebalken unten
 - [x] V3.87: V3.87: Soldaten sammeln nichts (Büsche, Holz …) – sie gehen nur hin
+- [x] V3.88: V3.88: Alle Soldaten brauchen 10 Sekunden Ausbildung
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
