@@ -422,6 +422,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.92: V3.92: Bauern, Ochsen, Flöße und Soldaten 10 s; großer Ausbildungsbalken mit Sekunden; Mehr verlangen als Karten mit + links und − rechts
 - [x] V3.93: V3.93: Einheitliche Mengen-Zeilen – Ausbilden −10 − · Einheit · + +10, Mehr verlangen −1000 −100 −10 · Rohstoff · +10 +100 +1000
 - [x] V3.94: V3.94: Mengen mit Schrittweite oben (Ausbilden 1/10, Fordern 10/100/1000), nur − links und + rechts; Angebotsfenster, Meldungen und Knöpfe im Epochen-Look
+- [x] V3.95: V3.95: Ein System überall (Stadtzentrum, Kriegerhütte, Jäger/Steinmetz & Co., Zu Bauern, Fordern, Schenken/Handel): Schrittweite oben, − links, + rechts, Haken-Stein-Balken mit Text und Kosten; X-Stein für Abbrechen/Zurück
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
