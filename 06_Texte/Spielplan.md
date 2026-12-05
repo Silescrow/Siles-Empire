@@ -431,6 +431,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V4.01: V4.01: Ländergrenzen im Spiel erst ab weiter Zoomstufe sichtbar
 - [x] V4.02: V4.02: Baumenü als Raster (6 pro Reihe, Wichtiges zuerst, Gesperrtes hinten), Baumenü nicht mehr zusammengedrückt, Spielmenü/Einstellungen/Weltkarten-Knöpfe im Steinzeit-Look, Kapitulieren rot, Marktvorrat nicht abgeschnitten
 - [x] V4.03: V4.03: Marktvorrat mit Tausenderpunkt und ohne Überlappung; Spielfenster werden automatisch verkleinert, wenn sie mehr als gut die Hälfte des Bildschirms bräuchten; kompaktere Zeilen
+- [x] V4.04: Fenster-Durchgang: TC/Kriegerhütte/Jäger mit fester Knopfreihe, Markt in einer Reihe mit vollem Vorrat, Fenster weichen der Minikarte aus, Fenster hinter Dialogen ausgeblendet, Minikarte flach 2D, Ausbildungsschlange + Fortschritt + Vorgemerktes werden gespeichert
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
