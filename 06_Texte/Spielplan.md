@@ -420,6 +420,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.89: V3.89: Schönes Marktfenster mit Steinzeit-Icons (links kaufen, rechts verkaufen, 100/500/1000), Restsekunden bei Ausbildung, Forderung in 100er/500er/1000er-Schritten
 - [x] V3.90: V3.90: Marktkarten passen sich der Fensterbreite an – nichts ragt mehr über den Rand
 - [x] V3.92: V3.92: Bauern, Ochsen, Flöße und Soldaten 10 s; großer Ausbildungsbalken mit Sekunden; Mehr verlangen als Karten mit + links und − rechts
+- [x] V3.93: V3.93: Einheitliche Mengen-Zeilen – Ausbilden −10 − · Einheit · + +10, Mehr verlangen −1000 −100 −10 · Rohstoff · +10 +100 +1000
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
