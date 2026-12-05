@@ -409,6 +409,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.78: V3.78: Mehrere Kriegerhütten/Kasernen teilen sich die Ausbildung und bilden gleichzeitig aus
 - [x] V3.79: V3.79: Spielmenü nur noch Einstellungen und Zum Hauptmenü (✕ = weiter)
 - [x] V3.80: V3.80: Anmeldedaten auf dem Gerät merken – automatisch wieder angemeldet, sonst nur ANMELDEN drücken
+- [x] V3.81: V3.81: Anmelden mit Name oder E-Mail – der Name geht auf jedem Gerät, auf dem man schon einmal angemeldet war
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
