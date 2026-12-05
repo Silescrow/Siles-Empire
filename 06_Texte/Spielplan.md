@@ -414,6 +414,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V3.83: V3.83: Beim Wieder-Anmelden steht der Benutzername statt der E-Mail
 - [x] V3.84: V3.84: Ohne Internet oder als HTML-Datei startet das Spiel ohne Silescrow-ID-Pflicht
 - [x] V3.85: V3.85: Nach Anmeldung/Registrierung direkt ins Hauptmenü
+- [x] V3.86: V3.86: Ladebildschirm ohne Ränder, Schriftzug oben, Ladebalken unten
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
