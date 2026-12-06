@@ -433,6 +433,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V4.03: V4.03: Marktvorrat mit Tausenderpunkt und ohne Überlappung; Spielfenster werden automatisch verkleinert, wenn sie mehr als gut die Hälfte des Bildschirms bräuchten; kompaktere Zeilen
 - [x] V4.04: Fenster-Durchgang: TC/Kriegerhütte/Jäger mit fester Knopfreihe, Markt in einer Reihe mit vollem Vorrat, Fenster weichen der Minikarte aus, Fenster hinter Dialogen ausgeblendet, Minikarte flach 2D, Ausbildungsschlange + Fortschritt + Vorgemerktes werden gespeichert
 - [x] V4.05: Nach Kapitulation/Auslöschung gehen die Gebiete nicht mehr automatisch an den Sieger, sondern werden frei; beansprucht werden sie erst mit einem gebauten Stadtzentrum (Beute bleibt)
+- [x] V4.06: Leistungstest: schaltet Wasser, Gelände, Natur, Gebäude, Leute, Effekte, Auflösung und Zeichnen nacheinander ab, zeigt FPS + ms + Aufrufe + Dreiecke + Gerät, Knopf Ergebnis kopieren
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
