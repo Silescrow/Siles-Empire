@@ -436,6 +436,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V4.06: Leistungstest: schaltet Wasser, Gelände, Natur, Gebäude, Leute, Effekte, Auflösung und Zeichnen nacheinander ab, zeigt FPS + ms + Aufrufe + Dreiecke + Gerät, Knopf Ergebnis kopieren
 - [x] V4.07: FPS: fertige Wege pro Kachel zu einem Mesh zusammengefasst, Fackeln mit Mini-Flamme (5 statt 14 Teile) und nur in der Nähe sichtbar, weit entfernte Gebäude werden aus der Szene genommen
 - [x] V4.08: FPS: Fackelflammen als ein gemeinsames Punkte-Objekt (1 Aufruf statt tausende), Leistungstest erweitert um Logik-Zeiten je Bereich, sichtbare Teile und Bauten-Liste
+- [x] V4.09: Diplomatie: Bündnis nie umsonst – Preis mindestens 2000 eines Rohstoffs bzw. 500 Gold; Frieden nach Krieg weiter per Preis möglich
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
