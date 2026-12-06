@@ -439,6 +439,7 @@ Ein gemeinsames **Silescrow ID**-Konto (Firebase-Projekt silescrow-cup) für all
 - [x] V4.09: Diplomatie: Bündnis nie umsonst – Preis mindestens 2000 eines Rohstoffs bzw. 500 Gold; Frieden nach Krieg weiter per Preis möglich
 - [x] V4.10: Diplomatie: Preis-Tabelle je Epoche (Wert-Punkte, Gold 3-fach, Untergrenze 500 in der Steinzeit), gemischte Forderungen, Anders bieten; KI-Völker verbünden sich und führen Krieg untereinander (Punkte im Bündnisfenster); 10 Epochen-Fenster eingebaut; KI baut Kriegerhütte/Türme früher und größere Armee; Fackelstäbe zusammengefasst
 - [x] V4.11: FPS-Fix: automatisch gesetzte und geladene Fackeln/Wege werden zusammengefasst (vorher nur selbst gebaute)
+- [x] V4.12: Leistungstest Pro: Kamera-Zoom/Schwenken/Drehen, jede Ebene, jede Gebäude-/Einheitenart, jedes Volk, Auflösung, Nacht, Fenster; 1%-Tiefstwert, schlimmstes Bild mit Ursache, Ruckler. FPS: Leute weit weg werden nicht gezeichnet und aus der Szene genommen
 - [ ] Später: eigenes Symbol „alle Krieger“ (Schild mit Axt, Speer, Bogen) statt Mann mit Speer
 - [ ] Später: Figuren sparsamer zeichnen (weit weg einfach, außerhalb des Bildes gar nicht, gebündelt) für viele Leute ohne FPS-Einbruch
 - [ ] Später: Leute in Häuser, Türme und alle Gebäude schicken (wie Empire Earth 2)
