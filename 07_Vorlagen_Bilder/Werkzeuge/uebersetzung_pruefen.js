@@ -1,0 +1,27 @@
+const {chromium}=require('playwright');
+const L=+(process.argv[2]||1);
+(async()=>{const br=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const p=await br.newPage({viewport:{width:844,height:390},deviceScaleFactor:2,hasTouch:true}); const errs=[]; p.on('pageerror',e=>errs.push(e.message));
+await p.addInitScript(L=>{ try{ const s=JSON.parse(localStorage.getItem('ee_settings')||'{}'); s.lang=L; s.langSet=1; localStorage.setItem('ee_settings',JSON.stringify(s)); }catch(e){} }, L);
+await p.goto('http://localhost:8766/index.html?l'+Date.now());
+await p.waitForFunction(()=>window.EEGame,null,{timeout:60000});
+const GW=require('./deutsche_woerter.json'); const GER=new RegExp('[äöüÄÖÜß]|\\b('+GW.join('|')+')\\b');
+const scan=async(tag)=>{ const r=await p.evaluate((src)=>{ const GER=new RegExp(src.s,src.f); const out=new Set(); const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  let n; while(n=w.nextNode()){ const e=n.parentElement; if(!e||e.closest('script,style,[data-noi18n]')) continue; const r=e.getBoundingClientRect(); if(r.width<1||r.height<1) continue; const cs=getComputedStyle(e); if(cs.visibility==='hidden'||cs.display==='none'||e.closest('.hidden')) continue;
+   const t=n.nodeValue.trim().replace(/Çatalhöyük|Sürüm|Nüfus|Türkçe/g,''); if(t && GER.test(t)) out.add(t.slice(0,90)); } return [...out]; }, {s:GER.source,f:GER.flags}); if(r.length) console.log('['+tag+']', JSON.stringify(r)); };
+await p.waitForTimeout(1500); await scan('laden');
+await p.evaluate(()=>{ const b=document.querySelector('#tap,#load'); b&&b.click(); }); await p.waitForTimeout(1500);
+await p.screenshot({path:`/home/claude/test/l${L}_menu.png`}); await scan('menu');
+await p.evaluate(()=>{ document.querySelector('[data-open=dPlay]').click(); }); await p.waitForTimeout(800); await p.screenshot({path:`/home/claude/test/l${L}_play.png`}); await scan('play');
+await p.evaluate(()=>{ document.querySelectorAll('.dlg').forEach(d=>d.classList.add('hidden')); document.querySelector('[data-open=dSet]').click(); }); await p.waitForTimeout(500); await scan('settings'); await p.screenshot({path:`/home/claude/test/l${L}_set.png`});
+await p.evaluate(()=>{ document.querySelectorAll('.dlg').forEach(d=>d.classList.add('hidden')); EE.S.tut=true; EEGame.start(); });
+await p.waitForFunction(()=>EEGame.running()&&EEGame.dbg().builds.length>0,null,{timeout:120000}); await p.waitForTimeout(3000);
+await p.screenshot({path:`/home/claude/test/l${L}_game.png`}); await scan('hud');
+await p.evaluate(()=>{const G=EEGame.dbg(); const w=G.units.filter(u=>u.owner===0&&u.kind==='worker'); G.sel=[w[0]]; G.buildMenu=true; EEGame.panel();}); await p.waitForTimeout(600); await p.screenshot({path:`/home/claude/test/l${L}_bau.png`}); await scan('baumenue');
+await p.evaluate(()=>{const G=EEGame.dbg(); G.sel=[]; G.buildMenu=false; G.selB=G.players[0].tc; EEGame.panel();}); await p.waitForTimeout(500); await scan('tc');
+await p.evaluate(()=>{ document.querySelector('#r-pop').click(); }); await p.waitForTimeout(500); await p.screenshot({path:`/home/claude/test/l${L}_volk.png`}); await scan('volk');
+const K=['house','store','barracks','tower','market','elder','forester','mason','quarry','goldmine','lumber','goldhut','hunter','fisher','pen','shrine','torch'];
+await p.evaluate(()=>{const G=EEGame.dbg(); G.tut=99; const P=G.players[0]; P.res.wood=P.res.stone=P.res.food=9999; P.tech={pick:1,axe:1}; });
+for(const k of K){ await p.evaluate(k=>{const G=EEGame.dbg(); const tc=G.players[0].tc; const b=EEGame.addB(k,0,tc.x+20,tc.z-20); G.sel=[]; G.selB=b; EEGame.panel();},k); await p.waitForTimeout(300); await scan(k); }
+await p.evaluate(()=>{ document.querySelector('#bDip').click(); }); await p.waitForTimeout(700); await scan('diplomatie'); await p.screenshot({path:`/home/claude/test/l${L}_dip.png`});
+console.log('errs',errs.slice(0,4)); await br.close();})();
