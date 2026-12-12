@@ -378,3 +378,9 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - Eisenerz = Erz-Felsen mit silbernen Streifen; Eisenmine (Steinhauer, Hartsteinhacke + Steinmetz); Vorkommen je Land wie Gold.
 - Steinzeit: Kriegshäuptling kostet 40 Eisen (Kupferbeil/Ausrüstung). Später: **Panzer und manche Soldaten brauchen Gold UND Eisen** (Nutzer).
 - Rohstoff-Icons: alle 5 aus einem Gemini-Bild (Vorlage in 07_Vorlagen_Bilder/Rohstoff_Icons).
+
+
+## Tempo (entschieden 12.12.2026)
+- Menschen: Bürger 2,48, Krieger 2,4–2,56 (WALK_K .8), Kinder 1,84, Ochse 1,6. Floß 2,0. Wege +50 %. Tiere unverändert (Wild/Raubtiere schneller als Menschen).
+- **Schiffe später gemächlich, keine „Speedboote“ (Nutzer):** Galeere/Ruderschiff 2,6 (Antike), Kogge 2,8 (Mittelalter), Segel-/Piratenschiff 3,0 (Neuzeit), Dampfschiff 3,4, Motorschiff 4,0, Schnellboot 5,0 (erst Moderne/Zukunft).
+- Reiter (ab Antike) etwa 1,5–1,7× Fußsoldat (~3,7–4,2).
