@@ -9,6 +9,7 @@ Kurz die wichtigsten Regeln:
 - **Versionen (Stand 11.12.2026):** Spiel-Repo beginnt mit einem Commit „Siles Empire V1.0“. **Jedes Update +0.1: V1.1, V1.2 …** – je ein Commit „Siles Empire V1.x“, Anzeige „Version 1.x · Early Access“ im Menü. Aktuell **V1.0** – allererste offizielle Version (11.12.2026, 17:00); alles davor war Test. Nächstes Update = V1.01
 - **10 Sprachen** (de, en, tr, zh, ru, fr, pl, es, pt, ja): jeder neue sichtbare Text in alle Sprachen; Fenster auf 740×360 und auf Russisch prüfen (kein Scrollen, nichts abgeschnitten)
 - Icons: dem Nutzer einen englischen Prompt geben, er macht sie mit Gemini
+- **Tempo (Nutzer, 12.12.2026) – so lassen:** Bürger 2,48, Krieger 2,4–2,56 (WALK_K .8), Kinder 1,84, Ochse 1,6, Floß 2,0, Wege +50 %. **Schiffe später gemächlich, keine „Speedboote“:** Galeere 2,6 · Kogge 2,8 · Segel-/Piratenschiff 3,0 · Dampfschiff 3,4 · Motorschiff 4,0 · Schnellboot 5,0 (erst Moderne). Reiter ab Antike ~1,5–1,7× Fußsoldat (3,7–4,2).
 - **Antike bleibt gesperrt**, bis sie komplett fertig ist
 - Vor dem Einbauen erst sagen, was geplant ist; Assets zuerst hier im Backup-Repo sichern; vorher immer den neuesten Stand holen
 

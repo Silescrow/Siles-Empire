@@ -102,3 +102,6 @@
 - Noch offen / testen: „Fischerhütte erbitten“ im echten Spiel; Weltkarte im echten Spiel mit vielen Ländern ansehen; Kredit unter Verbündeten; Träger zu Fuß umlenken; Abladen mit Hinein-/Herausgehen am Lager.
 - **PC-Fassung (SilesEmpireDesktop) ist EINGEFROREN**, bis der Nutzer sie freigibt (letzter Build: Installer mit 10 Sprachen, Ergebnis noch nicht geprüft).
 - Regeln: jede Änderung auf 740×360 und Russisch prüfen – nichts scrollen, nichts abgeschnitten, nichts überlappt (Nutzer hasst das). Neue Texte in alle 10 Sprachen (i18n_texte.js + i18n_<sprache>.js, Sprüche in i18n_spr.js). Icons: englischen Prompt geben, Nutzer macht sie mit Gemini.
+
+## Tempo
+- **Tempo (Nutzer, 12.12.2026) – so lassen:** Bürger 2,48, Krieger 2,4–2,56 (WALK_K .8), Kinder 1,84, Ochse 1,6, Floß 2,0, Wege +50 %. **Schiffe später gemächlich, keine „Speedboote“:** Galeere 2,6 · Kogge 2,8 · Segel-/Piratenschiff 3,0 · Dampfschiff 3,4 · Motorschiff 4,0 · Schnellboot 5,0 (erst Moderne). Reiter ab Antike ~1,5–1,7× Fußsoldat (3,7–4,2).
