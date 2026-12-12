@@ -20,4 +20,4 @@ Zum Spielen reicht die neueste Datei in `10_Alle_Versionen` – alle Bilder sind
 
 ## Stand
 
-Aktuell: **V1.1** – Flöße etwas schneller (2,0 statt 1,8)
+Aktuell: **V1.2** – Soldaten laufen ohne Stocken, Menschen 10 % langsamer
