@@ -1,0 +1,1368 @@
+0	Alles erforscht	Everything researched
+1	Forschung öffnen	Open research
+2	Bekehren	Convert
+3	Segen	Blessing
+4	bereit	ready
+5	betet	praying
+6	Kräuterheiler	Herbal healer
+7	Wundarzt	Wound surgeon
+8	Glaubensfiguren	Faith figures
+9	Heiler	Healers
+10	Schamane	Shaman
+11	Tempelpriester	Temple priest
+12	Imam	Imam
+13	Priester	Priest
+14	Rabbiner	Rabbi
+15	Mönch	Monk
+16	Guru	Guru
+17	macht froher	makes people happier
+18	Ort zum Beten	Place of prayer
+19	Platz zum Beten für 40 Leute	Room to pray for 40 people
+20	Arzt	Physician
+21	Feldscher	Field surgeon
+22	Sanitäter	Medic
+23	Notfallsanitäter	Paramedic
+24	Medibot	Medibot
+25	🔓 Kräuterheiler in der Kriegerhütte – heilt Krieger	🔓 Herbal healer in the warrior hut – heals warriors
+26	Forschung +30 % schneller · 🔓 Heiligtum mit Schamane	Research +30 % faster · 🔓 Shrine with shaman
+27	🙏 Er braucht noch eine Pause	🙏 He still needs a rest
+28	✨ Der Segen braucht noch Zeit	✨ The blessing needs more time
+29	🙏 Kein Feind in der Nähe – geh näher heran	🙏 No enemy nearby – move closer
+30	✨ Keine eigenen Krieger in der Nähe	✨ None of your warriors nearby
+31	🙏 Bekehren abgebrochen – das Ziel ist weg	🙏 Conversion stopped – the target is gone
+32	Frieden am Anfang	Peace at the start
+33	Kriege entstehen im Spiel	Wars arise during the game
+34	Krieg gegen alle	War against all
+35	Frieden schwerer und teurer	Peace harder and costlier
+36	! Deine Silescrow ID ist fertig	! Your Silescrow ID is ready
+37	% · noch	% · left
+38	+ Tore	+ gates
+39	+30 Nahrung	+30 food
+40	/Stück	/piece
+41	1 Turm hier	1 tower here
+42	150 Holz	150 wood
+43	250 Holz	250 wood
+44	500 Holz	500 wood
+45	3 Min	3 min
+46	? Dann einfach ANMELDEN	? Then just LOG IN
+47	ab – für	from – for
+48	Abbasiden	Abbasids
+49	Abbauen	Mine
+50	Aber sie sind verärgert	But they are annoyed
+51	Abgemacht	Deal
+52	Abgerissen – zurück	Demolished – refund
+53	Abladen	Unload
+54	Abmelden	Log out
+55	Aborigines	Aborigines
+56	Abreißen	Demolish
+57	Aconcagua	Aconcagua
+58	Aktion	Action
+59	Alle	All
+60	alle 10 m ein Turm	a tower every 10 m
+61	Alle abreißen	Demolish all
+62	Alle annehmen	Accept all
+63	Alle Bürger sind beschäftigt	All citizens are busy
+64	Alle bereit – du kannst starten	Everyone is ready – you can start
+65	Alle bereit – warte auf den Gastgeber	Everyone is ready – waiting for the host
+66	Alle Flöße sind gerade unterwegs	All rafts are on their way
+67	Alle freien Bürger	All free citizens
+68	Alle Krieger	All warriors
+69	Alle raus	All out
+70	alle Spieler	all players
+71	Alle Völker wieder zufällig	All peoples random again
+72	Alle zurücksetzen	Reset all
+73	allein an – du hast keine Krieger	alone – you have no warriors
+74	Alles	All
+75	als Freund entfernen?	remove as friend?
+76	Altamira	Altamira
+77	Amazonier	Amazonians
+78	An	On
+79	an – bist du dabei?“	– are you in?”
+80	an!“ Schick deine Krieger dazu	!” Send your warriors along
+81	Andere Spielversion	Different game version
+82	Andere Stämme werden kommen. Schütze uns!	Other tribes will come. Protect us!
+83	Anfragen	Requests
+84	angegriffen! Schickst du Krieger?	attacked! Will you send warriors?
+85	angekommen – es kommt mit	arrived – it is coming along
+86	angekommen – sie kommen mit	arrived – they are coming along
+87	Angreifen	Attack
+88	Angriff planen	Plan attack
+89	Angriffsziel	Target
+90	Anmelden …	Logging in …
+91	Annehmen	Accept
+92	Antike	Antiquity
+93	Antike ab	Antiquity from
+94	Antike bereit	Antiquity ready
+95	Antwort …	Reply …
+96	Ararat	Ararat
+97	Arbeit suchen	Find work
+98	Arbeiten	Work
+99	Arbeiter. Bau eine zweite!	workers. Build a second one!
+100	Auerochse	Aurochs
+101	auf dem Wasser	on the water
+102	auf Golderz	on gold ore
+103	auf Steinfelsen	on a stone rock
+104	Aus	Off
+105	aus dem Handel	from trade
+106	ausgewählt	selected
+107	Australien	Australia
+108	Auswahl aufgehoben	Selection cleared
+109	Auswahl aufheben	Clear selection
+110	außerhalb deines Landes: Bau dauert 3× so lange	outside your land: building takes 3× as long
+111	Axtkrieger	Axe warrior
+112	Axtkrieger +20 % Angriff	Axe warriors +20 % attack
+113	Azteken	Aztecs
+114	Baby	Baby
+115	Babylonier	Babylonians
+116	Bandkeramiker	Linear Pottery people
+117	Baue die Ältestenhütte	Build the elders' hut
+118	Baue eine Holzfällerhütte	Build a loggers' hut
+119	Baue eine Jägerhütte	Build a hunter's hut
+120	Baue eine Kriegerhütte	Build a warriors' hut
+121	Baue eine weitere Hütte	Build another hut
+122	Baue einen Steinmetz	Build a mason
+123	Bauen	Build
+124	bauen nicht – das machen die Bürger	don't build – citizens do that
+125	Bürger	Citizens
+126	Bürger geht	citizen goes
+127	Bürger sucht	citizen searches
+128	Bürger trägt	citizen carries
+129	Bürger 20 % billiger · 🔓 Marktplatz	Citizens 20 % cheaper · 🔓 Market
+130	Bürger antippen → Bauen → Holzfäller	Tap citizens → Build → Loggers
+131	Bürger antippen → Bauen → Hütte	Tap citizens → Build → Hut
+132	Bürger antippen → Bauen → Jägerhütte	Tap citizens → Build → Hunter's hut
+133	Bürger antippen → Bauen → Kriegerhütte	Tap citizens → Build → Warriors' hut
+134	Bürger antippen → Bauen → Steinmetz	Tap citizens → Build → Mason
+135	Bürger antippen → Bauen → Ältestenhütte	Tap citizens → Build → Elders' hut
+136	Bürger bauen	citizens build
+137	Bürger bringen die Geschenke	citizens bring the gifts
+138	Bürger gehen	citizens go
+139	Bürger sammeln 15 % schneller	Citizens gather 15 % faster
+140	Bürger sammeln im Dschungel schneller, Bogenschützen stärker	Citizens gather faster in the jungle, archers stronger
+141	Bürger schicken	Send citizens
+142	Bürger stehen untätig herum – tippe oben auf die Bürger und gib ihnen Arbeit	citizens are standing idle – tap the citizens at the top and give them work
+143	Bürger suchen	citizens search
+144	Bürger tragen	citizens carry
+145	Bürger tragen 15 statt 10	Citizens carry 15 instead of 10
+146	Bürger, um	citizens to
+147	Bürger, um die Geschenke zu bringen – du hast nur	citizens to bring the gifts – you only have
+148	Baumenü schließen	Close build menu
+149	Baut	Building
+150	Beduinen	Bedouins
+151	Begleitschutz	Escort
+152	Beitreten	Join
+153	Beleuchtet	Lit
+154	Beleuchtung	Lighting
+155	Belohnung	Reward
+156	bereit – startet beim Öffnen des Menüs	ready – starts when the menu opens
+157	Besatzung	Crew
+158	Bevölkerung	Population
+159	Bewohner	Residents
+160	Beziehungen	Relations
+161	Bilde 2 Jäger aus	Train 2 hunters
+162	Bilde 2 Steinhauer aus	Train 2 stonecutters
+163	Bilde 3 Holzfäller aus	Train 3 loggers
+164	Bilde 3 Krieger aus	Train 3 warriors
+165	Bildet Fischer aus – nur sie fischen. Am besten nah am Wasser bauen; Fisch bringt hier +25 % Nahrung	Trains fishers – only they fish. Best built near water; fish delivered here gives +25 % food
+166	Bildet Förster aus – jeder pflanzt rund um das Försterhaus junge Bäume (alle paar Sekunden einen). So geht dir das Holz nicht aus	Trains foresters – each plants young trees around the forester's house (one every few seconds). So you never run out of wood
+167	Bildet Goldsucher aus – nur sie bauen Gold ab. Abgabe hier oder im Lager	Trains gold miners – only they mine gold. Deliver here or at the storehouse
+168	Bildet Holzfäller aus – nur sie fällen Bäume. Sie bringen das Holz hierher oder ins Lager	Trains woodcutters – only they fell trees. They bring the wood here or to the storehouse
+169	Bildet Jäger aus – nur sie jagen Tiere. Fleisch hier abgegeben bringt +15 % Nahrung	Trains hunters – only they hunt animals. Meat delivered here gives +15 % food
+170	Bildet Steinhauer aus – nur sie bauen Stein ab. Der Steinmetz verarbeitet den Stein: +20 % bei jeder Abgabe	Trains stonecutters – only they mine stone. The stonemason processes the stone: +20 % on every delivery
+171	Bitte das Handy quer halten	Please hold your phone sideways
+172	Bitte eine gültige E-Mail-Adresse eingeben	Please enter a valid email address
+173	Bitte melde dich zuerst mit deiner Silescrow ID an	Please log in with your Silescrow ID first
+174	Bitte noch einmal versuchen	Please try again
+175	Bitte Rohstoffe oder eine Nachricht eingeben	Please enter resources or a message
+176	bitte Seite neu laden	please reload the page
+177	Bitte setze den Haken bei den Nutzungsbedingungen	Please tick the terms of use
+178	Bitte wähle dein Alter	Please choose your age
+179	Bitten	Ask
+180	Blau	Blue
+181	Block	Block
+182	Bogenschütze	Archer
+183	Bogenschützen	Archers
+184	Bogenschützen +20 % Angriff	Archers +20 % attack
+185	Brasilien	Brazil
+186	Braun	Brown
+187	Brennt Tag und Nacht. Nachts wirft die Fackel einen warmen Lichtkreis auf den Boden – schön an Wegen, Toren, Mauern und vor den Hütten	Burns day and night. At night the torch casts a warm circle of light on the ground – nice along paths, gates, walls and in front of huts
+188	Bringt Ressourcen	Brings resources
+189	Briten	Britons
+190	Bronzezeit	Bronze Age
+191	Brot	Bread
+192	Byzantiner	Byzantines
+193	Bäume gepflanzt	trees planted
+194	Bündnis	Alliance
+195	Caral	Caral
+196	China	China
+197	Computer	Computer
+198	Computer-Gegner	Computer opponents
+199	Da sind	There are
+200	Dafür vertrauen wir dir noch nicht genug	We don't trust you enough for that yet
+201	damit du dich anmelden, auf anderen Geräten weiterspielen und mit Freunden online spielen kannst. Keine Werbung, kein Verkauf von Daten	so you can log in, continue on other devices and play online with friends. No ads, no selling of data
+202	Dank für eure Hilfe	thanks for your help
+203	das Angebot zurück	the offer back
+204	das Bündnis	the alliance
+205	Das Gebiet gehört	The area belongs to
+206	das geht in der Diplomatie	that's done in diplomacy
+207	Das hat nicht geklappt	That didn't work
+208	Das ist dein eigenes Volk	That is your own people
+209	Das Passwort braucht mindestens 4 Zeichen	The password needs at least 4 characters
+210	Das sollte gegen die	That should be enough against the
+211	Das Spiel läuft schon	The game is already running
+212	das Ziel zerstört und	destroyed the target and
+213	Dein Gebiet ist gewachsen!	Your territory has grown!
+214	Dein Marktplatz liegt nicht am Wasser – fürs Floß den Markt ans Ufer bauen	Your market is not by the water – build the market on the shore for the raft
+215	dein Online-Name, deine E-Mail, deine Spielstände, deine Freundesliste und Support-Nachrichten. Die PIN wird nur verschlüsselt bei Google Firebase gespeichert – niemand kann sie lesen	your online name, your email, your saves, your friends list and support messages. The PIN is only stored encrypted at Google Firebase – nobody can read it
+216	Dein Raum	Your room
+217	Dein Spielstand wurde vom Admin zurückgesetzt	Your save was reset by the admin
+218	Dein Stamm, Häuptling	Your tribe, chief
+219	Dein Volk, Majestät	Your people, Majesty
+220	Deine Freunde	Your friends
+221	Deine Freunde kommen direkt rein	Your friends can join directly
+222	Deine Leute werden angegriffen!	Your people are under attack!
+223	Deine Nachricht …	Your message …
+224	Deine Silescrow ID ist gesperrt. Online spielen und Cloud-Speichern gehen nicht	Your Silescrow ID is blocked. Online play and cloud saves are not possible
+225	deinem Freund	your friend
+226	den Frieden	the peace
+227	den Weg	the path
+228	Denali	Denali
+229	Der andere Marktplatz liegt nicht am Wasser	The other market is not by the water
+230	Der Gastgeber hat dich entfernt	The host removed you
+231	Der Kampf ist vorbei – wir ziehen heim	The fight is over – we're going home
+232	Der Markt liegt nicht am Wasser	The market is not by the water
+233	Der Name „	The name “
+234	Der Online-Name braucht 3 bis 12 Zeichen	The online name needs 3 to 12 characters
+235	Der Raum ist nicht mehr da	The room no longer exists
+236	Der Raum ist voll	The room is full
+237	Der Wachturm ist voll	The watchtower is full
+238	Deutschland	Germany
+239	Die Antike kommt bald – dein Volk ist bereit	Antiquity is coming soon – your people are ready
+240	Die beiden PINs sind nicht gleich	The two PINs don't match
+241	Die Figur macht selbst weiter	The figure carries on by itself
+242	die Mauer	the wall
+243	Die PIN muss genau 6 Ziffern haben	The PIN must have exactly 6 digits
+244	Die Silescrow ID geht nur, wenn das Spiel im Internet geöffnet ist	The Silescrow ID only works when the game is opened online
+245	Die Steinhauer holen Stein von den Felsen	The stonecutters take stone from the rocks
+246	Die Tiere im Gehege liefern von selbst Nahrung: 30 pro Minute, ohne Bürger	The animals in the pen produce food by themselves: 30 per minute, without citizens
+247	die Ware von Markt zu Markt	the goods from market to market
+248	Die Welt wird geladen …	Loading the world …
+249	Diese E-Mail hat schon eine Silescrow ID. Tippe auf ANMELDEN	This email already has a Silescrow ID. Tap LOG IN
+250	Diese E-Mail-Adresse ist ungültig	This email address is invalid
+251	Diese Epoche kommt bald – starte in der Steinzeit	This era is coming soon – start in the Stone Age
+252	Diese Mauer hat schon genug Türme	This wall already has enough towers
+253	Diese PIN ist zu leicht (z. B. 111111 oder 123456). Bitte eine andere	This PIN is too easy (e.g. 111111 or 123456). Please choose another
+254	Dieser Name ist nicht erlaubt. Bitte wähle einen anderen	This name is not allowed. Please choose another one
+255	Dieser Weg ist schon beleuchtet	This path is already lit
+256	Dieses Gebiet gehört dir schon – baue im Nachbargebiet	This area is already yours – build in a neighbouring area
+257	Diplomatie	Diplomacy
+258	Dir fehlen	You are missing
+259	Djenné-Djenno	Djenné-Djenno
+260	Du	You
+261	Du bekommst	You get
+262	Du bist mit niemandem im Krieg	You are not at war with anyone
+263	Du brauchst	You need
+264	Du brauchst zuerst einen Marktplatz – nur von Markt zu Markt kann gehandelt werden	You need a market first – trade only works from market to market
+265	Du führst den Krieger – Joystick laufen, ⚔ angreifen	You lead the warrior – joystick to walk, ⚔ to attack
+266	Du gibst	You give
+267	Du hast	You have
+268	Du hast kein Floß – baue eins in der Fischerhütte	You have no raft – build one at the fisher's hut
+269	Du hast keine Krieger – bilde welche in der Kriegerhütte aus	You have no warriors – train some in the warriors' hut
+270	Du hast keine Verbündeten, die du rufen kannst	You have no allies you can call
+271	Du hast noch keine Freunde. Füge sie über 👤 Silescrow ID → Freunde hinzu	You have no friends yet. Add them via 👤 Silescrow ID → Friends
+272	Du hast noch keine Verbündeten. Schließe unter „Beziehungen“ ein Bündnis – dann kannst du hier gemeinsame Angriffe planen und Hilfe anfordern	You have no allies yet. Form an alliance under “Relations” – then you can plan joint attacks and call for help here
+273	Du hast schon eine Silescrow ID, z. B. vom	You already have a Silescrow ID, e.g. from
+274	Du steuerst den Bürger – Joystick laufen, Knopf zum Arbeiten	You control the citizen – joystick to walk, button to work
+275	Du wurdest entfernt	You were removed
+276	Du wurdest vom Admin aus dem Spiel genommen	You were removed from the game by the admin
+277	Dunkelblau	Dark blue
+278	E-Mail	Email
+279	E-Mail (für „PIN vergessen“	Email (for “forgot PIN”
+280	E-Mail ist unterwegs. Schau auch im Spam-Ordner nach	Email is on its way. Also check your spam folder
+281	E-Mail oder PIN ist falsch	Email or PIN is wrong
+282	E-Mail oder PIN ist falsch. Noch	Email or PIN is wrong. Remaining:
+283	Effekte	Effects
+284	Ein alter Mensch ist mit	An old person has died peacefully at
+285	Ein Bürger ist jetzt zu alt zum Arbeiten – er kümmert sich um die Kinder	A citizen is now too old to work – he looks after the children
+286	ein Bündnis	an alliance
+287	Ein Floß bringt die Ware übers Wasser (höchstens	A raft carries the goods over the water (at most
+288	Ein Floß trägt höchstens	A raft carries at most
+289	Ein Greis gibt jetzt sein Wissen weiter	An elder now passes on his knowledge
+290	Ein guter Häuptling hört auf sein Volk	A good chief listens to his people
+291	Ein Junge ist geboren!	A boy is born!
+292	Ein Kind ist erwachsen und zieht als Bürger in eine eigene Hütte	A child has grown up and moves into its own hut as a citizen
+293	Ein Kind ist erwachsen – es braucht eine eigene Hütte!	A child has grown up – it needs its own hut!
+294	ein Konto für alle Silescrow-Spiele (z. B. Silescrow Cup	one account for all Silescrow games (e.g. Silescrow Cup
+295	Ein Mädchen ist geboren!	A girl is born!
+296	Ein Paar ist in die neue Hütte gezogen	A couple moved into the new hut
+297	Einheiten billiger, harter Winter schwächt Gegner	Units cheaper, harsh winter weakens enemies
+298	Einheiten erkunden die Welt in alle Richtungen	Units explore the world in all directions
+299	Einstellungen	Settings
+300	Elamiter	Elamites
+301	Elbrus	Elbrus
+302	Elefant	Elephant
+303	Ende	End
+304	Endepoche erreicht – dein Volk bleibt in dieser Epoche	Final era reached – your people stay in this era
+305	Engländer	English
+306	Entdeckerschiffe schneller, Handel über See	Explorer ships faster, trade by sea
+307	Enter	Enter
+308	Entfernen	Remove
+309	Epoche kommt bald	Era coming soon
+310	Epochen	Eras
+311	Erkunden	Explore
+312	Erkundet die Welt – tippe einen Befehl, um ihn zurückzuholen	Exploring the world – tap a command to call it back
+313	Erkundet …	Exploring …
+314	Erntemenge	Harvest amount
+315	Erst	First
+316	erst das Stadtzentrum zerstören	destroy the town centre first
+317	erst „	first “
+318	Erster Weltkrieg	World War I
+319	Erwachsene	adults
+320	Es fehlen	Missing
+321	Es fehlen noch	Still missing
+322	Fackel	Torch
+323	Fackeln	Torches
+324	Fackeln werden am Weg aufgestellt	torches are being set up along the path
+325	Fackeln – später nochmal tippen	torches – tap again later
+326	Fair spielen	Play fair
+327	Fallen	Traps
+328	Feinde reichen	enemies should be enough
+329	Feinde wird das knapp	enemies it will be tight
+330	Feinde – das ist zu gefährlich für unsere	enemies – that's too dangerous for our
+331	Feinde – mit unseren	enemies – with our
+332	feindliche Wachtürme an der Küste schießen darauf	enemy watchtowers on the coast shoot at it
+333	Fertig	Done
+334	Fertig bauen	Finish building
+335	Feuer hüten	Keeping fire
+336	Feuersteinklingen	Flint blades
+337	Fischen	Fish
+338	Fischer	Fisher
+339	Fischerhütte	Fisher's hut
+340	Fleisch	Meat
+341	Floß	Raft
+342	Folgen	Follow
+343	Fordern	Demand
+344	Formation	Formation
+345	Formationen schließen	Close formations
+346	Forschung	Research
+347	Forschung +30 % schneller · 🔓 Heiligtum	Research +30 % faster · 🔓 Shrine
+348	Forschungen in der Ältestenhütte – du hast	research in the elders' hut – you have
+349	Fosna-Jäger	Fosna hunters
+350	FPS-Anzeige	FPS display
+351	Franken	Franks
+352	Frankreich	France
+353	freie Bürger	free citizens
+354	freie Bürger · je	free citizens · each
+355	Freies Spiel	Free game
+356	Freund suchen (Online-Name	Find friend (online name
+357	Frieden	Peace
+358	Frieden – wir lassen uns in Ruhe	Peace – we leave each other alone
+359	Friesen	Frisians
+360	Frühe Maya	Early Maya
+361	Frühling	Spring
+362	Fuji	Fuji
+363	Fällen	Chop
+364	Förster	Forester
+365	Försterhaus	Forester
+366	Für das beste Erlebnis: Handy quer halten	For the best experience: hold your phone sideways
+367	für dich	for you
+368	Für starke Hütten brauchen wir Stein	We need stone for strong huts
+369	Gallier	Gauls
+370	ganze Strecke	whole route
+371	Ganze Welt	Whole world
+372	Gastgeber	Host
+373	Geben	Give
+374	Gebiet	Area
+375	Gebiete	Areas
+376	Gebäude mit dem Finger platzieren	Place the building with your finger
+377	Gebäude stabiler, Krieger mit mehr Leben	Buildings sturdier, warriors with more health
+378	Gebäude zerstören	Destroy building
+379	Geflügelte Husaren, Kavallerie stärker	Winged hussars, cavalry stronger
+380	Gegen	Against
+381	Gegner	Opponents
+382	Gegner suchen	Find enemy
+383	geht an die Arbeit	goes to work
+384	Gelb	Yellow
+385	Gemischt	Mixed
+386	Genug geforscht – im Stadtzentrum kannst du aufsteigen	Enough research – you can advance in the town centre
+387	Gerade hat keiner deiner Freunde einen Raum offen	None of your friends has a room open right now
+388	Gerade nicht möglich – später automatisch	Not possible right now – automatically later
+389	Germanen	Germanic tribes
+390	Geschenk vom Admin	Gift from the admin
+391	Geschenk zum Bündnis	Alliance gift
+392	Geschlossen	Closed
+393	Gesendet ✔	Sent ✔
+394	Gesichert ✔	Saved ✔
+395	Gesperrt	Blocked
+396	Gojoseon	Gojoseon
+397	Gold	Gold
+398	Gold / Min	gold / min
+399	Gold abgegeben	gold delivered
+400	Gold helfen wir euch.“	gold we'll help you.”
+401	Gold). Höchstens	gold). At most
+402	Goldmine	Gold mine
+403	Goldmine nur direkt auf ein Golderz setzen	Place the gold mine directly on gold ore
+404	Goldminen ergiebiger	Gold mines more productive
+405	Goldsucher	Gold miners
+406	Goldsucher gleichzeitig. Ist sie leer, stürzt sie ein – woanders taucht bald neues Gold auf. Das Gold bringen sie zur Goldsucherhütte oder ins Lager	gold miners at once. When it is empty it collapses – new gold soon appears elsewhere. They bring the gold to the gold miners' hut or the storehouse
+407	Goldsucherhütte	Gold miners' hut
+408	Goldsuchern · noch	gold miners · left
+409	Goryeo	Goryeo
+410	Grafik	Graphics
+411	greift deine Leute an!	is attacking your people!
+412	Griechen	Greeks
+413	Griechenland	Greece
+414	Groß	Large
+415	Großbritannien	Great Britain
+416	großzügig	generous
+417	Grund (optional	Reason (optional
+418	Grund der Sperre	Reason for the block
+419	Gruppe	Group
+420	Grün	Green
+421	Guatemala	Guatemala
+422	Gut! Jetzt brauchen wir Leute, die Bäume fällen	Good! Now we need people who fell trees
+423	Gälen	Gaels
+424	günstig	cheap
+425	Han-Reich	Han Empire
+426	Handel	Trade
+427	Handel mit Gold lohnt mehr, Bauen in Wüsten ohne Nachteil	Trading gold pays more, building in deserts without penalty
+428	Handel und Markt günstiger, starke Handelsflotte	Trade and market cheaper, strong merchant fleet
+429	Handeln	Trade
+430	Handelspartner	Trading partner
+431	Hartsteinhacke	Hardstone pick
+432	hat den Raum verlassen	has left the room
+433	hat ein Schloss. Passwort	is locked. Password
+434	Heiliges Römisches Reich	Holy Roman Empire
+435	Heiligtum	Shrine
+436	Heilt eigene und verbündete Leute im Umkreis von 10 m (3 Leben pro Sekunde	Heals own and allied people within 10 m (3 health per second
+437	heilt Leute	heals people
+438	Heimholen	Bring home
+439	Helfer	Helpers
+440	Helfer raus	Helpers out
+441	Helfer rein	Helpers in
+442	Hellgrün	Light green
+443	Herauszoomen	Zoom out
+444	Herbst	Autumn
+445	Hethiter	Hittites
+446	Hier abgegeben	Delivered here
+447	Hier angreifen	Attack here
+448	hier bauen?	build here?
+449	Hier forschen wir – zum Beispiel die Steinaxt	Here we research – for example the stone axe
+450	Hier ist alles ruhig – wir ziehen heim	All is quiet here – we're going home
+451	hier ist kein Platz	there is no room here
+452	Hier ist schon alles fertig	Everything here is already finished
+453	Hier kann kein Weg entstehen	No path can be built here
+454	Hier kann keine Mauer stehen	No wall can stand here
+455	Hier kann man kein Gebiet gründen	You can't found an area here
+456	Hier kann man nicht bauen	You can't build here
+457	Hier kann nicht gebaut werden	Nothing can be built here
+458	Hier wird schon ein Stadtzentrum gebaut	A town centre is already being built here
+459	Hier wird schon geforscht	Research is already running here
+460	Hilf dir selbst!	Help yourself!
+461	Hilfe anfordern	Call for help
+462	Hineinzoomen	Zoom in
+463	Hinsehen	Take a look
+464	Hoch	High
+465	Holländer	Dutch
+466	Holt aus dem Golderz viel mehr heraus	Gets much more out of the gold ore
+467	Holt aus dem Steinfelsen viel mehr heraus	Gets much more out of the stone rock
+468	Holz	Wood
+469	Holz +20 % schneller · 🔓 Försterhaus	Wood +20 % faster · 🔓 Forester's house
+470	Holz abgegeben	wood delivered
+471	Holz reicht für	Wood is enough for
+472	Holzfäller	Loggers
+473	Holzfällerhütte	Loggers' hut
+474	Holzfällerhütte antippen → +1 / +5	Tap the loggers' hut → +1 / +5
+475	Hopewell	Hopewell
+476	Huascarán	Huascarán
+477	Hungrige Leute arbeiten schlecht	Hungry people work badly
+478	Höchstens	At most
+479	Höhlenmalerei	Cave painting
+480	Hünengräber	Megalithic tombs
+481	Hütte	Hut
+482	Hütten im Gebiet +5 % je Hütte · Helfer +10 %	Huts in the area +5 % per hut · helpers +10 %
+483	Hütten pro Gebiet in dieser Epoche – erweitere dein Land	huts per area in this era – expand your land
+484	Iberer	Iberians
+485	Ich akzeptiere die Nutzungsbedingungen und den Datenschutz	I accept the terms of use and the privacy policy
+486	Icon	Icon
+487	ID wird erstellt …	Creating ID …
+488	Ihr habt keinen Krieg mit	You are not at war with
+489	im Kriegsgebiet angekommen	arrived in the war zone
+490	Im Moment haben wir keine Krieger frei – melde dich gleich nochmal oder später	We have no warriors free right now – ask again soon or later
+491	in den Wachturm	into the watchtower
+492	in der Steinzeit	in the Stone Age
+493	Indien	India
+494	Industriezeit	Industrial Age
+495	Industriezeitalter	Industrial Age
+496	Infanterie sehr schnell und günstig	Infantry very fast and cheap
+497	Inka	Inca
+498	ins Lager	to the storehouse
+499	Irak	Iraq
+500	Iran	Iran
+501	Irland	Ireland
+502	ist bei ihnen knapp – teurer	is scarce for them – more expensive
+503	ist in allen Silescrow-Spielen gesperrt	is blocked in all Silescrow games
+504	ist jetzt dein Freund	is now your friend
+505	ist unser Freund – da machen wir nicht mit.“	is our friend – we won't take part.”
+506	ist voll – höchstens	is full – at most
+507	ist wieder Bürger	is a citizen again
+508	Italien	Italy
+509	Italiker	Italic peoples
+510	Ja, schickt sie	Yes, send them
+511	Jagen	Hunt
+512	Jagt	Hunting
+513	Jahre	years
+514	Jahren friedlich gestorben	years old peacefully passed away
+515	Japan	Japan
+516	Jede Hütte +1 Platz · 🔓 Wachturm	Each hut +1 place · 🔓 Watchtower
+517	Jeulmun	Jeulmun
+518	Jäger	Hunter
+519	Jäger bringen Fleisch und Beeren	Hunters bring meat and berries
+520	Jäger und Sammler schneller, Wüste ohne Nachteil	Hunters and gatherers faster, desert without penalty
+521	Jäger, Fischer oder Beeren sammeln	Hunters, fishers or gather berries
+522	Jägerhütte	Hunter's hut
+523	Jägerhütte antippen → +1	Tap the hunter's hut → +1
+524	Kalifat	Caliphate
+525	Kalter Krieg	Cold War
+526	Kamelreiter, Handel am Markt günstiger	Camel riders, market trade cheaper
+527	Kamera folgt – „Zurück“ beendet	Camera follows – “Back” ends
+528	Kamera folgt – „Übernehmen“ zum Selbststeuern	Camera follows – “Take over” to control yourself
+529	Kamera zurück	Camera back
+530	Kameradrehung zurücksetzen	Reset camera rotation
+531	Kanonen und Belagerung +20 %, Janitscharen als Elite-Infanterie	Cannons and siege +20 %, Janissaries as elite infantry
+532	Kapelle	Chapel
+533	Karte: Groß	Map: Large
+534	Karte: Klein	Map: Small
+535	Karte: Mittel	Map: Medium
+536	Karte: Riesig	Map: Huge
+537	Kastilier	Castilians
+538	Keil	Wedge
+539	Kein Bürger frei	No free citizen
+540	Kein Floß kommt zu deinem Markt	No raft can reach your market
+541	Kein Gegner gefunden – du bist mit niemandem im Krieg	No enemy found – you are not at war with anyone
+542	Kein Internet. Prüfe deine Verbindung und versuche es noch einmal	No internet. Check your connection and try again
+543	Kein Landweg – übers Wasser geht nur das Floß (höchstens	No land route – only the raft can cross the water (at most
+544	Kein Spielstand gefunden	No save found
+545	Kein Wasser an der Fischerhütte	No water at the fisher's hut
+546	Kein Wasser in der Nähe	No water nearby
+547	kein Wasser nah	no water nearby
+548	Kein Wasserweg zwischen den beiden Märkten	No waterway between the two markets
+549	Keine	None
+550	Keine Arbeit in der Nähe gefunden	No work found nearby
+551	keine Beleidigungen, keine Betrügereien. Wer sich nicht daran hält, kann gesperrt werden	no insults, no cheating. Anyone who breaks this can be blocked
+552	Keine Berechtigung. Bitte schreib dem Support	No permission. Please write to support
+553	Keine freien Bürger	No free citizens
+554	Keine freien Bürger – alle sind schon Spezialisten oder unterwegs	No free citizens – all are already specialists or on the way
+555	keine freien Träger	no free carriers
+556	keine Hütte und arbeitet nicht – baue Hütten!	no hut and doesn't work – build huts!
+557	Keine Krieger frei – bilde welche in der Kriegerhütte aus	No warriors free – train some in the warriors' hut
+558	Keine Support-Nachrichten	No support messages
+559	Kelten	Celts
+560	KI gemächlich	AI relaxed
+561	KI: Leicht	AI: Easy
+562	KI: Mittel	AI: Medium
+563	KI: Schwer	AI: Hard
+564	Kiewer Rus	Kievan Rus
+565	Kilimandscharo	Kilimanjaro
+566	Kind	Child
+567	Kinder	Children
+568	Kleidung	Clothing
+569	Klein	Small
+570	kommen heim und sind wieder freie Bürger	come home and are free citizens again
+571	kommt später – erst wird die Steinzeit fertig	comes later – first the Stone Age gets finished
+572	Konquistadoren, Entdecker sehen weiter	Conquistadors, explorers see further
+573	Koralle	Coral
+574	Korea	Korea
+575	Kosciuszko	Kosciuszko
+576	Kreis	Circle
+577	Krieg	War
+578	Krieg!	War!
+579	Krieger	Warriors
+580	Krieger +15 % Leben	Warriors +15 % health
+581	Krieger ausbilden oder Wachtürme bauen	Train warriors or build watchtowers
+582	Krieger begleiten sie	warriors escort them
+583	Krieger geben dem Volk Sicherheit	Warriors give the people safety
+584	Krieger oben sind geschützt und schießen weiter	Warriors on top are protected and shoot further
+585	Krieger rein	Warriors in
+586	Krieger schicken	Send warriors
+587	Krieger schicken – reicht dir das?	warriors – is that enough for you?
+588	Krieger schneller im Wald, Holz sammeln schneller	Warriors faster in the forest, wood gathering faster
+589	Krieger sind unterwegs	warriors are on their way
+590	Krieger werden durch Siege stärker	Warriors grow stronger through victories
+591	Krieger zerstören das Ziel „	warriors destroy the target “
+592	Krieger ziehen	warriors march
+593	Krieger ziehen in den Kampf!	warriors march into battle!
+594	Krieger ziehen mit	warriors join
+595	Krieger zu dir!“	warriors to you!”
+596	Krieger – das wird knapp	warriors – that will be tight
+597	Krieger, das sollte reichen	warriors, that should be enough
+598	Kriegerhütte	Warriors' hut
+599	Kriegerhütte antippen → Krieger	Tap the warriors' hut → warriors
+600	Kriegern angreifen – reicht dir das?	warriors – is that enough for you?
+601	Kriegern gegen	warriors against
+602	Kriegern ist das zu gefährlich	warriors that's too dangerous
+603	Kriegsbemalung	War paint
+604	Kriegselefanten, mehr Nahrung von Beeren und Feldern	War elephants, more food from berries and fields
+605	Krokodil	Crocodile
+606	Kurven: ziehen oder Punkte antippen	Curves: drag or tap points
+607	Kykladen	Cyclades
+608	kämpfen	fight
+609	kämpft	fights
+610	Lade Freunde ein oder setze einen Computer	Invite friends or add a computer
+611	Lade …	Loading …
+612	Lade … 0 %	Loading … 0 %
+613	Lager	Storage
+614	Land	Country
+615	Land wählen	Choose country
+616	Langbogenschützen mit mehr Reichweite, starke Flotte	Longbowmen with more range, strong fleet
+617	Lascaux	Lascaux
+618	Laufen	Walk
+619	Lausitzer	Lusatians
+620	Leben	Health
+621	Leben geheilt	health healed
+622	leer und eingestürzt	empty and collapsed
+623	Legionäre +15 % Angriff, Einheiten auf Straßen schneller	Legionaries +15 % attack, units faster on roads
+624	Lehnen sie ab, helfen Geschenke – jeder will etwas anderes. ⚔ = unversöhnlich, ●●● = Stärke	If they refuse, gifts help – everyone wants something different. ⚔ = irreconcilable, ●●● = strength
+625	Leicht	Easy
+626	Letzten Schritt zurück	Undo last step
+627	leuchtet, sobald es dunkel wird	lights up as soon as it gets dark
+628	Leute	people
+629	Leute haben	people have
+630	Licht in der Nacht	Light at night
+631	Lieferung	Delivery
+632	Lila	Purple
+633	Linie	Line
+634	Lohn	Wage
+635	Lusitaner	Lusitanians
+636	lädt dich in seinen Raum ein!	invites you to their room!
+637	Läuft	Running
+638	Löschen	Delete
+639	Löwe	Lion
+640	m ein Licht	m a light
+641	m · kostenlos · Kurven: ziehen oder Punkte antippen	m · free · curves: drag or tap points
+642	Majestät, die Steuern sind zu hoch!	Majesty, the taxes are too high!
+643	Majestät, nicht alle haben ein Dach über dem Kopf!	Majesty, not everyone has a roof over their head!
+644	Majestät, wir fühlen uns nicht sicher! Wir brauchen Krieger	Majesty, we don't feel safe! We need warriors
+645	Majestät, wir hungern! Wir brauchen mehr Nahrung	Majesty, we are starving! We need more food
+646	Mali	Mali
+647	Mali-Reich	Mali Empire
+648	Mamluken	Mamluks
+649	Mapungubwe	Mapungubwe
+650	Marajoara	Marajoara
+651	Marktplatz	Market
+652	Marktplatz: schnell, aber teuer (je 100). Viel verkaufen drückt den Preis. Bei Verbündeten bekommst du meist mehr	Market: fast but expensive (per 100). Selling a lot lowers the price. Allies usually give you more
+653	Matterhorn	Matterhorn
+654	Mauer	Wall
+655	Mauer fertig gebaut	Wall finished
+656	Mauerstücke	wall pieces
+657	Mauerteile	wall parts
+658	Mauerturm	Wall tower
+659	Mauertürme werden gebaut	wall towers are being built
+660	Maurya-Reich	Maurya Empire
+661	Max	Max
+662	Maya	Maya
+663	mehr freie Bürger hast du nicht	you have no more free citizens
+664	Mehr Hütten bauen	Build more huts
+665	Mehr Hütten bedeuten mehr Kinder – und mehr Hände	More huts mean more children – and more hands
+666	mehr können wir nicht entbehren	we can't spare more
+667	Mehr verlangen	Ask for more
+668	Mehrgarh	Mehrgarh
+669	Menge	Amount
+670	Met / Bier	Mead / beer
+671	Metall	Metal
+672	Mexiko	Mexico
+673	Militär	Military
+674	Min	min
+675	Mindestens 2 Buchstaben	At least 2 letters
+676	Mindestens 4 Zeichen	At least 4 characters
+677	Mit deiner	With your
+678	Mit dem Finger den Weg ziehen	Draw the path with your finger
+679	Mit dem Finger eine Linie ziehen	Draw a line with your finger
+680	Mit Feinden kann man nicht handeln	You can't trade with enemies
+681	Mit Feinden wird nicht gehandelt – schließe erst Frieden	No trading with enemies – make peace first
+682	Mit Schloss erstellen	Create with lock
+683	Mittel	Medium
+684	Mittelalter	Middle Ages
+685	Moche	Moche
+686	Moderne	Modern Age
+687	Mogulreich	Mughal Empire
+688	Mongolei	Mongolia
+689	Mongolen	Mongols
+690	Mont Blanc	Mont Blanc
+691	Mount Everest	Mount Everest
+692	Mount Kenya	Mount Kenya
+693	Mount Rainier	Mount Rainier
+694	Musik	Music
+695	möchte dein Freund sein	wants to be your friend
+696	Nabatäer	Nabataeans
+697	Nachricht (optional	Message (optional
+698	Nachricht vom Admin	Message from the admin
+699	Nachricht …	Message …
+700	Nahrung	Food
+701	Nahrung +20 % schneller · 🔓 Fischerhütte	Food +20 % faster · 🔓 Fisher's hut
+702	Nahrung extra	extra food
+703	Nahrung geliefert	food delivered
+704	Nein	No
+705	Nein, danke	No, thanks
+706	Neu starten	Restart
+707	Neue Nachricht im Hauptmenü (für alle	New message in the main menu (for everyone
+708	Neues Passwort (leer = Schloss entfernen	New password (empty = remove lock
+709	Neuigkeit	News
+710	Neustart	Restart
+711	Neustart …	Restarting …
+712	Neutral	Neutral
+713	Neuzeit	Early Modern Age
+714	Newgrange	Newgrange
+715	Nicht genug	Not enough
+716	nicht genug Bürger zum Tragen	not enough citizens to carry
+717	Nicht genug Gold	Not enough gold
+718	Nicht genug Holz	Not enough wood
+719	Nicht genug Nahrung	Not enough food
+720	Nicht genug Rohstoffe	Not enough resources
+721	Nicht genug Rohstoffe für die Ausbildung	Not enough resources for training
+722	Niederlage – alle deine Gebäude sind zerstört	Defeat – all your buildings are destroyed
+723	Niederlande	Netherlands
+724	Niedrig	Low
+725	Niemand frei	No one free
+726	Niemand gefunden	No one found
+727	Niltal-Stämme	Nile valley tribes
+728	Noch kein Spielstand zum Sichern	No save to back up yet
+729	Noch keine	None yet
+730	Noch keine Freunde – füge sie über 👤 Silescrow ID → Freunde hinzu	No friends yet – add them via 👤 Silescrow ID → Friends
+731	Noch keine Freunde – such oben nach ihrem Online-Namen	No friends yet – search above for their online name
+732	Noch keine Nachrichten	No messages yet
+733	noch keinen Marktplatz	no market yet
+734	Nordleute	Northmen
+735	nordöstlich	to the north-east
+736	Normal	Normal
+737	Norwegen	Norway
+738	Notruf an Verbündete	Emergency call to allies
+739	Nur Bürger können bauen	Only citizens can build
+740	Nur Buchstaben a–z, Ziffern und _ (keine Leerzeichen, keine Umlaute	Only letters a–z, digits and _ (no spaces, no umlauts
+741	nur dieses Stück	only this piece
+742	Nur ein Nachbargebiet deines Landes	Only an area next to your land
+743	nur mit Einverständnis deiner Eltern	only with your parents' consent
+744	Nur Verbündete helfen	Only allies help
+745	nur – ihr seid im Krieg	only – you are at war
+746	nördlich	to the north
+747	nötig	needed
+748	Oben auf die Bevölkerung tippen	Tap the population at the top
+749	Ochse	Ox
+750	Ochsen	Oxen
+751	Ochsen 30 % billiger · 🔓 Viehgehege	Oxen 30 % cheaper · 🔓 Animal pen
+752	Ocker	Ochre
+753	Offen	Open
+754	Offline gegen den Computer kannst du weiter spielen. Wenn du denkst, das ist ein Fehler, schreib dem Support	You can keep playing offline against the computer. If you think this is a mistake, write to support
+755	Olmeken	Olmecs
+756	Olymp	Olympus
+757	Online spielen	Play online
+758	Online spielen · 📴 kein Internet	Play online · 📴 no internet
+759	Online-Fehler	Online error
+760	Online-Name (3–12: a–z, 0–9, _	Online name (3–12: a–z, 0–9, _
+761	Online-Spiel gestartet – du spielst die	Online game started – you play the
+762	Orange	Orange
+763	Osmanen	Ottomans
+764	Passwort (mind. 4 Zeichen	Password (min. 4 characters
+765	Passwort für den Raum festlegen (mind. 4 Zeichen	Set a password for the room (min. 4 characters
+766	Passwort ändern oder entfernen	Change or remove password
+767	Pause	Pause
+768	PeerJS konnte nicht geladen werden – Internet prüfen	PeerJS could not be loaded – check your internet
+769	Perser	Persians
+770	Person hat	person has
+771	Peru	Peru
+772	Pfeilgift	Arrow poison
+773	pflanzt Bäume	plants trees
+774	Pflanzt Bäume	Plants trees
+775	Pflücken	Pick
+776	Phalanx (Speerträger) stärker, Forschung schneller	Phalanx (spearmen) stronger, research faster
+777	Pharaonenreich	Pharaohs' empire
+778	Piasten	Piasts
+779	PIN (6 Ziffern	PIN (6 digits
+780	Pink	Pink
+781	Polen	Poland
+782	Popocatépetl	Popocatépetl
+783	Portugal	Portugal
+784	Portugiesen	Portuguese
+785	Prüfe den Namen …	Checking the name …
+786	Raum erstellen	Create room
+787	Raum von	Room of
+788	Raum wird erstellt …	Creating room …
+789	Raus	Out
+790	Regenzeit	Rainy season
+791	Reich	Empire
+792	Reiter schneller, Jäger bringen mehr Nahrung	Riders faster, hunters bring more food
+793	Reiterbogenschützen, sehr schnelle Kavallerie	Horse archers, very fast cavalry
+794	Renaissance	Renaissance
+795	Rennen	Run
+796	Reparieren	Repair
+797	Riesig	Huge
+798	Ritter und Reiter schneller	Knights and riders faster
+799	Rohstoff	Resource
+800	Rohstoffe reichen für	Resources are enough for
+801	Rot	Red
+802	Russland	Russia
+803	Römer	Romans
+804	Safawiden	Safavids
+805	Sahel-Jäger	Sahel hunters
+806	sammeln keine Beeren – dafür sind die Bürger da	don't gather berries – that's what citizens are for
+807	Sammelt	Gathering
+808	Samurai stark im Nahkampf, Schiffe günstiger	Samurai strong in melee, ships cheaper
+809	Samurai-Japan	Samurai Japan
+810	San	San
+811	Saudi-Arabien	Saudi Arabia
+812	Schau, wie zufrieden dein Volk ist	See how happy your people are
+813	Schenken	Give a gift
+814	Schießen	Shoot
+815	Schiffe schneller, Plünderer bringen Beute	Ships faster, raiders bring loot
+816	Schlacht starten	Start battle
+817	Schließen	Close
+818	Schloss setzen	Set lock
+819	Schreib dem Admin – du bekommst hier die Antwort	Write to the admin – you'll get the answer here
+820	Schreib dem Support, dann wird deine Silescrow ID mit allen Daten gelöscht	Write to support and your Silescrow ID will be deleted with all data
+821	Schwarz	Black
+822	Schwer	Hard
+823	Schwierigkeit	Difficulty
+824	Sehr viel	Very much
+825	Seite	Page
+826	sich selbst Arbeit	themselves work
+827	Sicherheit	Safety
+828	Sie brauchen dringend	They urgently need
+829	Sie haben	They have
+830	Sie haben viel	They have a lot of
+831	Sieg! Du hast alle anderen Völker erobert	Victory! You have conquered all other peoples
+832	Sieg! Du und deine	Victory! You and your
+833	Siles Empire	Siles Empire
+834	Silescrow Cup	Silescrow Cup
+835	Silescrow ID	Silescrow ID
+836	sind im Lager	are in the storehouse
+837	sind jetzt im Lager	are now in the storehouse
+838	Sioux	Sioux
+839	Skythen	Scythians
+840	Soldat sucht	soldier searches
+841	Soldaten suchen	soldiers search
+842	Sommer	Summer
+843	Song-Reich	Song Empire
+844	Spanien	Spain
+845	Speerschleuder	Spear thrower
+846	Speerträger	Spearman
+847	Speerträger +20 % Angriff	Spearmen +20 % attack
+848	Speichern fehlgeschlagen	Saving failed
+849	Spiel gespeichert – du kannst den Browser jetzt schließen	Game saved – you can close the browser now
+850	Spiel starten	Start game
+851	Spiel verlassen	Leave game
+852	Spiel wird noch geladen …	Game is still loading …
+853	Spielen	Play
+854	Spieler	Players
+855	spielst du online mit Freunden und dein Spielstand ist in der Cloud sicher. Eine ID gilt für alle Silescrow-Spiele	you play online with friends and your save is safe in the cloud. One ID works for all Silescrow games
+856	Spielstand geladen	Save loaded
+857	Spielstand von	Save from
+858	Spielstand zu groß für die Cloud	Save too large for the cloud
+859	spielt mit den Kindern	plays with the children
+860	Später	Later
+861	später	later
+862	Stadtzentrum	Town centre
+863	Stadtzentrum wird gebaut – deine Bürger sind unterwegs	Town centre is being built – your citizens are on their way
+864	Stamm & Abgaben	Tribe & tribute
+865	Stammesrat	Tribal council
+866	Start	Start
+867	Starte eine Forschung	Start a research
+868	Stein	Stone
+869	Stein extra	extra stone
+870	Stein und Gold +20 % schneller · 🔓 Goldsucherhütte	Stone and gold +20 % faster · 🔓 Gold miners' hut
+871	Stein). Höchstens	stone). At most
+872	Steinaxt	Stone axe
+873	Steinbruch	Quarry
+874	Steinbruch nur direkt auf einen Steinfelsen setzen	Place the quarry directly on a stone rock
+875	Steinhauer	Stonecutters
+876	Steinhauer gleichzeitig. Ist er leer, stürzt er ein – woanders taucht bald neuer Stein auf. Den Stein bringen sie zum Steinmetz (+20 %) oder ins Lager	stonecutters at once. When it is empty it collapses – new stone soon appears elsewhere. They bring the stone to the stonemason (+20 %) or the storehouse
+877	Steinhauern · noch	stonecutters · left
+878	Steinmetz	Mason
+879	Steinmetz antippen → +1	Tap the mason → +1
+880	Steinzeit	Stone Age
+881	Steinzeit: Aborigines · später Siedler · heute gemischte Armee	Stone Age: Aborigines · later settlers · today mixed army
+882	Steinzeit: Anatolische Stämme · später Osmanisches Reich	Stone Age: Anatolian tribes · later Ottoman Empire
+883	Steinzeit: Andenvölker · später Inka-Reich	Stone Age: Andean peoples · later Inca Empire
+884	Steinzeit: Britische Stämme · später Briten und Engländer	Stone Age: British tribes · later Britons and English
+885	Steinzeit: Gallische Stämme · später Franken	Stone Age: Gallic tribes · later Franks
+886	Steinzeit: Gelber-Fluss-Kulturen · später Kaiserreich China	Stone Age: Yellow River cultures · later Imperial China
+887	Steinzeit: Iberische Stämme · später Königreich Spanien	Stone Age: Iberian tribes · later Kingdom of Spain
+888	Steinzeit: Iberische Stämme · später Seefahrer-Reich	Stone Age: Iberian tribes · later seafaring empire
+889	Steinzeit: Indianer · später Siedler · heute gemischte Armee	Stone Age: Native Americans · later settlers · today mixed army
+890	Steinzeit: Indus-Kulturen · später Maurya und Mogulreich	Stone Age: Indus cultures · later Maurya and Mughal Empire
+891	Steinzeit: Inseljäger · später Kelten	Stone Age: island hunters · later Celts
+892	Steinzeit: Iranische Stämme · später Perserreich	Stone Age: Iranian tribes · later Persian Empire
+893	Steinzeit: Italische Stämme · später Römisches Reich	Stone Age: Italic tribes · later Roman Empire
+894	Steinzeit: Jōmon · später Samurai-Japan	Stone Age: Jōmon · later Samurai Japan
+895	Steinzeit: Küstenstämme · später Holländer	Stone Age: coastal tribes · later Dutch
+896	Steinzeit: Mesoamerikanische Jäger · später Maya	Stone Age: Mesoamerican hunters · later Maya
+897	Steinzeit: Mesoamerikanische Stämme · später Azteken	Stone Age: Mesoamerican tribes · later Aztecs
+898	Steinzeit: Mitteleuropäische Stämme · später Germanen	Stone Age: Central European tribes · later Germanic tribes
+899	Steinzeit: Niltal-Stämme · später Reich der Pharaonen	Stone Age: Nile valley tribes · later empire of the pharaohs
+900	Steinzeit: Nordische Jäger · später Wikinger	Stone Age: Nordic hunters · later Vikings
+901	Steinzeit: Sahel-Stämme · später Mali-Reich	Stone Age: Sahel tribes · later Mali Empire
+902	Steinzeit: San-Jäger · später Zulu · heute gemischte Armee	Stone Age: San hunters · later Zulu · today mixed army
+903	Steinzeit: Slawische Stämme · später Königreich Polen	Stone Age: Slavic tribes · later Kingdom of Poland
+904	Steinzeit: Steppenvölker · später Mongolenreich	Stone Age: steppe peoples · later Mongol Empire
+905	Steinzeit: Stämme der Halbinsel · später Goryeo und Joseon	Stone Age: peninsula tribes · later Goryeo and Joseon
+906	Steinzeit: Stämme der Steppe und Wälder · später Rus und Zarenreich	Stone Age: tribes of the steppe and forests · later Rus and Tsardom
+907	Steinzeit: Stämme Mesopotamiens · später Babylonier	Stone Age: tribes of Mesopotamia · later Babylonians
+908	Steinzeit: Tupi und Amazonas-Völker · später Kolonie · heute gemischte Armee	Stone Age: Tupi and Amazon peoples · later colony · today mixed army
+909	Steinzeit: Wüstenstämme · später Arabisches Kalifat	Stone Age: desert tribes · later Arab Caliphate
+910	Steinzeit: Ägäische Stämme · später Antikes Griechenland	Stone Age: Aegean tribes · later Ancient Greece
+911	Steppenjäger	Steppe hunters
+912	Steuern	Taxes
+913	Steuern im Stadtzentrum senken	Lower taxes in the town centre
+914	Stonehenge	Stonehenge
+915	Stärke	Strength
+916	Stück	piece
+917	Stücke	pieces
+918	Suchen (Name oder E-Mail	Search (name or email
+919	suchen ein neues Vorkommen	are searching for a new deposit
+920	Sumerer	Sumerians
+921	Sungir-Jäger	Sungir hunters
+922	Südafrika	South Africa
+923	südlich	to the south
+924	südwestlich	to the south-west
+925	südöstlich	to the south-east
+926	Tag/Nacht	Day/night
+927	Teile abgerissen – zurück	parts demolished – refund
+928	Tejo-Fischer	Tagus fishers
+929	Tempel	Temple
+930	Tempel heilen schneller	Temples heal faster
+931	Tempo	Speed
+932	Teotihuacán	Teotihuacán
+933	Tier	Animal
+934	Tierzähmung	Animal taming
+935	Tipp: Baue Häuser, damit dein Volk wachsen kann	Tip: build houses so your people can grow
+936	Tipp: Ein Wunder, das 5 Minuten steht, gewinnt das Spiel	Tip: a wonder that stands for 5 minutes wins the game
+937	Tipp: Kneifen mit zwei Fingern zoomt ins Schlachtfeld	Tip: pinch with two fingers to zoom into the battlefield
+938	Tipp: Krieger auswählen und auf den Turm tippen	Tip: select warriors and tap the tower
+939	Tipp: Lange drücken und ziehen wählt viele Einheiten aus	Tip: press and drag to select many units
+940	Tipp: Mit zwei Fingern ziehen verschiebt die Kamera	Tip: drag with two fingers to move the camera
+941	Tipp: Ritter schlagen Infanterie, Speerträger stoppen Reiter	Tip: knights beat infantry, spearmen stop riders
+942	Tippe auf den Ort, wohin deine Verbündeten ziehen sollen	Tap the place where your allies should go
+943	Tippe auf die Karte, um dorthin zu springen	Tap the map to jump there
+944	Tippe auf die Karte, um dorthin zu springen · zwei Finger zoomen	Tap the map to jump there · two fingers to zoom
+945	Tippe auf einen Freund – er bekommt sofort eine Einladung in deinen Raum (ohne Passwort	Tap a friend – they get an invitation to your room right away (no password
+946	Tippe auf einen Ort oder ein feindliches Gebäude: hinspringen oder Verbündete schicken · zwei Finger zoomen	Tap a place or an enemy building: jump there or send allies · two fingers to zoom
+947	Tippe für Ton und Vollbild	Tap for sound and full screen
+948	Tippe zum Starten	Tap to start
+949	tippen zum Laden	tap to load
+950	Ton an/aus	Sound on/off
+951	Tor	Gate
+952	Tor wird gebaut	Gate is being built
+953	Tragekörbe	Carrying baskets
+954	Transport	Transport
+955	Trockenzeit	Dry season
+956	trägt	carries
+957	Trägt Ware zum Markt	Carries goods to the market
+958	Tupi	Tupi
+959	Tutorial überspringen	Skip tutorial
+960	Türkei	Turkey
+961	Türkis	Turquoise
+962	Türme	Towers
+963	Türme einbauen	Add towers
+964	Türme fertig	towers finished
+965	Türme und Mauern stärker	Towers and walls stronger
+966	Türmen – tippe später nochmal für den Rest	towers – tap again later for the rest
+967	Ultra	Ultra
+968	Universität und Forschung günstiger	University and research cheaper
+969	Unsere Krieger sind schon für dich unterwegs	Our warriors are already on their way to you
+970	Unsterbliche als Elite-Infanterie, Handel bringt mehr	Immortals as elite infantry, trade brings more
+971	Unter 16	Under 16
+972	unversöhnlich	irreconcilable
+973	unversöhnlich – kein Bündnis, auch nicht für Gold	irreconcilable – no alliance, not even for gold
+974	Update V	Update V
+975	Venezianer	Venetians
+976	Verbinde …	Connecting …
+977	Verbindung zum Gastgeber getrennt	Connection to the host lost
+978	Verbündet	Allied
+979	Verbündete hierher schicken	Send allies here
+980	Verbündeten habt alle anderen Völker erobert	allies have conquered all other peoples
+981	Verbündeter	Ally
+982	Verlassen	Leave
+983	Verstanden	Understood
+984	Versuche	attempts
+985	Vibration	Vibration
+986	Viehgehege	Animal pen
+987	Viel	Much
+988	Violett	Violet
+989	Volk & Steuern	People & taxes
+990	Volk ansehen	See people
+991	Volk antippen: ⚔ Leicht → ⚔⚔ Mittel → ⚔⚔⚔ Schwer → 🤝 Verbündet → frei · Rest wird zufällig aufgefüllt	Tap a people: ⚔ Easy → ⚔⚔ Medium → ⚔⚔⚔ Hard → 🤝 Allied → free · the rest is filled randomly
+992	Voll – zum Lager oder Hauptgebäude bringen	Full – bring to the storehouse or main building
+993	Voll!	Full!
+994	Vollbild	Full screen
+995	Vollbild wird hier nicht unterstützt	Full screen is not supported here
+996	Vorkommen – kann noch nicht abgebaut werden	deposit – can't be mined yet
+997	Vorrat deines Volkes	Your people's stock
+998	Völker antippen: Gegner-Stärke oder Verbündeter	Tap peoples: enemy strength or ally
+999	Völker auf dieser Karte	Peoples on this map
+1000	Völker wählen	Choose peoples
+1001	Wachturm	Watch tower
+1002	Waldgrün	Forest green
+1003	Warte auf	Waiting for
+1004	Warte, bis das Gebäude fertig ist …	Wait until the building is finished …
+1005	Warteschlange voll	Queue full
+1006	Wartet	Waiting
+1007	Was gespeichert wird	What is stored
+1008	Weg	Path
+1009	Weg fertig – hier laufen alle schneller	Path finished – everyone walks faster here
+1010	Wegstücke	path pieces
+1011	Weichseljäger	Vistula hunters
+1012	Weinrot	Wine red
+1013	Weiter	Next
+1014	Weiter geht’s	Let's go on
+1015	weitere unter 👤 Freunde	more under 👤 Friends
+1016	Weiterspielen	Continue
+1017	Weiß	White
+1018	Weltkarte	World map
+1019	Wenig	Little
+1020	Wikinger	Vikings
+1021	Willkommen bei	Welcome to
+1022	Willkommen zurück	Welcome back
+1023	Willkommen, Häuptling! Ohne Holz geht nichts	Welcome, chief! Nothing works without wood
+1024	Winter	Winter
+1025	Wir haben selbst kaum Krieger – wir können niemanden schicken	We barely have warriors ourselves – we can't send anyone
+1026	Wir kommen dir zu Hilfe!	We're coming to help you!
+1027	Wir können	We can
+1028	Wir können dir	We can send you
+1029	Wir können mit	We can attack with
+1030	Wir schicken dir eine E-Mail. Dort legst du eine neue 6-stellige PIN fest	We'll send you an email. There you set a new 6-digit PIN
+1031	wir schließen Frieden	we make peace
+1032	wir sind jetzt Verbündete!	we are allies now!
+1033	Wir sind jetzt Verbündete!	We are allies now!
+1034	Wir sind keine Verbündeten	We are not allies
+1035	Wir sind unterwegs!	We're on our way!
+1036	Wir sind zu schwach für diesen Krieg	We are too weak for this war
+1037	Wir werden gerade selbst angegriffen und brauchen jeden Krieger. Frag später nochmal	We are under attack ourselves and need every warrior. Ask again later
+1038	wird angegriffen!	is under attack!
+1039	wird aus dem Spiel genommen	is removed from the game
+1040	Wird gebaut …	Under construction …
+1041	wird geladen …	loading …
+1042	Wirklich abmelden? Dein Spielstand bleibt auf diesem Gerät	Really log out? Your save stays on this device
+1043	Wirklich alle?	Really all?
+1044	wirklich löschen? Die Silescrow ID bleibt	really delete? The Silescrow ID remains
+1045	Wirklich?	Really?
+1046	Wirtschaft	Economy
+1047	Wissen macht uns stark. Baue mir eine Hütte!	Knowledge makes us strong. Build me a hut!
+1048	Wofür	What for
+1049	Wohnraum	Housing
+1050	Wolf	Wolf
+1051	Wunder und Tempel bauen schneller, Streitwagen stärker	Wonders and temples build faster, chariots stronger
+1052	wurde zerstört	was destroyed
+1053	wähle weniger	choose fewer
+1054	Wähle zuerst Bürger aus, die den Weg anlegen	First select citizens who will build the path
+1055	Wähle zwei verschiedene Rohstoffe	Choose two different resources
+1056	wählt noch …	is still choosing …
+1057	wütend – Streik!	angry – strike!
+1058	Xiongnu	Xiongnu
+1059	Yangshao	Yangshao
+1060	Yayoi	Yayoi
+1061	Zerlegen	Butcher
+1062	ziehen – reicht dir das?	– is that enough for you?
+1063	Zu alt	Too old
+1064	zu alt zum Arbeiten	too old to work
+1065	Zu alt zum Arbeiten	Too old to work
+1066	zu deiner Hilfe angekommen	arrived to help you
+1067	zu Hilfe	to help
+1068	zu senden – du hast nur	– you only have
+1069	Zu Tor machen	Make a gate
+1070	Zu viele falsche PINs – kurz gesperrt	Too many wrong PINs – briefly blocked
+1071	Zu viele falsche PINs. Wieder möglich ab	Too many wrong PINs. Possible again from
+1072	Zu viele Versuche. Bitte warte ein paar Minuten	Too many attempts. Please wait a few minutes
+1073	Zu wenig Platz – baue eine Hütte	Not enough room – build a hut
+1074	Zuerst eine	First a
+1075	Zufrieden: schneller & mehr Kinder · Unzufrieden: langsamer · Wütend: Streik	Happy: faster & more children · Unhappy: slower · Angry: strike
+1076	zufällig	random
+1077	Zukunft	Future
+1078	Zulu	Zulu
+1079	Zum Hauptmenü	To main menu
+1080	zum Markt bei	to the market of
+1081	zur Ausbildung als	to train as
+1082	Zur Basis	To base
+1083	zurück	back
+1084	Zurück	Back
+1085	zurück kommen	coming back
+1086	Zurück zum Bürger	Back to citizen
+1087	zurückhaltend	reserved
+1088	zusammen – das geht schneller	together – that's faster
+1089	Zuschlagen	Strike
+1090	Zweiter Weltkrieg	World War II
+1091	Ägypten	Egypt
+1092	Älteste	Elders
+1093	Älteste raus	Elders out
+1094	Ältestenhütte	Elders' hut
+1095	Ältestenhütte antippen → eine Karte antippen	Tap the elders' hut → tap a card
+1096	Çatalhöyük	Çatalhöyük
+1097	Öl	Oil
+1098	östlich	to the east
+1099	übers Wasser zu	over the water to
+1100	übers Wasser zum Markt bei	over the water to the market of
+1101	Überspringen	Skip
+1102	übrig	left
+1103	“ in der Ältestenhütte erforschen	” in the elders' hut first
+1104	“ ist schon vergeben	” is already taken
+1105	“ wurde gerade vergeben. Bitte einen anderen	” was just taken. Please choose another
+1106	„Abgemacht	“Deal
+1107	„Abgemacht – wir greifen	“Deal – we attack
+1108	„Auf euch ist kein Verlass – wir kündigen das Bündnis.“	“You can't be relied on – we end the alliance.”
+1109	„Bitte helft uns! Wir geben euch	“Please help us! We'll give you
+1110	„Danke für eure Hilfe! Hier sind	“Thanks for your help! Here are
+1111	„Danke, dass ihr gekommen seid! Unsere Bürger bringen euch	“Thank you for coming! Our citizens bring you
+1112	„Einverstanden	“Agreed
+1113	„Für	“For
+1114	„Gerade erst gehandelt – komm in	“We just traded – come back in
+1115	„Gut, dann eben nicht.“	“Fine, then not.”
+1116	„Ihr habt doch gerade erst gefragt!“	“You only just asked!”
+1117	„Nein. Ihr habt uns verraten – wir wollen nicht, egal was ihr bietet.“	“No. You betrayed us – we don't want to, no matter what you offer.”
+1118	„Schade. Wir haben gerade richtige Probleme. Ich hoffe, ihr könnt uns nächstes Mal helfen.“	“Too bad. We're in real trouble right now. I hope you can help us next time.”
+1119	„Unsere Krieger sind gefallen.“	“Our warriors have fallen.”
+1120	„Unsere Krieger ziehen wieder heim.“	“Our warriors are going home again.”
+1121	„Vielen Dank für	“Many thanks for
+1122	„Wir greifen	“We attack
+1123	„Wir haben selbst kaum	“We barely have any
+1124	„Wir schicken	“We send
+1125	„Wir schicken dir	“We send you
+1126	„Wir ziehen wieder heim.“	“We're going home again.”
+1127	„Zu viel! Höchstens	“Too much! At most
+1128	→ zu	→ to
+1129	◀ ZURÜCK	◀ BACK
+1130	☁️ In der Cloud gesichert	☁️ Saved in the cloud
+1131	☁️ Noch nicht in der Cloud gesichert	☁️ Not yet saved in the cloud
+1132	☁️ Spielstand aus der Cloud geladen	☁️ Save loaded from the cloud
+1133	☝ Ziehen: auswählen · ✌ Zwei Finger: bewegen & zoomen	☝ Drag: select · ✌ Two fingers: move & zoom
+1134	⚔ Ja, Krieger mitschicken	⚔ Yes, send warriors along
+1135	⚔ Krieger schicken	⚔ Send warriors
+1136	⚔️ Dein Begleitschutz hat einen Überfall abgewehrt!	⚔️ Your escort fought off a raid!
+1137	⚔️ Ziel	⚔️ Target
+1138	⚠ nahe am Feind	⚠ near the enemy
+1139	⚠️ Dein Floß wird beschossen!	⚠️ Your raft is under fire!
+1140	⚠️ Ein	⚠️ A
+1141	⚠️ Gefährlicher Weg – Feinde nahe der Strecke	⚠️ Dangerous route – enemies near the way
+1142	⚠️ nicht angemeldet	⚠️ not logged in
+1143	⚠️ Träger auf dem Rückweg überfallen	⚠️ Carriers raided on the way back
+1144	⚠️ Träger überfallen	⚠️ Carriers raided
+1145	⛏ Goldmine	⛏ Gold mine
+1146	⛏ Neues Golderz	⛏ New gold ore
+1147	⛏ Neues Goldvorkommen entdeckt	⛏ New gold deposit discovered
+1148	✅ Entsperren	✅ Unblock
+1149	✊ Das Volk ist wütend und streikt – die Arbeit geht kaum noch voran!	✊ The people are angry and on strike – work is barely moving!
+1150	✓ Handel abgeschlossen	✓ Trade completed
+1151	✓ Ja, schickt sie	✓ Yes, send them
+1152	✔ Eingeladen	✔ Invited
+1153	✔ erfüllt	✔ fulfilled
+1154	✔ Freund	✔ Friend
+1155	✔ Gesendet an	✔ Sent to
+1156	✔ Veröffentlicht	✔ Published
+1157	➕ Anfrage	➕ Request
+1158	🆘 Notruf an alle Verbündeten	🆘 Emergency call to all allies
+1159	🍖 Nahrung wird knapp – Jäger ausbilden oder Beeren sammeln	🍖 Food is running low – train hunters or gather berries
+1160	🎁 An alle	🎁 To everyone
+1161	🎁 Geschenk / Nachricht	🎁 Gift / message
+1162	🎁 Geschenk erhalten	🎁 Gift received
+1163	🎁 Geschenk kommt in deine nächste Partie	🎁 Gift arrives in your next game
+1164	🎉 Geschafft, Häuptling! Alle Gebäude sind frei. Ziel: 6 Forschungen → Antike	🎉 Well done, chief! All buildings are unlocked. Goal: 6 researches → Antiquity
+1165	🎉 Willkommen	🎉 Welcome
+1166	🎮 hat einen Raum offen	🎮 has a room open
+1167	🎮 Räume deiner Freunde	🎮 Your friends' rooms
+1168	🎮 Übernehmen	🎮 Take over
+1169	👑 Das Volk jubelt – Wunsch erfüllt! (Zufriedenheit +14	👑 The people cheer – wish fulfilled! (happiness +14
+1170	👢 Aus dem Spiel werfen	👢 Kick from game
+1171	👥 Freunde einladen	👥 Invite friends
+1172	👥 Spieler	👥 Players
+1173	👪 Unter 16, Eltern einverstanden	👪 Under 16, parents agree
+1174	💥 Das Floß mit deiner Lieferung wurde versenkt	💥 The raft with your delivery was sunk
+1175	💥 Dein Floß wurde versenkt	💥 Your raft was sunk
+1176	💥 Floß versenkt	💥 Raft sunk
+1177	💬 Support	💬 Support
+1178	📄 Lesen	📄 Read
+1179	📌 Aufgehoben	📌 Released
+1180	📌 Bleibt hier stehen	📌 Stays here
+1181	📍 Hinspringen	📍 Jump there
+1182	📜 Die Ältestenhütte wird noch gebaut	📜 The elders' hut is still being built
+1183	📜 Erforscht	📜 Researched
+1184	📜 Forschung gibt es in der Ältestenhütte – bau zuerst eine (Bürger → Bauen	📜 Research happens in the elders' hut – build one first (citizens → Build
+1185	📦 Deine Bürger sind bei	📦 Your citizens are at
+1186	📰 Neuigkeiten	📰 News
+1187	📰 News	📰 News
+1188	📰 VERÖFFENTLICHEN	📰 PUBLISH
+1189	📴 Kein Internet – online spielen geht gerade nicht	📴 No internet – online play isn't possible right now
+1190	📴 Kein Internet. Für die Registrierung oder Anmeldung brauchst du einmal Internet – danach kannst du auch offline gegen den Computer spielen	📴 No internet. You need internet once to register or log in – after that you can also play offline against the computer
+1191	📴 Offline – wird gesichert, sobald du wieder Internet hast	📴 Offline – will be saved as soon as you have internet again
+1192	🔒 Der Raum von	🔒 The room of
+1193	🔒 Dieser Raum hat ein Schloss	🔒 This room is locked
+1194	🔒 Falsches Passwort	🔒 Wrong password
+1195	🔒 Raum hat jetzt ein Schloss	🔒 Room is now locked
+1196	🔒 Raum mit Schloss	🔒 Locked room
+1197	🔒 Zuerst Holzfällerhütte und Steinmetz bauen – Hütten, Wege und Lager gehen schon	🔒 Build a woodcutter's hut and a stonemason first – huts, paths and storehouses already work
+1198	🔒 Zum Ausbilden zuerst eine	🔒 To train, first build a
+1199	🔓 Neu	🔓 New
+1200	🔓 Neu im Baumenü	🔓 New in the build menu
+1201	🔓 Offener Raum	🔓 Open room
+1202	🔓 Raum ist jetzt offen für Freunde	🔓 Room is now open for friends
+1203	😠 Das Volk ist enttäuscht – die Bitte wurde nicht erfüllt	😠 The people are disappointed – the request was not fulfilled
+1204	🙂 Der Streik ist vorbei – alle arbeiten wieder	🙂 The strike is over – everyone is working again
+1205	🚫 Sperren	🚫 Block
+1206	🛡️ Hier helfen	🛡️ Help here
+1207	🛶 Dein Floß ist bei	🛶 Your raft is at
+1208	🛶 Dein Floß ist zurück – Bürger tragen	🛶 Your raft is back – citizens carry
+1209	🛶 Ein Floß bringt	🛶 A raft brings
+1210	🛶 Ein Floß von	🛶 A raft from
+1211	🛶 Floß fertig – fährt zum Fischen	🛶 Raft ready – going fishing
+1212	🛶 Floß · max	🛶 Raft · max
+1213	🤖 Loslassen	🤖 Let go
+1214	🧑 16 Jahre oder älter	🧑 16 years or older
+1215	🧹 Gelöscht. Beim nächsten Start fängt	🧹 Deleted. On the next start
+1216	🧹 Spielstand löschen	🧹 Delete save
+1217	🪨 Neuer Steinfelsen	🪨 New stone rock
+1218	🪨 Neues Steinvorkommen entdeckt	🪨 New stone deposit discovered
+1219	🪨 Steinbruch	🪨 Quarry
+1220	🪵 Holz wird knapp – bilde Holzfäller aus	🪵 Wood is running low – train loggers
+1221	Deutsch	Deutsch
+1222	English	English
+1223	Türkçe	Türkçe
+1224	Sprache	Language
+1225	Sprache gilt ab dem nächsten Start	Language applies from the next start
+1226	Clovis-Jäger	Clovis hunters
+1227	Version	Version
+1228	Tutorial	Tutorial
+1229	Zum Ausbilden fehlt	Needed for training
+1230	Stein übrig	stone left
+1231	Gold übrig	gold left
+1232	kommt bald	coming soon
+1233	kostenlos	free
+1234	zufrieden	content
+1235	unzufrieden	unhappy
+1236	begeistert	delighted
+1237	fehlt	missing
+1238	knapp	scarce
+1239	keine	none
+1240	niedrig	low
+1241	hoch	high
+1242	normal	normal
+1243	gratis	free
+1244	lernen	learning
+1245	frei	free
+1246	je	each
+1247	Wird gebaut	Under construction
+1248	Rohstoffe	resources
+1249	bisher	so far
+1250	abgegeben	delivered
+1251	erforscht	researched
+1252	fertig	done
+1253	FERTIG	DONE
+1254	KI normal	AI normal
+1255	KI schnell	AI fast
+1256	PIN vergessen?	Forgot PIN?
+1257	PIN wiederholen	Repeat PIN
+1258	SILESCROW ID	SILESCROW ID
+1259	USA	USA
+1260	besiegt!	defeated!
+1261	brauchen wir selbst.“	we need ourselves.”
+1262	gekauft: −	bought: −
+1263	gesendet ✔	sent ✔
+1264	verkauft: +	sold: +
+1265	s wieder.“	s.”
+1266	wenn ihr kommt.“	if you come.”
+1267	→ offen	→ open
+1268	JETZT SICHERN	SAVE NOW
+1269	ANTWORTEN	REPLY
+1270	SENDEN	SEND
+1271	ID ERSTELLEN	CREATE ID
+1272	REGISTRIEREN	REGISTER
+1273	FREUNDE	FRIENDS
+1274	FREUNDE EINLADEN	INVITE FRIENDS
+1275	SUPPORT	SUPPORT
+1276	NUTZUNG & DATENSCHUTZ	TERMS & PRIVACY
+1277	offline	offline
+1278	ANMELDEN	LOG IN
+1279	PIN VERGESSEN	FORGOT PIN
+1280	GESPERRT	BLOCKED
+1281	gesperrt	blocked
+1282	ADMIN	ADMIN
+1283	Kʼicheʼ	Kʼicheʼ
+1284	Jōmon	Jōmon
+1285	nur deine Auswahl spielt mit	only your selection plays
+1286	Nur deine Auswahl spielt mit	Only your selection plays
+1287	Rest wird zufällig aufgefüllt	the rest is filled randomly
+1288	Rest zufällig oder nur meine Auswahl	Rest random or only my selection
+1289	da	here
+1290	warten	waiting
+1291	in Warteschlange	in queue
+1292	Abbrechen	Cancel
+1293	⚠ Kein Platz mehr – baue mehr Hütten, dann geht es weiter	⚠ No more room – build more huts, then it continues
+1294	Wartet auf freie Bürger – bilde im Stadtzentrum mehr Bürger aus	Waiting for free citizens – train more citizens in the town centre
+1295	Wartet, bis genug Rohstoffe da sind	Waiting until there are enough resources
+1296	einen weniger	one less
+1297	einen mehr	one more
+1298	⚠ baue mehr Hütten	⚠ build more huts
+1299	wartet auf Nahrung	waiting for food
+1300	Stadtzentrum bildet Bürger aus	town centre trains citizens
+1301	⚠ Kein Platz für neue Bürger – baue mehr Hütten	⚠ No room for new citizens – build more huts
+1302	Wartet auf Nahrung für neue Bürger	Waiting for food for new citizens
+1303	🎓 Das Stadtzentrum bildet dafür neue Bürger aus	🎓 The town centre trains new citizens for this
+1304	Noch nötig	Still needed
+1305	neue Bürger	new citizens
+1306	Hütten	huts
+1307	Platz	place
+1308	Plätze	places
+1309	sonst wartet die Schlange	otherwise the queue waits
+1310	für	for
+1311	✓ Bestätigen	✓ Confirm
+1312	Bestätigen	Confirm
+1313	zur Ausbildung	to training
+1314	geht	goes
+1315	gehen	go
+1316	warten – baue mehr Hütten	waiting – build more huts
+1317	warten auf Nahrung	waiting for food
+1318	kommen, sobald Bürger frei sind	come as soon as citizens are free
+1319	sind wieder Bürger	are citizens again
+1320	Wartende gestrichen	waiting removed
+1321	✓ OK	✓ OK
+1322	Wohnen	Housing
+1323	Wege & Licht	Roads & Light
+1324	Ausschalten	Turn off
+1325	Tutorial aus	Tutorial off
+1326	Tutorial aus – wieder einschalten: Einstellungen → Tutorial	Tutorial off – turn it back on: Settings → Tutorial
+1327	💡 Das Tutorial kannst du jederzeit ausschalten: „Ausschalten“ oder Einstellungen → Tutorial	💡 You can turn off the tutorial at any time: “Turn off” or Settings → Tutorial
+1328	Tutorial ist ab dem nächsten neuen Spiel wieder an	Tutorial will be on again from the next new game
+1329	Freie Bürger	Free citizens
+1330	Tutorial ausschalten	Turn off tutorial
+1331	Bauen → Wirtschaft → Holzfäller	Build → Economy → Loggers
+1332	Bauen → Wohnen → Hütte	Build → Housing → Hut
+1333	Bauen → Wirtschaft → Jägerhütte	Build → Economy → Hunter's hut
+1334	Bauen → Wirtschaft → Steinmetz	Build → Economy → Mason
+1335	Bauen → Wirtschaft → Ältestenhütte	Build → Economy → Elders' hut
+1336	Bauen → Militär → Kriegerhütte	Build → Military → Warriors' hut
+1337	Ruhen	Rest
+1338	ruhen	resting
+1339	arbeiten	working
+1340	Kapitulieren	Surrender
+1341	Wirklich kapitulieren?	Really surrender?
+1342	🏳 Du hast kapituliert – dein Volk verlässt das Land	🏳 You surrendered – your people leave the land
+1343	🏳 Kein Stadtzentrum und keine Bürger mehr – im Menü ⚙ kannst du kapitulieren	🏳 No town center and no citizens left – you can surrender in the ⚙ menu
+1344	Bürger →	Citizens →
+1345	werden Bürger	become citizens
+1346	vorhanden	present
+1347	→ Bürger	→ citizen
+1348	Zu Bürgern	To citizens
+1349	zurücksetzen	reset
+1350	Auswählen	Select
+1351	Kein freier Bürger – die Krieger warten	No free citizen – the warriors wait
+1352	Mehrere Hütten bauen	Build multiple huts
+1353	Mehrere bauen	Build multiple
+1354	⚠️ Nur noch ein Stadtzentrum bzw. eine Kriegerhütte – fällt es, ist dein Volk besiegt	⚠️ Only one town center or warrior hut left – if it falls, your people are defeated
+1355	⚠️ Kein Stadtzentrum und keine Kriegerhütte mehr – nur noch deine Krieger halten dein Volk am Leben. Lass Bürger schnell neu bauen!	⚠️ No town center or warrior hut left – only your warriors keep your people alive. Let citizens rebuild quickly!
+1356	Mit − weniger behalten – der Rest wird wieder Bürger	Use − to keep fewer – the rest become citizens again
+1357	① Tippe dein Volk an	① Tap your people
+1358	Behalten	Keep
+1359	Mit − weniger behalten	Use − to keep fewer
+1360	Mehrere	Multiple
+1361	Mehrere bauen: nach ✓ gleich das nächste setzen – ✕ beendet	Build multiple: after ✓ place the next one right away – ✕ ends
+1362	Nur ein Gebäude	Only one building
+1363	Tipp: − / + gedrückt halten = 10er-Schritte	Tip: hold − / + = steps of 10
+1364	Wieder zu Bürgern machen	Turn back into citizens
+1365	Menge wählen	Choose amount
+1366	Wieder zu Bürgern machen – Menge wählen	Turn back into citizens – choose amount
+1367	Wählen	Select

@@ -66,6 +66,12 @@
 - Lieferung, Diplomatie und Krieg mit Grund (V1.01, 11.12.)
 
 ## STAND / WO ES WEITERGEHT
+- **V1.1 (14.12.2026, 01:00, Build 161) – alle 10 Sprachen wieder an:**
+  - **Übersetzungs-Reparatur:** In zh/ru/fr/pl/es/pt/ja waren viele Übersetzungen VERRUTSCHT (alter Bau über Nummern; jemand hatte Texte in i18n_texte.js eingefügt). Neu: **/home/claude/werk/tx/bau2.py baut über den DEUTSCHEN TEXT** (src.txt für Teil 1–6, neu*.tsv/laender.tsv mit allen Spalten, Blöcke 16/17). **Nie wieder bau.py benutzen.** Neue Texte: TSV (de,en,tr,zh,ru,fr,pl,es,pt,ja) → `python3 addkeys.py X.tsv N` (nur en/tr) → Datei als werk/tx/neuNN.tsv ablegen → `python3 bau2.py`. Prüfung verrutschter Zuordnungen: /tmp/chk.js-Idee (Symbole/Zahlen/Länge gegen Englisch).
+  - ≈330 fehlende Texte übersetzt (neu8–neu10.tsv), jetzt 2088/2088 in allen Sprachen. Prüfskript werk/tx2/scan2.js (Rest = Entwickler-Leistungstest + Kommentare).
+  - Sprachen freigeschaltet (i18n.js NUR_DEUTSCH=false, „Coming soon“ in index.html entfernt).
+  - Fensterprüfung Russisch (werk/shots/sprachen.js, L=4): Menü, Einstellungen, Spiel, Baumenü, Gebäude, Bürger, Forschung, Volk, Diplomatie, Markt, Weltkarte – ok. Behoben: Baumenü-Pfeile jetzt links/rechts neben den Karten (.bmwrap), Reiterzeile frei; Diplomatie mit 5–6 Ländern kompakt (.drows.tight); Wegkosten-Symbol so groß wie andere Kosten.
+  - Nächstes Update V1.2.
 - **14.12.2026, 00:15 – neu V1.0 (Build 160):** auf Wunsch des Nutzers wieder alles zu EINEM Commit „Siles Empire V1.0“ zusammengefasst, alte Versionen gelöscht. Enthält alles bis V1.3 unten (Baumenü 4 Reiter + Blättern, Forschungshütte, Wege 1 Stein/3 m, Baumenü-Bilder). **Nächstes Update = V1.1.** Build-Nummer läuft weiter.
 - **V1.3 (14.12.2026, 00:15, Build 159):** Wege kosten 1 Stein je angefangene 3 m (30 m = 10 Stein, mind. 1). Nächstes Update V1.4. **In Arbeit:** fehlende Übersetzungen (≈260 Texte, Liste /home/claude/werk/tx2/liste.txt, Prüfskript scan2.js), danach Sprachen wieder freischalten (i18n.js NUR_DEUTSCH, index.html „Coming soon“).
 - **V1.2 (14.12.2026, 00:15, Build 158):** Baumenü wieder 4 Reiter (Wohnen · Wirtschaft · Militär · Wege & Licht) in EINER Reihe; Wirtschaft blättert mit ‹ 1/3 › oben rechts (bpg-prev/next, .bpb). Karten je Seite passen sich der Breite an (G.bmPer = Breite/90, 3–6). Namen/Sperrgründe werden verkleinert statt umgebrochen (.bnm, fitTxt). **Ältestenhütte heißt jetzt Forschungshütte.** **Wege kosten Stein:** 1 Stein je angefangene 4 m (roadCost). Nächstes Update V1.3.
