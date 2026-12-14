@@ -16,20 +16,20 @@ Kurz die wichtigsten Regeln:
 ## ORDNER IM BACKUP (neu sortiert 14.12.2026 – Namen mit Leerzeichen, keine Unterstriche)
 | Ordner | Inhalt |
 |---|---|
-| 01. Hauptmenue und App | Menü- und Ladebilder, App (Symbole, Manifest), WhatsApp-Bilder |
+| 01. Hauptmenü und App | Menü- und Ladebilder, App (Symbole, Manifest), WhatsApp-Bilder |
 | 02. Spielplan und Texte | Spielplan, PLAENE ZUKUNFT.md, Prompts, Firebase-Regeln, Übersetzungs-Werkzeug |
 | 03. 3D Modelle | Original-Modelle je Epoche (01. Steinzeit … 10. Zukunft), große in Teilen zu 95 MB |
 | 04. Musik | alle Lieder |
-| 05. Geraeusche | Geräusche |
+| 05. Geräusche | Geräusche |
 | 06. Icons und Symbole | UI-Symbole, Rohstoff-, Epochen-, Antike-Icons, Baumenü, Werkzeuge, Lieferung, Glaube und Heiler |
-| 07. Koenige und Figuren | Königs-Porträts, Figuren-Vorlagen |
+| 07. Könige und Figuren | Königs-Porträts, Figuren-Vorlagen |
 | 08. Karten und Texturen | Feld-Texturen, Straßen, Minimap, Epochen-Fenster, Weltkarte-Landmaske |
 | 09. Alt und Reserve | alte Meshy-Bäume/Palme/Busch, alte Earth-Empire-Bilder, Reserve-Modelle |
 | 10. Alle Versionen | Code-Sicherung je Version (Start: SilesEmpire V1.0 Code.zip vom 14.12.2026), jede neue Version als eigene Zip dazu |
-**Regeln:** neue Dateien/Ordner immer mit Leerzeichen benennen, Ordner mit Nummer und Punkt („03. 3D Modelle“, „01. Steinzeit“). Backup ist ≈12 GB – nie komplett klonen: `git clone --depth 1 --filter=blob:none --sparse …` und Änderungen ohne Herunterladen machen (Index bearbeiten, `write-tree`/`commit-tree`).
+**Regeln:** neue Dateien/Ordner immer mit Leerzeichen benennen, Ordner mit Nummer und Punkt („03. 3D Modelle“, „01. Steinzeit“) und mit echten Umlauten (ä, ö, ü, ß – z. B. „05. Geräusche“). Backup ist ≈12 GB – nie komplett klonen: `git clone --depth 1 --filter=blob:none --sparse …` und Änderungen ohne Herunterladen machen (Index bearbeiten, `write-tree`/`commit-tree`).
 
 ## STAND / WO ES WEITERGEHT
-- **14.12.2026, 01:10 – neu V1.0 (Build 162):** wieder alles zu EINEM Commit „Siles Empire V1.0“ zusammengefasst (enthält V1.1: alle 10 Sprachen repariert + an). Im Backup liegt genau dieser Stand als einzige Sicherung „10. Alle Versionen/SilesEmpire V1.0 Code.zip“. **Nächstes Update = V1.1** (Commit + neue Zip-Sicherung im Backup dazulegen). **Backup neu sortiert in 10 Ordner mit Leerzeichen:** 01. Hauptmenue und App · 02. Spielplan und Texte · 03. 3D Modelle · 04. Musik · 05. Geraeusche · 06. Icons und Symbole · 07. Koenige und Figuren · 08. Karten und Texturen · 09. Alt und Reserve · 10. Alle Versionen.
+- **14.12.2026, 01:10 – neu V1.0 (Build 162):** wieder alles zu EINEM Commit „Siles Empire V1.0“ zusammengefasst (enthält V1.1: alle 10 Sprachen repariert + an). Im Backup liegt genau dieser Stand als einzige Sicherung „10. Alle Versionen/SilesEmpire V1.0 Code.zip“. **Nächstes Update = V1.1** (Commit + neue Zip-Sicherung im Backup dazulegen). **Backup neu sortiert in 10 Ordner mit Leerzeichen:** 01. Hauptmenü und App · 02. Spielplan und Texte · 03. 3D Modelle · 04. Musik · 05. Geräusche · 06. Icons und Symbole · 07. Könige und Figuren · 08. Karten und Texturen · 09. Alt und Reserve · 10. Alle Versionen.
 - **V1.1 (14.12.2026, 01:00, Build 161) – alle 10 Sprachen wieder an:**
   - **Übersetzungs-Reparatur:** In zh/ru/fr/pl/es/pt/ja waren viele Übersetzungen VERRUTSCHT (alter Bau über Nummern; jemand hatte Texte in i18n_texte.js eingefügt). Neu: **/home/claude/werk/tx/bau2.py baut über den DEUTSCHEN TEXT** (src.txt für Teil 1–6, neu*.tsv/laender.tsv mit allen Spalten, Blöcke 16/17). **Nie wieder bau.py benutzen.** Neue Texte: TSV (de,en,tr,zh,ru,fr,pl,es,pt,ja) → `python3 addkeys.py X.tsv N` (nur en/tr) → Datei als werk/tx/neuNN.tsv ablegen → `python3 bau2.py`. Prüfung verrutschter Zuordnungen: /tmp/chk.js-Idee (Symbole/Zahlen/Länge gegen Englisch).
   - ≈330 fehlende Texte übersetzt (neu8–neu10.tsv), jetzt 2088/2088 in allen Sprachen. Prüfskript werk/tx2/scan2.js (Rest = Entwickler-Leistungstest + Kommentare).
