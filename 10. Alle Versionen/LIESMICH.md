@@ -4,4 +4,4 @@ Code-Sicherung des Spiels (ohne Modelle und Bilder – die liegen in den anderen
 
 | Datei | Stand |
 |---|---|
-| SilesEmpire V1.3 Code.zip | 17.12.2026 – Version 1.3: Antike-Krieger (Legionär, Hoplit, Bogenschütze), Tastatur + Controller, keine Mods, PC-Fassung im Code |
+| SilesEmpire V1.4 Code.zip | 17.12.2026 – Version 1.4: Antike wieder gesperrt (bis fertig); Antike-Krieger, Tastatur + Controller, keine Mods, PC-Fassung im Code |

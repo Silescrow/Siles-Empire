@@ -409,7 +409,9 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - [x] V1.1: **keine Mods** – veränderte Spieldateien sperren Online (PC), kein Mods-Ordner.
 - [x] V1.2: **Tastatur wie Empire Earth 2** (B Baumenü, T Forschung, `,` untätige Krieger, P Pause …) und **Xbox-Controller** (auch ROG Ally).
 - [x] V1.3: **Antike-Krieger:** Axtkrieger → **Legionär (Schwertkämpfer)** mit Kurzschwert, Speerträger → **Hoplit** mit Eisenspeer, Antike-**Bogenschütze**; beim Aufstieg werden vorhandene Krieger getauscht.
-- [ ] **Reiter** aus dem Stall (4 Reiter-Modelle + Pferde im Backup, Icon an_reiter)
+- [x] V1.4: **Antike wieder gesperrt**, bis sie 100 % fertig ist (Erdal 17.12. 20:33).
+- [ ] **Reiter** aus dem Stall: **Reiter mit Bogen** (berittene Bogenschützen) und **Reiter mit Speer** (4 Reiter-Modelle + Pferde im Backup, Icon an_reiter)
+- [ ] **Antike-Könige** für alle 195 Länder (10 Gemini-Bilder à 20, Prompts liegen bereit)
 - [ ] **Belagerung:** Katapult, Balliste, Belagerungsturm (Modelle im Backup), **Rammbock** (Vorlagebild da, Meshy-Modell fehlt)
 - [ ] **Triere** = Kriegsschiff am Hafen (Modell im Backup)
 - [ ] **Steinmauer + Steintor** in der Antike statt Palisade (4 Steinmauern im Backup)
