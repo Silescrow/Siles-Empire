@@ -42,6 +42,7 @@ Sieg: alle Gegner besiegen oder ein Wunder 5 Minuten halten.
 - [x] V1.6: Antike (noch gesperrt): Fischerhütte wird in der Antike zum Hafen (neues TRELLIS-Modell mit Steg und Kran), Krieger heißen in der Antike Schwertkämpfer und Hopliten
 - [x] V1.8: Antike (noch gesperrt): Handelsfloß wird in der Antike zum Handelsschiff – Erdals Meshy-Galeere (verkleinert auf 19 000 Dreiecke), Ladung an Deck, Fahne in Landesfarbe, Tempo 2,6; Aufstiegs-Knopf heißt in der Antike „Mittelalter“
 - [x] V1.9: ANTIKE FREIGESCHALTET (Start in der Antike oder Aufstieg aus der Steinzeit); keine Flöße mehr in der Antike: Fischerboot (Ruderboot) und Handelsschiff (Galeere); Start in späterer Epoche mit allen früheren Forschungen
+- [x] V2.0: Antike: 24 Spiel-Icons (Forschung, Diplomatie, Einstellungen, Alarm, Kompass, Steuern und alle Befehle) wechseln ab der Antike automatisch in den Antike-Stil
 - [x] Antike-Icons sauber freigestellt (keine Vierecke mehr); Hauptmenü zeitlos modern, alle Fenster im Spiel (auch Einstellungen) im Stil der Epoche
 - [x] Hauptmenü-Knöpfe und alle Menüfenster zeitlos und modern (moderne Schrift, Glas-Look); nur Fenster im Spiel wechseln mit der Epoche
 - [x] Einstellungsfenster zeitlos und modern (kein Epochen-Rahmen mehr, auch im Spiel), Grafik und Texturen in einer Zeile – kein Scrollen

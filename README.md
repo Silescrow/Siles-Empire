@@ -25,4 +25,4 @@ PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases
 
 ## Stand
 
-Aktuell: **V1.9** – Antike freigeschaltet, Fischerboot statt Floß
+Aktuell: **V2.0** – Antike: alle Spiel-Icons im Antike-Stil
