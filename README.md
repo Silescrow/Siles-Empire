@@ -25,4 +25,4 @@ PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases
 
 ## Stand
 
-Aktuell: **V1.6** – Antike: Hafen, Krieger-Namen
+Aktuell: **V1.7** – PC-Fassung FULL HD (Steinzeit komplett + Antike als Original-Modelle)
