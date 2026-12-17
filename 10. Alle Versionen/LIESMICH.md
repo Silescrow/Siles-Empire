@@ -4,4 +4,4 @@ Code-Sicherung des Spiels (ohne Modelle und Bilder – die liegen in den anderen
 
 | Datei | Stand |
 |---|---|
-| SilesEmpire V1.0 Code.zip | 17.12.2026 – Version 1.0 (neue Zählung, Stand der bisherigen V2.1: Antike frei, Antike-Icons, neue Laufanimation) |
+| SilesEmpire V1.1 Code.zip | 17.12.2026 – Version 1.1: keine Mods (veränderte Spieldateien sperren Online), PC-Fassung im Code enthalten |
