@@ -411,6 +411,7 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - [x] V1.3: **Antike-Krieger:** Axtkrieger → **Legionär (Schwertkämpfer)** mit Kurzschwert, Speerträger → **Hoplit** mit Eisenspeer, Antike-**Bogenschütze**; beim Aufstieg werden vorhandene Krieger getauscht.
 - [x] V1.4: **Antike wieder gesperrt**, bis sie 100 % fertig ist (Erdal 17.12. 20:33).
 - [x] V1.5: **Reiter** aus der Kriegerhütte (ab der Antike): **Speerreiter** (Modell „reiter eques“) und **Bogenreiter** (Modell „reiter nomade“ + Bogen), schnell, wippen im Galopp, Teamfarbe als Satteldecke. Auch die KI baut sie.
+- [x] V1.6: Reiter-Pferde haben ein **Skelett** – die Beine laufen im Galopp mit (Erdal: „die Beine bewegen sich nicht“).
 - [ ] **Antike-Könige** für alle 195 Länder (10 Gemini-Bilder à 20, Prompts liegen bereit)
 - [ ] **Belagerung:** Katapult, Balliste, Belagerungsturm (Modelle im Backup), **Rammbock** (Vorlagebild da, Meshy-Modell fehlt)
 - [ ] **Triere** = Kriegsschiff am Hafen (Modell im Backup)

@@ -4,4 +4,4 @@ Code-Sicherung des Spiels (ohne Modelle und Bilder – die liegen in den anderen
 
 | Datei | Stand |
 |---|---|
-| SilesEmpire V1.5 Code.zip | 17.12.2026 – Version 1.5: Reiter (Speer/Bogen) für die Antike; Antike noch gesperrt |
+| SilesEmpire V1.6 Code.zip | 18.12.2026 – Version 1.6: Reiter mit laufenden Pferdebeinen; Antike noch gesperrt |
