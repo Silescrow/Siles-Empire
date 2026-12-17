@@ -1,5 +1,7 @@
 # SILES EMPIRE (früher Earth Empire)
 
+> **Für Claude (beide Accounts):** Regeln, Entwicklungsstand und „Zuletzt gemacht“ stehen in [WICHTIG.md](WICHTIG.md) – vor jeder Arbeit lesen, danach ergänzen.
+
 Echtzeit-Strategie fürs Handy im Browser: Führe dein Volk von der Steinzeit bis in die Zukunft. Hier liegen alle Dateien, die das Spiel benutzt, und alle Spielversionen.
 
 **Online spielen:** https://silescrow.github.io/SilesEmpireGithub/
