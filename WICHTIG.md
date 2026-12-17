@@ -7,7 +7,8 @@ Erdal arbeitet gleichzeitig mit **zwei Claude-Pro-Accounts** an seinen Spielen. 
 
 **Aufbau – jedes Spiel hat zwei Repos (Siles Empire zusätzlich eine PC-Fassung):**
 - **Spiel-Repo** (Name + „Github“, z. B. SilesmonGithub): Version zum Spielen über GitHub Pages `https://silescrow.github.io/[Repo-Name]/`, nur die nötigen Spieldateien, Hauptdatei immer `index.html`.
-- **Backup-Repo** (nur der Name, z. B. Silesmon): alle Dateien (Bilder, 3D-Modelle, Musik, Geräusche, Texte, Vorlagen, App-Symbole) in **genau 10 Ordnern** („01. …“ bis „10. Alle Versionen“, mit Punkt, Leerzeichen und echten Umlauten, auch Unterordner; Dateinamen mit Leerzeichen statt Unterstrichen), README.md mit Übersicht, Spielplan/Texte mit allem Beschlossenen, „10. Alle Versionen“: jede neue Version kommt dazu.
+- **Backup-Repo** (nur der Name, z. B. Silesmon): alle Dateien in **denselben 10 Ordnern bei JEDEM Spiel** (leere Ordner mit LIESMICH.md „noch leer“; Besonderes in Unterordnern; Namen mit Punkt, Leerzeichen, echten Umlauten; Dateinamen mit Leerzeichen statt Unterstrichen):
+  `01. Hauptmenü und App` · `02. Spielplan und Texte` · `03. 3D Modelle` · `04. Figuren` · `05. Bilder und Grafiken` · `06. Icons und Symbole` · `07. Musik` · `08. Geräusche und Stimmen` · `09. Alt und Reserve` · `10. Alle Versionen` (jede neue Version kommt dazu). Dazu README.md mit Übersicht und Spielplan in `02.`
 - **PC-Fassung** (nur Siles Empire: SilesEmpireDesktop): baut per GitHub Actions die Installationsdatei (Releases), nimmt das Spiel immer aus SilesEmpireGithub, Original-Modelle 1:1 in models_hd/.
 
 **Spiele:** Siles Empire (SilesEmpireGithub + Siles-Empire + SilesEmpireDesktop) · Silesmon (SilesmonGithub + Silesmon) · Silescrow Cup (SilescrowCupGithub + Silescrow-Cup) · Siles Island (SilesIslandGithub + Siles-Island). **Spiele nie mischen.**
@@ -45,19 +46,20 @@ Kurz die wichtigsten Regeln:
 | 01. Hauptmenü und App | Menü- und Ladebilder, App (Symbole, Manifest), WhatsApp-Bilder |
 | 02. Spielplan und Texte | Spielplan, PLAENE ZUKUNFT.md, Prompts, Firebase-Regeln, Übersetzungs-Werkzeug |
 | 03. 3D Modelle | Original-Modelle je Epoche (01. Steinzeit … 10. Zukunft), große in Teilen zu 95 MB |
-| 04. Musik | alle Lieder |
-| 05. Geräusche | Geräusche |
+| 07. Musik | alle Lieder |
+| 08. Geräusche und Stimmen | Geräusche |
 | 06. Icons und Symbole | UI-Symbole, Rohstoff-, Epochen-, Antike-Icons, Baumenü, Werkzeuge, Lieferung, Glaube und Heiler |
-| 07. Könige und Figuren | Königs-Porträts, Figuren-Vorlagen |
-| 08. Karten und Texturen | Feld-Texturen, Straßen, Minimap, Epochen-Fenster, Weltkarte-Landmaske |
+| 04. Figuren | Königs-Porträts, Figuren-Vorlagen |
+| 05. Bilder und Grafiken | Feld-Texturen, Straßen, Minimap, Epochen-Fenster, Weltkarte-Landmaske |
 | 09. Alt und Reserve | alte Meshy-Bäume/Palme/Busch, alte Earth-Empire-Bilder, Reserve-Modelle |
 | 10. Alle Versionen | Code-Sicherung je Version (Start: SilesEmpire V1.0 Code.zip vom 14.12.2026), jede neue Version als eigene Zip dazu |
-**Regeln:** neue Dateien/Ordner immer mit Leerzeichen benennen, Ordner mit Nummer und Punkt („03. 3D Modelle“, „01. Steinzeit“) und mit echten Umlauten (ä, ö, ü, ß – z. B. „05. Geräusche“). Backup ist ≈12 GB – nie komplett klonen: `git clone --depth 1 --filter=blob:none --sparse …` und Änderungen ohne Herunterladen machen (Index bearbeiten, `write-tree`/`commit-tree`).
+**Regeln:** neue Dateien/Ordner immer mit Leerzeichen benennen, Ordner mit Nummer und Punkt („03. 3D Modelle“, „01. Steinzeit“) und mit echten Umlauten (ä, ö, ü, ß – z. B. „08. Geräusche und Stimmen“). Backup ist ≈12 GB – nie komplett klonen: `git clone --depth 1 --filter=blob:none --sparse …` und Änderungen ohne Herunterladen machen (Index bearbeiten, `write-tree`/`commit-tree`).
 
 ## STAND / WO ES WEITERGEHT
+- **17.12.2026, 12:30 – Backup auf die einheitlichen 10 Ordner umgestellt** (bei allen Spielen gleich: 01. Hauptmenü und App · 02. Spielplan und Texte · 03. 3D Modelle · 04. Figuren · 05. Bilder und Grafiken · 06. Icons und Symbole · 07. Musik · 08. Geräusche und Stimmen · 09. Alt und Reserve · 10. Alle Versionen). Dateien nur verschoben (und einige Namen mit echten Umlauten), nichts gelöscht; README-Ordnertabelle neu. Am Spiel nichts geändert.
 - **17.12.2026, 03:40 – V1.3 bis V1.6 (Antike, noch gesperrt):** V1.3 Antike-Aussehen (Baumenü-Bilder, Namen je Epoche, Bibliothek, Feuerschale, Feldherr, Kinder; Menschen + Fackeln werden beim Aufstieg getauscht) · V1.4 12 Antike-Forschungen, Rathaus (Steuern, +25 %, Grenzschutz), Arena · V1.5 Bauernhof + Felder (Raster, Wind, 4 Stufen) · V1.6 Hafen, Krieger-Namen. **Offen:** Krieger-Modelle (TRELLIS Hoplit/Schwertkämpfer/Bogenschütze), Reiter, Katapult, Transport-/Handelsschiff, dann „Go“. Eigener Modell-Verkleinerer: /tmp/tool/qem.c + glbconv.py (geht bei neuem Container verloren – Code steht im Spiel-Repo CLAUDE.md beschrieben). Hochladen ohne Checkout: /tmp/rel4.sh.
 - **17.12.2026, 02:20 – Antike wird fertig gemacht:** neue TRELLIS-Modelle (Rathaus, Bibliothek, Feldherr, Junge, Mädchen, Feuerschale, Hafen, Arena, Transportschiff vorläufig) + Vorlage-Bilder + 40 Antike-Icons im Backup. Regeln: Spielplan „Entscheidungen 17.12.2026“. Quelle für Modelle jetzt TRELLIS (LIESMICH Antike). **Antike bleibt gesperrt bis „Go“.**
-- **14.12.2026, 01:10 – neu V1.0 (Build 162):** wieder alles zu EINEM Commit „Siles Empire V1.0“ zusammengefasst (enthält V1.1: alle 10 Sprachen repariert + an). Im Backup liegt genau dieser Stand als einzige Sicherung „10. Alle Versionen/SilesEmpire V1.0 Code.zip“. **Nächstes Update = V1.1** (Commit + neue Zip-Sicherung im Backup dazulegen). **Backup neu sortiert in 10 Ordner mit Leerzeichen:** 01. Hauptmenü und App · 02. Spielplan und Texte · 03. 3D Modelle · 04. Musik · 05. Geräusche · 06. Icons und Symbole · 07. Könige und Figuren · 08. Karten und Texturen · 09. Alt und Reserve · 10. Alle Versionen.
+- **14.12.2026, 01:10 – neu V1.0 (Build 162):** wieder alles zu EINEM Commit „Siles Empire V1.0“ zusammengefasst (enthält V1.1: alle 10 Sprachen repariert + an). Im Backup liegt genau dieser Stand als einzige Sicherung „10. Alle Versionen/SilesEmpire V1.0 Code.zip“. **Nächstes Update = V1.1** (Commit + neue Zip-Sicherung im Backup dazulegen). **Backup neu sortiert in 10 Ordner mit Leerzeichen:** 01. Hauptmenü und App · 02. Spielplan und Texte · 03. 3D Modelle · 07. Musik · 08. Geräusche und Stimmen · 06. Icons und Symbole · 04. Figuren · 05. Bilder und Grafiken · 09. Alt und Reserve · 10. Alle Versionen.
 - **V1.1 (14.12.2026, 01:00, Build 161) – alle 10 Sprachen wieder an:**
   - **Übersetzungs-Reparatur:** In zh/ru/fr/pl/es/pt/ja waren viele Übersetzungen VERRUTSCHT (alter Bau über Nummern; jemand hatte Texte in i18n_texte.js eingefügt). Neu: **/home/claude/werk/tx/bau2.py baut über den DEUTSCHEN TEXT** (src.txt für Teil 1–6, neu*.tsv/laender.tsv mit allen Spalten, Blöcke 16/17). **Nie wieder bau.py benutzen.** Neue Texte: TSV (de,en,tr,zh,ru,fr,pl,es,pt,ja) → `python3 addkeys.py X.tsv N` (nur en/tr) → Datei als werk/tx/neuNN.tsv ablegen → `python3 bau2.py`. Prüfung verrutschter Zuordnungen: /tmp/chk.js-Idee (Symbole/Zahlen/Länge gegen Englisch).
   - ≈330 fehlende Texte übersetzt (neu8–neu10.tsv), jetzt 2088/2088 in allen Sprachen. Prüfskript werk/tx2/scan2.js (Rest = Entwickler-Leistungstest + Kommentare).

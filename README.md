@@ -2,23 +2,26 @@
 
 > **Für Claude (beide Accounts):** Regeln, Entwicklungsstand und „Zuletzt gemacht“ stehen in [WICHTIG.md](WICHTIG.md) – vor jeder Arbeit lesen, danach ergänzen.
 
-Echtzeit-Strategie fürs Handy im Browser: Führe dein Volk von der Steinzeit bis in die Zukunft. Hier liegen alle Dateien, die das Spiel benutzt, und alle Spielversionen.
+Echtzeit-Strategie fürs Handy im Browser: Führe dein Volk von der Steinzeit bis in die Zukunft. Hier liegen alle Dateien, die das Spiel benutzt, und je Version eine Code-Sicherung.
 
 **Online spielen:** https://silescrow.github.io/SilesEmpireGithub/
 
+Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur eine LIESMICH.md.
+
 | Ordner | Inhalt |
 |---|---|
-| `01_Hauptmenue` | `hauptmenue.jpg`, `ladebildschirm.jpg` (fürs Spiel) und die Originale `hauptmenue_original.png`, `ladebildschirm_original.jpg` |
-| `03_3D_Modelle` | nach Epochen sortiert: `01_Steinzeit/` bis `10_Zukunft/` (eine Nummer je Epoche) und `99_Reserve/`, darin nach Art (Gebäude, Zäune, Figuren, Waffen, Tiere, Natur, Deko, Wasser, Schiffe). Spiel-Fassung + Meshy-Original in `Original/` (große Originale in Teilen, siehe `03_3D_Modelle/LIESMICH.md`) |
-| `04_Musik` | `audio.js`: Musik und Geräusche, `crowns_upon_the_horizon.mp3` (Menü), `before_the_written_word.mp3` (Spiel), `LIESMICH.md` |
-| `05_Geraeusche` | Liste aller Spielgeräusche (`LIESMICH.md`) |
-| `06_Texte` | `Spielplan.md`: Zeitalter, Regeln, Steuerung und Reihenfolge |
-| `07_Vorlagen_Bilder` | `Bild-Prompts.md`, `weltkarte_landmaske.png` und Vorlagenbilder; in `Werkzeuge/` die Hilfsprogramme (Weltkarte erzeugen, Modelle verkleinern, Einzeldatei bauen) |
-| `08_App` | App-Symbole und `manifest.webmanifest` für die installierte App |
-| `09_Alt` | alte Earth-Empire-Bilder in `Earth_Empire_Bilder/`; nicht mehr benutzte Dateien: `Baeume_alt/` (alte Meshy-Bäume mit Originalen) – siehe `09_Alt/LIESMICH.md` |
-| `10_Alle_Versionen` | alle Spielversionen ab `V1.00`, fortlaufend nummeriert (+0.01 pro Version); die neueste läuft online als `index.html` im Repository `SilesEmpireGithub` |
+| `01. Hauptmenü und App` | Cover, Ladebildschirm, `App/` (App-Symbole, Manifest), `WhatsApp/` (Bilder für die Gruppe) |
+| `02. Spielplan und Texte` | Spielplan, Bild- und Icon-Prompts, `Übersetzung Werkzeug/` (bau2.py, addkeys.py, Sprachlisten), `Modell Werkzeug/` |
+| `03. 3D Modelle` | nach Epochen: `01. Steinzeit` … `10. Zukunft` (Dateinamen wie im Spiel) |
+| `04. Figuren` | `Könige/` (je Epoche ein König pro Land), `Figuren Vorlagen/` |
+| `05. Bilder und Grafiken` | `Epochen Fenster/`, `Feld Texturen/`, `Minimap/`, `Straßen/` |
+| `06. Icons und Symbole` | `Epochen Icons/`, `Antike Icons/`, `Rohstoff Icons/`, `UI Symbole/`, `Glaube und Heiler/`, `Baumenü/`, `Lieferung/`, `Werkzeuge/` |
+| `07. Musik` | Menü- und Spielmusik |
+| `08. Geräusche und Stimmen` | Liste der Spielgeräusche |
+| `09. Alt und Reserve` | `Bäume alt/`, `Earth Empire Bilder/`, `Reserve Modelle/` |
+| `10. Alle Versionen` | Code-Sicherung je Version (`SilesEmpire V1.x Code.zip`); jede neue Version kommt dazu |
 
-Zum Spielen reicht die neueste Datei in `10_Alle_Versionen` – alle Bilder sind dort eingebaut.
+PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases/latest
 
 ## Stand
 
