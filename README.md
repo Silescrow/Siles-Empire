@@ -19,10 +19,10 @@ Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur
 | `07. Musik` | Menü- und Spielmusik |
 | `08. Geräusche und Stimmen` | Liste der Spielgeräusche |
 | `09. Alt und Reserve` | `Reserve Modelle/` |
-| `10. Alle Versionen` | Code-Sicherung je Version (`SilesEmpire V1.x Code.zip`); jede neue Version kommt dazu |
+| `10. Alle Versionen` | nur die neueste Code-Sicherung (`SilesEmpire V1.x Code.zip`, inkl. PC-Fassung) |
 
-PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases/latest
+PC-Fassung (Installer, gleiche Version wie das Spiel): https://github.com/Silescrow/SilesEmpireGithub/releases/latest
 
 ## Stand
 
-Aktuell: **V1.0** – Versionszählung neu ab V1.0
+Aktuell: **V1.1** – keine Mods: PC-Fassung ohne Mods-Ordner, veränderte Spieldateien → Online gesperrt. PC-Fassung baut sich automatisch mit gleicher Version (Spiel-Repo, Ordner PC-Fassung/).
