@@ -18,7 +18,7 @@ Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur
 | `06. Icons und Symbole` | `Epochen Icons/`, `Antike Icons/`, `Rohstoff Icons/`, `UI Symbole/`, `Glaube und Heiler/`, `Baumenü/`, `Lieferung/`, `Werkzeuge/` |
 | `07. Musik` | Menü- und Spielmusik |
 | `08. Geräusche und Stimmen` | Liste der Spielgeräusche |
-| `09. Alt und Reserve` | `Bäume alt/`, `Earth Empire Bilder/`, `Reserve Modelle/` |
+| `09. Alt und Reserve` | `Reserve Modelle/` |
 | `10. Alle Versionen` | Code-Sicherung je Version (`SilesEmpire V1.x Code.zip`); jede neue Version kommt dazu |
 
 PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases/latest
