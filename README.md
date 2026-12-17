@@ -20,4 +20,4 @@ Zum Spielen reicht die neueste Datei in `10_Alle_Versionen` – alle Bilder sind
 
 ## Stand
 
-Aktuell: **V1.3** – Antike-Aussehen: Baumenü-Bilder, Bibliothek, Feuerschale, Feldherr, Kinder
+Aktuell: **V1.4** – Antike: 12 Forschungen, Rathaus, Arena
