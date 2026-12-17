@@ -25,4 +25,4 @@ PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases
 
 ## Stand
 
-Aktuell: **V1.8** – Antike: Galeere als Handelsschiff
+Aktuell: **V1.9** – Antike freigeschaltet, Fischerboot statt Floß
