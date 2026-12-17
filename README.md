@@ -25,4 +25,4 @@ PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases
 
 ## Stand
 
-Aktuell: **V2.0** – Antike: alle Spiel-Icons im Antike-Stil
+Aktuell: **V2.1** – Laufen und Skelett aller Menschen überarbeitet
