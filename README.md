@@ -25,4 +25,4 @@ PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases
 
 ## Stand
 
-Aktuell: **V2.1** – Laufen und Skelett aller Menschen überarbeitet
+Aktuell: **V1.0** – Versionszählung neu ab V1.0

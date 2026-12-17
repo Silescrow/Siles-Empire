@@ -44,6 +44,7 @@ Sieg: alle Gegner besiegen oder ein Wunder 5 Minuten halten.
 - [x] V1.9: ANTIKE FREIGESCHALTET (Start in der Antike oder Aufstieg aus der Steinzeit); keine Flöße mehr in der Antike: Fischerboot (Ruderboot) und Handelsschiff (Galeere); Start in späterer Epoche mit allen früheren Forschungen
 - [x] V2.0: Antike: 24 Spiel-Icons (Forschung, Diplomatie, Einstellungen, Alarm, Kompass, Steuern und alle Befehle) wechseln ab der Antike automatisch in den Antike-Stil
 - [x] V2.1: - [x] V2.1 – Laufanimation und Skelett aller Menschen: Kleider verziehen sich nicht mehr, Arme hängen richtig, echter Gangzyklus
+- [x] V1.0: - [x] V1.0 – Versionszählung neu gestartet (Spielstand = bisherige V2.1), ab jetzt V1.1, V1.2 …
 - [x] Antike-Icons sauber freigestellt (keine Vierecke mehr); Hauptmenü zeitlos modern, alle Fenster im Spiel (auch Einstellungen) im Stil der Epoche
 - [x] Hauptmenü-Knöpfe und alle Menüfenster zeitlos und modern (moderne Schrift, Glas-Look); nur Fenster im Spiel wechseln mit der Epoche
 - [x] Einstellungsfenster zeitlos und modern (kein Epochen-Rahmen mehr, auch im Spiel), Grafik und Texturen in einer Zeile – kein Scrollen
