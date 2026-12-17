@@ -4,4 +4,4 @@ Code-Sicherung des Spiels (ohne Modelle und Bilder – die liegen in den anderen
 
 | Datei | Stand |
 |---|---|
-| SilesEmpire V1.2 Code.zip | 17.12.2026 – Version 1.2: Tastatur (Empire-Earth-2-Belegung) und Xbox-Controller, keine Mods, PC-Fassung im Code enthalten |
+| SilesEmpire V1.3 Code.zip | 17.12.2026 – Version 1.3: Antike-Krieger (Legionär, Hoplit, Bogenschütze), Tastatur + Controller, keine Mods, PC-Fassung im Code |

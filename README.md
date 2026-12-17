@@ -25,4 +25,4 @@ PC-Fassung (Installer, gleiche Version wie das Spiel): https://github.com/Silesc
 
 ## Stand
 
-Aktuell: **V1.2** – Tastatur wie bei großen Strategiespielen (B Baumenü, T Forschung, , untätige Krieger, P Pause) und Xbox-Controller (auch ROG Ally). V1.1: keine Mods. PC-Fassung baut sich automatisch mit gleicher Version (Spiel-Repo, Ordner PC-Fassung/).
+Aktuell: **V1.3** – Antike-Krieger: Legionär, Hoplit, Bogenschütze. V1.2: Tastatur und Xbox-Controller. V1.1: keine Mods. PC-Fassung baut sich automatisch mit gleicher Version (Spiel-Repo, Ordner PC-Fassung/).

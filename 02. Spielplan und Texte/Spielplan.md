@@ -403,3 +403,14 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - **Stadttor Antike:** vorhandene Stein-Tore aus dem Ordner Mittelalter (Stadttor/Torhaus) prüfen und ggf. nehmen.
 - **Feuerschale** = Licht der Antike (TRELLIS-Schale + echtes Feuer).
 - 40 neue Antike-Icons (Gemini, 2 Bögen) in `06. Icons und Symbole/Antike Icons/Freigestellt/`.
+
+## PC-Fassung, Steuerung und Antike-Armee (17.12.2026 abends)
+- **Nur 2 Repos pro Spiel:** PC-Fassung liegt im Spiel-Repo (`PC-Fassung/`), Installer baut sich bei jedem Update automatisch, **gleiche Version wie das Spiel**. Später: **Steam** (PC) und **Google Play** (Handy).
+- [x] V1.1: **keine Mods** – veränderte Spieldateien sperren Online (PC), kein Mods-Ordner.
+- [x] V1.2: **Tastatur wie Empire Earth 2** (B Baumenü, T Forschung, `,` untätige Krieger, P Pause …) und **Xbox-Controller** (auch ROG Ally).
+- [x] V1.3: **Antike-Krieger:** Axtkrieger → **Legionär (Schwertkämpfer)** mit Kurzschwert, Speerträger → **Hoplit** mit Eisenspeer, Antike-**Bogenschütze**; beim Aufstieg werden vorhandene Krieger getauscht.
+- [ ] **Reiter** aus dem Stall (4 Reiter-Modelle + Pferde im Backup, Icon an_reiter)
+- [ ] **Belagerung:** Katapult, Balliste, Belagerungsturm (Modelle im Backup), **Rammbock** (Vorlagebild da, Meshy-Modell fehlt)
+- [ ] **Triere** = Kriegsschiff am Hafen (Modell im Backup)
+- [ ] **Steinmauer + Steintor** in der Antike statt Palisade (4 Steinmauern im Backup)
+- [ ] Streitwagen (Modell im Backup)
