@@ -385,3 +385,12 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - Menschen: Bürger 2,48, Krieger 2,4–2,56 (WALK_K .8), Kinder 1,84, Ochse 1,6. Floß 2,0. Wege +50 %. Tiere unverändert (Wild/Raubtiere schneller als Menschen).
 - **Schiffe später gemächlich, keine „Speedboote“ (Nutzer):** Galeere/Ruderschiff 2,6 (Antike), Kogge 2,8 (Mittelalter), Segel-/Piratenschiff 3,0 (Neuzeit), Dampfschiff 3,4, Motorschiff 4,0, Schnellboot 5,0 (erst Moderne/Zukunft).
 - Reiter (ab Antike) etwa 1,5–1,7× Fußsoldat (~3,7–4,2).
+
+## Entscheidungen 17.12.2026 (Antike fertig machen)
+- **Antike: nur ein allgemeiner Tempel** für alle Länder. **Ab Mittelalter** Tempel nach Religion des Landes (Moschee, Kirche, Pagode, Hindu-Tempel …) – Religion = **heutige Hauptreligion**, fest ab Mittelalter bis Zukunft.
+- **Weltwunder bleiben baubar:** ein Wunder aus einer früheren Epoche kann auch in allen späteren Epochen gebaut werden (wie EE2). Beispiel Ägypten: Pyramiden ab Antike, Moscheen ab Mittelalter – in der Neuzeit beides. Italien: Kolosseum + Kirchen.
+- **3D-Modelle jetzt aus TRELLIS** (siehe LIESMICH Antike). Kein Wasser/Feuer im Bild.
+- **Getreidefeld ohne Zaun**, im Spiel gebaut (Raster, rastet aneinander, Halme im Wind, 4 Stufen: gesät/grün/reif/Stoppeln); bei Grafik Niedrig nur Textur.
+- **Stadttor Antike:** vorhandene Stein-Tore aus dem Ordner Mittelalter (Stadttor/Torhaus) prüfen und ggf. nehmen.
+- **Feuerschale** = Licht der Antike (TRELLIS-Schale + echtes Feuer).
+- 40 neue Antike-Icons (Gemini, 2 Bögen) in `06. Icons und Symbole/Antike Icons/Freigestellt/`.
