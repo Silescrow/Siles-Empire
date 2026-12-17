@@ -25,4 +25,4 @@ PC-Fassung (Installer): https://github.com/Silescrow/SilesEmpireDesktop/releases
 
 ## Stand
 
-Aktuell: **V1.7** – PC-Fassung FULL HD (Steinzeit komplett + Antike als Original-Modelle)
+Aktuell: **V1.8** – Antike: Galeere als Handelsschiff
