@@ -20,4 +20,4 @@ Zum Spielen reicht die neueste Datei in `10_Alle_Versionen` – alle Bilder sind
 
 ## Stand
 
-Aktuell: **V1.5** – Antike: Bauernhof mit Feldern
+Aktuell: **V1.6** – Antike: Hafen, Krieger-Namen
