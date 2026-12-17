@@ -8,16 +8,16 @@ Erdal arbeitet gleichzeitig mit **zwei Claude-Pro-Accounts** an seinen Spielen. 
 **Aufbau – jedes Spiel hat zwei Repos (Siles Empire zusätzlich eine PC-Fassung):**
 - **Spiel-Repo** (Name + „Github“, z. B. SilesmonGithub): Version zum Spielen über GitHub Pages `https://silescrow.github.io/[Repo-Name]/`, nur die nötigen Spieldateien, Hauptdatei immer `index.html`.
 - **Backup-Repo** (nur der Name, z. B. Silesmon): alle Dateien in **denselben 10 Ordnern bei JEDEM Spiel** (leere Ordner mit LIESMICH.md „noch leer“; Besonderes in Unterordnern; Namen mit Punkt, Leerzeichen, echten Umlauten; Dateinamen mit Leerzeichen statt Unterstrichen):
-  `01. Hauptmenü und App` · `02. Spielplan und Texte` · `03. 3D Modelle` · `04. Figuren` · `05. Bilder und Grafiken` · `06. Icons und Symbole` · `07. Musik` · `08. Geräusche und Stimmen` · `09. Alt und Reserve` · `10. Alle Versionen` (jede neue Version kommt dazu). Dazu README.md mit Übersicht und Spielplan in `02.`
+  `01. Hauptmenü und App` · `02. Spielplan und Texte` · `03. 3D Modelle` · `04. Figuren` · `05. Bilder und Grafiken` · `06. Icons und Symbole` · `07. Musik` · `08. Geräusche und Stimmen` · `09. Alt und Reserve` · `10. Alle Versionen` (**nur die neueste Version** – neue hochladen, die vorige dort löschen). Dazu README.md mit Übersicht und Spielplan in `02.`
 - **PC-Fassung** (nur Siles Empire: SilesEmpireDesktop): baut per GitHub Actions die Installationsdatei (Releases), nimmt das Spiel immer aus SilesEmpireGithub, Original-Modelle 1:1 in models_hd/.
 
 **Spiele:** Siles Empire (SilesEmpireGithub + Siles-Empire + SilesEmpireDesktop) · Silesmon (SilesmonGithub + Silesmon) · Silescrow Cup (SilescrowCupGithub + Silescrow-Cup) · Siles Island (SilesIslandGithub + Siles-Island). **Spiele nie mischen.**
 
 **Arbeitsweise:**
-1. Vor jeder Änderung den **neuesten Stand aller Repos des Spiels holen**, diese Datei lesen und die aktuelle Version prüfen. **Nichts überschreiben, nichts löschen, kein Force-Push.**
+1. Vor jeder Änderung den **neuesten Stand aller Repos des Spiels holen**, diese Datei lesen und die aktuelle Version prüfen. **Nichts überschreiben, nichts löschen, kein Force-Push.** (Einzige Ausnahme: die vorige Version in „10. Alle Versionen“.)
 2. Hat sich kurz vorher etwas geändert (vom anderen Account), **Erdal zuerst Bescheid geben**, was neu ist.
 3. Bei jedem Update die **Version einen Schritt erhöhen** (Siles Empire und Siles Island in 0,1-Schritten, Silesmon und Silescrow Cup in 0,01-Schritten – die aktuelle Version steht unten).
-4. Bei jedem Update **beide Repos** aktualisieren: Spiel im Spiel-Repo, Backup im Backup-Repo (neue Version in „10. Alle Versionen“, README und Spielplan anpassen).
+4. Bei jedem Update **beide Repos** aktualisieren: Spiel im Spiel-Repo, Backup im Backup-Repo (neue Version in „10. Alle Versionen“ hochladen und die vorige dort löschen, README und Spielplan anpassen).
 5. **Nach jeder Arbeit unten bei „Zuletzt gemacht“ eintragen** (Datum, Uhrzeit, Version, was geändert wurde, was als Nächstes kommt) – in BEIDEN Repos des Spiels die gleiche WICHTIG.md.
 6. Ein neues Spiel bekommt von Anfang an genau diesen Aufbau.
 
@@ -52,10 +52,11 @@ Kurz die wichtigsten Regeln:
 | 04. Figuren | Königs-Porträts, Figuren-Vorlagen |
 | 05. Bilder und Grafiken | Feld-Texturen, Straßen, Minimap, Epochen-Fenster, Weltkarte-Landmaske |
 | 09. Alt und Reserve | alte Meshy-Bäume/Palme/Busch, alte Earth-Empire-Bilder, Reserve-Modelle |
-| 10. Alle Versionen | Code-Sicherung je Version (Start: SilesEmpire V1.0 Code.zip vom 14.12.2026), jede neue Version als eigene Zip dazu |
+| 10. Alle Versionen | Nur die neueste Code-Sicherung als Zip (aktuell SilesEmpire V1.6 Code.zip); bei jedem Update die neue Zip hochladen und die vorige löschen |
 **Regeln:** neue Dateien/Ordner immer mit Leerzeichen benennen, Ordner mit Nummer und Punkt („03. 3D Modelle“, „01. Steinzeit“) und mit echten Umlauten (ä, ö, ü, ß – z. B. „08. Geräusche und Stimmen“). Backup ist ≈12 GB – nie komplett klonen: `git clone --depth 1 --filter=blob:none --sparse …` und Änderungen ohne Herunterladen machen (Index bearbeiten, `write-tree`/`commit-tree`).
 
 ## STAND / WO ES WEITERGEHT
+- **17.12.2026, 12:35 – „10. Alle Versionen“: nur noch die neueste Version** (Wunsch von Erdal: weniger Dateien, die letzte Version ist die wichtigste). Regel bei allen Spielen angepasst: neue Version hochladen, die vorige dort löschen. Hier gelöscht: SilesEmpire V1.0/V1.1/V1.3/V1.4/V1.5 Code.zip – übrig ist V1.6. LIESMICH.md im Ordner angepasst.
 - **17.12.2026, 12:30 – Backup auf die einheitlichen 10 Ordner umgestellt** (bei allen Spielen gleich: 01. Hauptmenü und App · 02. Spielplan und Texte · 03. 3D Modelle · 04. Figuren · 05. Bilder und Grafiken · 06. Icons und Symbole · 07. Musik · 08. Geräusche und Stimmen · 09. Alt und Reserve · 10. Alle Versionen). Dateien nur verschoben (und einige Namen mit echten Umlauten), nichts gelöscht; README-Ordnertabelle neu. Am Spiel nichts geändert.
 - **17.12.2026, 03:40 – V1.3 bis V1.6 (Antike, noch gesperrt):** V1.3 Antike-Aussehen (Baumenü-Bilder, Namen je Epoche, Bibliothek, Feuerschale, Feldherr, Kinder; Menschen + Fackeln werden beim Aufstieg getauscht) · V1.4 12 Antike-Forschungen, Rathaus (Steuern, +25 %, Grenzschutz), Arena · V1.5 Bauernhof + Felder (Raster, Wind, 4 Stufen) · V1.6 Hafen, Krieger-Namen. **Offen:** Krieger-Modelle (TRELLIS Hoplit/Schwertkämpfer/Bogenschütze), Reiter, Katapult, Transport-/Handelsschiff, dann „Go“. Eigener Modell-Verkleinerer: /tmp/tool/qem.c + glbconv.py (geht bei neuem Container verloren – Code steht im Spiel-Repo CLAUDE.md beschrieben). Hochladen ohne Checkout: /tmp/rel4.sh.
 - **17.12.2026, 02:20 – Antike wird fertig gemacht:** neue TRELLIS-Modelle (Rathaus, Bibliothek, Feldherr, Junge, Mädchen, Feuerschale, Hafen, Arena, Transportschiff vorläufig) + Vorlage-Bilder + 40 Antike-Icons im Backup. Regeln: Spielplan „Entscheidungen 17.12.2026“. Quelle für Modelle jetzt TRELLIS (LIESMICH Antike). **Antike bleibt gesperrt bis „Go“.**
