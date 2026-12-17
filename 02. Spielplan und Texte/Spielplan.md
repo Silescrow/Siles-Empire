@@ -36,6 +36,7 @@ Sieg: alle Gegner besiegen oder ein Wunder 5 Minuten halten.
 - [x] V1.0 (12.12.2026, 03:15, neu zusammengefasst): alles bis dahin (Eisen, neue Icons, Gold wertvoll, Fischen überall + mehr Fischschwärme, Flöße weichen aus, Tempo: Menschen 2,48 / Floß 1,8 / Ochse 1,6); ab jetzt Updates +0.1 (V1.1, V1.2 …); frühere Versionen gelöscht
 - [x] V1.1: Floß-Tempo 1,8 → 2,0 (~11 % schneller)
 - [x] V1.2: Soldaten/Bürger laufen gleichmäßig ohne Stop-and-go (Zwischenpunkte zählen ab 1,2 m bzw. wenn man schon vorbei ist); Menschen 10 % langsamer (WALK_K .72, Bürger 2,23, Ochse 1,6)
+- [x] V1.3: Antike (noch gesperrt): 20 Baumenü-Bilder + Eisen-Icon im Antike-Stil, Gebäudenamen je Epoche (Wohnhaus, Kaserne, Tempel, Bibliothek, Feuerschale), neue TRELLIS-Modelle (Bibliothek, Feuerschale mit echtem Feuer, Feldherr, Junge, Mädchen; Rathaus/Hafen/Arena vorbereitet) mit leichter Fassung für Grafik Niedrig; beim Aufstieg bekommen auch Bürger, Kinder, Feldherr und Fackeln das Antike-Aussehen
 - [x] Antike-Icons sauber freigestellt (keine Vierecke mehr); Hauptmenü zeitlos modern, alle Fenster im Spiel (auch Einstellungen) im Stil der Epoche
 - [x] Hauptmenü-Knöpfe und alle Menüfenster zeitlos und modern (moderne Schrift, Glas-Look); nur Fenster im Spiel wechseln mit der Epoche
 - [x] Einstellungsfenster zeitlos und modern (kein Epochen-Rahmen mehr, auch im Spiel), Grafik und Texturen in einer Zeile – kein Scrollen
