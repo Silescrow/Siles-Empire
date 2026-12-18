@@ -4,4 +4,4 @@ Code-Sicherung des Spiels (ohne Modelle und Bilder – die liegen in den anderen
 
 | Datei | Stand |
 |---|---|
-| SilesEmpire V1.7 Code.zip | 18.12.2026 – Version 1.7: Reiter-Galopp repariert; Antike noch gesperrt |
+| SilesEmpire V1.8 Code.zip | 18.12.2026 – Version 1.8: Reiter mit echter Animation; Antike noch gesperrt |

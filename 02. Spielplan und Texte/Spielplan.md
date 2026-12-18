@@ -413,6 +413,8 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - [x] V1.5: **Reiter** aus der Kriegerhütte (ab der Antike): **Speerreiter** (Modell „reiter eques“) und **Bogenreiter** (Modell „reiter nomade“ + Bogen), schnell, wippen im Galopp, Teamfarbe als Satteldecke. Auch die KI baut sie.
 - [x] V1.6: Reiter-Pferde haben ein **Skelett** – die Beine laufen im Galopp mit (Erdal: „die Beine bewegen sich nicht“).
 - [x] V1.7: Reiter-Pferde richtig ausgerichtet (Bogenreiter lief seitwärts, Speerreiter schräg) + eigenes Reiter-Skelett: nur die echten Pferdebeine schwingen, Schweif und Reiterfüße bleiben ruhig; im Stand gerade Beine.
+- [x] V1.8: **Neue Reiter von Erdal (Meshy, mit Skelett + Animation „Running/Walking“)**: Speerreiter (römischer Reiter mit Helmbusch, Speer, Schild) und Bogenreiter (Bogen im Modell). Echte Galopp-Animation, im Stand gerade Beine.
+- [ ] **Viehgehege: in der Antike auch Pferde züchten**, Pferde stehen im Gehege (Erdal 18.12. 01:15)
 - [ ] **Antike-Könige** für alle 195 Länder (10 Gemini-Bilder à 20, Prompts liegen bereit)
 - [ ] **Belagerung:** Katapult, Balliste, Belagerungsturm (Modelle im Backup), **Rammbock** (Vorlagebild da, Meshy-Modell fehlt)
 - [ ] **Triere** = Kriegsschiff am Hafen (Modell im Backup)
