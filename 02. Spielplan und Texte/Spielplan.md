@@ -415,6 +415,7 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - [x] V1.7: Reiter-Pferde richtig ausgerichtet (Bogenreiter lief seitwärts, Speerreiter schräg) + eigenes Reiter-Skelett: nur die echten Pferdebeine schwingen, Schweif und Reiterfüße bleiben ruhig; im Stand gerade Beine.
 - [x] V1.8: **Neue Reiter von Erdal (Meshy, mit Skelett + Animation „Running/Walking“)**: Speerreiter (römischer Reiter mit Helmbusch, Speer, Schild) und Bogenreiter (Bogen im Modell). Echte Galopp-Animation, im Stand gerade Beine.
 - [x] V1.9: **Viehgehege züchtet Pferde** (ab der Antike, 60 Nahrung, 20 s): Pferde stehen und grasen im Gehege (Modell „pferd braun“ aus dem Backup), zählen nicht zur Bevölkerung. **Jeder Reiter braucht ein Pferd** – fehlt eins, wartet die Kriegerhütte („Kein Pferd – züchte Pferde im Viehgehege“). KI züchtet bis zu 3 Pferde.
+- [x] V2.0: **Reiter-Galopp repariert** – Meshys Animation passte nicht (Meshy baut ein Menschen-Skelett, auch beim Pferd). Jetzt: Erdals gerade stehende Reiter-Modelle + eigenes Vierbeiner-Skelett: im Stand gerade Beine, beim Rennen schwingen die Beine vor und zurück (Schweif zählt nicht als Bein).
 - [ ] **Antike-Könige** für alle 195 Länder (10 Gemini-Bilder à 20, Prompts liegen bereit)
 - [ ] **Belagerung:** Katapult, Balliste, Belagerungsturm (Modelle im Backup), **Rammbock** (Vorlagebild da, Meshy-Modell fehlt)
 - [ ] **Triere** = Kriegsschiff am Hafen (Modell im Backup)
