@@ -4,7 +4,7 @@ sys.path.insert(0,'/home/claude/wk/tool'); import glbconv
 from scipy.spatial import cKDTree
 from PIL import Image
 
-def bake(pos,uv,idx,img,target,tex):
+def bake(pos,uv,idx,img,target,tex,split=None):
     A=np.asarray(img.convert('RGB')).astype(np.uint8); S=A.shape[0]
     # Farbe je Ecke der hohen Auflösung (über Dreiecks-Ecken, damit Nähte stimmen)
     cpos=pos[idx].reshape(-1,3); cuv=uv[idx].reshape(-1,2)
@@ -14,7 +14,16 @@ def bake(pos,uv,idx,img,target,tex):
     px=np.clip((U[:,0]*(S-1)).round().astype(int),0,S-1); py=np.clip((U[:,1]*(S-1)).round().astype(int),0,S-1)
     C=A[py,px]
     tree=cKDTree(P)
-    wp,col,fi=glbconv.decimate_vc(pos,uv,idx,img,target)
+    if split is None: wp,col,fi=glbconv.decimate_vc(pos,uv,idx,img,target)
+    else:   # Boden (flach, unter split) als einfaches Gitter, nur der Rest wird verkleinert
+        gm=pos[idx][:,:,1].max(1)<split; wp,col,fi=glbconv.decimate_vc(pos,uv,idx[~gm],img,target)
+        gp=pos[idx[gm]].reshape(-1,3); x0,x1,z0,z1=gp[:,0].min(),gp[:,0].max(),gp[:,2].min(),gp[:,2].max(); N=20; gy=float(np.median(gp[:,1]))
+        xs=np.linspace(x0,x1,N+1); zs=np.linspace(z0,z1,N+1); G=np.array([[x,gy,z] for z in zs for x in xs],np.float32); F=[]
+        for j in range(N):
+            for i in range(N): a=j*(N+1)+i; F+= [[a,a+N+1,a+1],[a+1,a+N+1,a+N+2]]
+        fi=np.concatenate([fi,np.array(F)+len(wp)]); wp=np.concatenate([wp,G])
+    # Ausreißer (Spitzen durch das Verkleinern) zurück auf die echte Oberfläche ziehen
+    dd,ii=cKDTree(pos).query(wp); far=dd>.015; wp=wp.copy(); wp[far]=pos[ii[far]]
     n=len(fi); cells=int(np.ceil(np.sqrt((n+1)//2))); cs=tex//cells
     out=np.zeros((tex,tex,3),np.uint8)
     npos=[]; nuv=[]
