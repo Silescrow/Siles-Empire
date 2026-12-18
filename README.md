@@ -25,4 +25,4 @@ PC-Fassung (Installer, gleiche Version wie das Spiel): https://github.com/Silesc
 
 ## Stand
 
-Aktuell: **V1.8** – Reiter mit echter Galopp-Animation (Meshy). V1.7: Reiter-Galopp repariert. V1.6: Pferdebeine laufen mit. V1.5: Reiter (Speerreiter, Bogenreiter) für die Antike. V1.4: Antike wieder gesperrt, bis sie fertig ist. V1.3: Antike-Krieger: Legionär, Hoplit, Bogenschütze. V1.2: Tastatur und Xbox-Controller. V1.1: keine Mods. PC-Fassung baut sich automatisch mit gleicher Version (Spiel-Repo, Ordner PC-Fassung/).
+Aktuell: **V1.9** – Pferde im Viehgehege, Reiter brauchen ein Pferd. V1.8: Reiter mit echter Galopp-Animation (Meshy). V1.7: Reiter-Galopp repariert. V1.6: Pferdebeine laufen mit. V1.5: Reiter (Speerreiter, Bogenreiter) für die Antike. V1.4: Antike wieder gesperrt, bis sie fertig ist. V1.3: Antike-Krieger: Legionär, Hoplit, Bogenschütze. V1.2: Tastatur und Xbox-Controller. V1.1: keine Mods. PC-Fassung baut sich automatisch mit gleicher Version (Spiel-Repo, Ordner PC-Fassung/).
