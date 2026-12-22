@@ -15,11 +15,13 @@ def teile(n,c):
     if n=='rammbock':
         T=[('r1',rad(c,-.48,-.5,.24,.52),(-.48,-.5)),('r2',rad(c,.62,-.5,.24,.52),(.62,-.5)),
            ('arm',((abs(z)<.2)&(y<-.1)&(y>np.where(x<-.72,-.48,-.42)))|((abs(z)<.2)&(y>=-.1)&(y<.19)&((abs(x+.49)<.05)|(abs(x-.48)<.06))),(0,.2))]; v=-1
+    if n=='transportschiff': T=[('ol',(z>.283)&(y<-.33)&(abs(x)<.62),(0,-.36,.27)),('or',(z<-.283)&(y<-.33)&(abs(x)<.56),(0,-.36,-.27))]; v=-1
+    if n=='triere': T=[('ol',(z>.142)&(y<-.27)&(abs(x)<.66),(0,-.28,.135)),('or',(z<-.142)&(y<-.27)&(abs(x)<.66),(0,-.28,-.135))]; v=-1
     if n=='werkstatt': T=[]; v=0
     if n=='belagerungsturm': T=[('r1',rad(c,-.232,-.81,.15,.36),(-.232,-.81)),('r2',rad(c,.36,-.81,.15,.36),(.36,-.81))]; v=-1
     return T,v
-Z={'werkstatt':(14000,5500),'katapult':(7500,3200),'balliste':(8000,3400),'rammbock':(8500,3600),'belagerungsturm':(10000,4200)}
-GR={'werkstatt':(.032,.05),'katapult':(.012,.02),'balliste':(.013,.022),'rammbock':(.024,.038),'belagerungsturm':(.021,.032)}
+Z={'transportschiff':(10000,4200),'triere':(9000,3800),'werkstatt':(14000,5500),'katapult':(7500,3200),'balliste':(8000,3400),'rammbock':(8500,3600),'belagerungsturm':(10000,4200)}
+GR={'transportschiff':(.019,.03),'triere':(.015,.024),'werkstatt':(.032,.05),'katapult':(.012,.02),'balliste':(.013,.022),'rammbock':(.024,.038),'belagerungsturm':(.021,.032)}
 for n in sys.argv[1:] or Z:
     d=np.load(n+'.npz'); p,u,i=d['p'],d['u'],d['i'].astype(np.int64); im=Image.open(n+'.png').convert('RGB'); c=p[i].mean(1); T,v=teile(n,c); rest=np.ones(len(i),bool); P=[]
     for nm,m,pv in T: m=m&rest; rest&=~m; P.append((nm,m,pv))
@@ -57,6 +59,6 @@ for n in sys.argv[1:] or Z:
         uu=((Q+.5)/tex).reshape(-1,2).astype(np.float32); pp=dreh(V.reshape(-1,3)-C).astype(np.float32); ii=np.arange(N*3).reshape(-1,3)
         # gleiche Ecken bleiben getrennt (eigene Zelle); Normalen glättet das Spiel nicht – Holzkanten bleiben scharf
         ex=[];st=0
-        for (nm,m,pv),k in zip(P,K): w=dreh(np.array([[pv[0],pv[1],0.]])-C)[0]; ex.append([nm,st*3,k*3]+[round(float(z),4) for z in w]); st+=k
+        for (nm,m,pv),k in zip(P,K): w=dreh(np.array([[pv[0],pv[1],pv[2] if len(pv)>2 else 0.]])-C)[0]; ex.append([nm,st*3,k*3]+[round(float(z),4) for z in w]); st+=k
         img=Image.fromarray(out); print(o+n,glbconv.write(o+n+'.glb',pp,uu,ii,img,tex,q,{'teile':ex}),cs,ex,round(time.time()-t0,1),flush=True)
         if ti==0: splat(pp,uu,ii,img,n+'_f.png',yaws=(0,.8,1.57,3.9),pitch=.25,S=480,n=1200000)
