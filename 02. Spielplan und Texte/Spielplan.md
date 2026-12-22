@@ -425,6 +425,7 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - [x] V2.7: **195 Antike-Könige** – ab der Antike zeigt jedes Land einen eigenen König in Toga oder Rüstung mit Lorbeerkranz oder Krone in Landesfarben (Stadtzentrum, Angebote, Diplomatie, Markt). Antike bleibt gesperrt
 - [x] V2.8: **Belagerung mit Physik (Antike)** – Belagerungswerkstatt, Katapult, Balliste, Rammbock, Belagerungsturm; Steine fliegen mit Schwerkraft, Mauern verlieren erst die Zinnen, brechen dann halb weg und stürzen ein. Antike bleibt gesperrt
 - [x] V2.9: **Triere und Transportschiff (Antike)** – rudern im Takt, fahren mit Schwung, rammen, beschießen und versinken; das Transportschiff bringt 12 Krieger übers Meer. Antike bleibt gesperrt
+- [x] V3.0: **Großer Antike-Test, Computergegner landet übers Meer** – die KI baut zuverlässig, greift mit Kampfmaschinen an und setzt mit Transportschiffen über; Schiffe bleiben nicht mehr an Küsten hängen. Antike bleibt gesperrt
 - [x] **Antike-Könige** für alle 195 Länder (V2.7) (10 Gemini-Bilder à 20, Prompts liegen bereit)
 - [x] **Belagerung:** Katapult, Balliste, Belagerungsturm, Rammbock (V2.8)
 - [x] **Triere** = Kriegsschiff am Hafen (Modell im Backup)
