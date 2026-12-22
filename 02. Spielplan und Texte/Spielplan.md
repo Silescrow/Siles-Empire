@@ -423,8 +423,9 @@ Erst die Steinzeit komplett fertig, Stück für Stück. Spätere Epochen nur pla
 - [x] V2.5: **Feuerschale ganz klein** – nur noch kniehoch (0,55 m statt 1,25 m), mit passend kleiner Flamme, damit sie an Wegen nicht stört. Die Steinzeit-Fackel bleibt wie sie ist.
 - [x] V2.6: **Steinmauer und Stadttor in der Antike** – ab der Antike wird mit Stein gebaut: Mauern mit Zinnen, breites Tor mit zwei Türmen und eisernem Fallgitter, das hochfährt, wenn eigene Leute durchgehen. Palisaden und Holztore werden beim Aufstieg automatisch umgebaut. Mauer 700 statt 300 Leben, Tor 2200 statt 1000. Dazu eigene Modelle für **Tempelpriester** und **Heiler**. Fehler behoben: schmale Tore konnten von den Mauerstücken daneben zugestellt sein. Antike bleibt gesperrt
 - [x] V2.7: **195 Antike-Könige** – ab der Antike zeigt jedes Land einen eigenen König in Toga oder Rüstung mit Lorbeerkranz oder Krone in Landesfarben (Stadtzentrum, Angebote, Diplomatie, Markt). Antike bleibt gesperrt
+- [x] V2.8: **Belagerung mit Physik (Antike)** – Belagerungswerkstatt, Katapult, Balliste, Rammbock, Belagerungsturm; Steine fliegen mit Schwerkraft, Mauern verlieren erst die Zinnen, brechen dann halb weg und stürzen ein. Antike bleibt gesperrt
 - [x] **Antike-Könige** für alle 195 Länder (V2.7) (10 Gemini-Bilder à 20, Prompts liegen bereit)
-- [ ] **Belagerung:** Katapult, Balliste, Belagerungsturm (Modelle im Backup), **Rammbock** (Meshy-Modell „Ramshackle Siege Ram“ da)
+- [x] **Belagerung:** Katapult, Balliste, Belagerungsturm, Rammbock (V2.8)
 - [ ] **Triere** = Kriegsschiff am Hafen (Modell im Backup)
 - [x] **Steinmauer + Stadttor** in der Antike statt Palisade (V2.6) (4 Steinmauern im Backup)
 - [x] **Tempelpriester und Heiler** der Antike als eigene Modelle (V2.6)
