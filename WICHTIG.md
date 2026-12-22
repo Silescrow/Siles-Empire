@@ -37,7 +37,7 @@ Kurz die wichtigsten Regeln:
 - **10 Sprachen** (de, en, tr, zh, ru, fr, pl, es, pt, ja): jeder neue sichtbare Text in alle Sprachen; Fenster auf 740×360 und auf Russisch prüfen (kein Scrollen, nichts abgeschnitten)
 - Icons: dem Nutzer einen englischen Prompt geben, er macht sie mit Gemini
 - **Tempo (Nutzer, 12.12.2026) – so lassen:** Bürger 2,23, Krieger 2,16–2,3 (WALK_K .72, V1.2: Nutzer wollte 10 % langsamer), Kinder 1,66, Ochse 1,6, Floß 2,0, Wege +50 %. **Schiffe später gemächlich, keine „Speedboote“:** Galeere 2,6 · Kogge 2,8 · Segel-/Piratenschiff 3,0 · Dampfschiff 3,4 · Motorschiff 4,0 · Schnellboot 5,0 (erst Moderne). Reiter ab Antike ~1,5–1,7× Fußsoldat (3,7–4,2).
-- **Antike bleibt gesperrt**, bis sie komplett fertig ist
+- **Antike ist freigeschaltet** (Erdals „Go“, 22.12.2026, V3.1) – ältere Einträge mit „Antike bleibt GESPERRT“ gelten nicht mehr. Mittelalter und später bleiben gesperrt
 - Vor dem Einbauen erst sagen, was geplant ist; Assets zuerst hier im Backup-Repo sichern; vorher immer den neuesten Stand holen
 
 ## ORDNER IM BACKUP (neu sortiert 14.12.2026 – Namen mit Leerzeichen, keine Unterstriche)
